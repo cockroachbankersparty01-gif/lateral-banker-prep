@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:28:51Z",
+ "updated": "2026-12-01T04:22:34Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -348,6 +348,19 @@
    "examDate": "2026-12-27",
    "link": "https://www.sidbi.in",
    "note": "Apply online 21.11.2026 to 11.12.2026. Phase I & II online exam on 27.12.2026 (tentative); interviews Feb 2027."
+  },
+  {
+   "id": "ubi-3086104",
+   "addedAt": "2026-12-01T04:22:27Z",
+   "bank": "Union Bank of India",
+   "post": "Chief Risk Officer",
+   "scale": "Officer",
+   "notified": "2026-12-01",
+   "lastDate": "2026-12-21",
+   "link": "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf",
+   "src": "https://www.freejobalert.com/articles/union-bank-of-india-chief-risk-officer-cro-recruitment-2026-3086104",
+   "note": "Official notification linked above. Apply / details: https://ekam.unionbankofindia.co.in/career",
+   "vacancies": "1"
   },
   {
    "id": "ubi-ubrp-2026-27",
