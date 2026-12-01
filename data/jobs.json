@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:22:34Z",
+ "updated": "2026-12-01T12:33:27Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -233,6 +233,19 @@
    "stage": "Selection done – joining schedule (second and final opportunity) published",
    "stageType": "final",
    "vacancies": "30"
+  },
+  {
+   "id": "rbi-3086126",
+   "addedAt": "2026-12-01T12:33:19Z",
+   "bank": "Reserve Bank of India",
+   "post": "Grade A Officer",
+   "scale": "Grade A",
+   "notified": "2026-12-01",
+   "lastDate": "2026-12-24",
+   "link": "https://img2.freejobalert.com/news/2026/12/852369-6b0d16d2bcc5717529710.pdf",
+   "src": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
+   "note": "Official notification linked above. Apply / details: https://www.rbi.org.in/",
+   "vacancies": "40"
   },
   {
    "id": "rbi-grade-b-py2026",
