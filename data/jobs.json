@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:32:49Z",
+ "updated": "2026-12-03T04:38:49Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -388,6 +388,19 @@
    "stage": "Online exam held 06.09.2026 – interview stage next; check bank site for result",
    "stageType": "in-process",
    "vacancies": "395"
+  },
+  {
+   "id": "uco-3087003",
+   "addedAt": "2026-12-03T04:38:41Z",
+   "bank": "UCO Bank",
+   "post": "Chief Risk Officer",
+   "scale": "Officer",
+   "notified": "2026-12-02",
+   "lastDate": "2026-12-24",
+   "link": "https://www.uco.bank.in/documents/20120/1431577/Advertisement+Chief+Risk+Officer+%28CRO%29+dated+03.12.2026.pdf/f7dfd1d5-3746-5d5b-7462-e11b37d18047?t=1796225452827",
+   "src": "https://www.freejobalert.com/articles/uco-bank-chief-risk-officer-cro-recruitment-2026-3087003",
+   "note": "Official notification linked above. Apply / details: https://uco.bank.in",
+   "vacancies": "1"
   }
  ]
 }
