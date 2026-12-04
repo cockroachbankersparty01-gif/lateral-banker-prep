@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:39:07Z",
+ "updated": "2026-12-04T03:48:50Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -262,6 +262,19 @@
    "link": "https://opportunities.rbi.org.in",
    "stage": "Final result (General cadre) declared, as reported",
    "stageType": "final"
+  },
+  {
+   "id": "sbi-3078308",
+   "addedAt": "2026-12-04T03:48:43Z",
+   "bank": "State Bank of India",
+   "post": "Manager (Security), Deputy Manager (Security)",
+   "scale": "Officer",
+   "notified": "2026-12-03",
+   "lastDate": "2026-12-12",
+   "link": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
+   "src": "https://www.freejobalert.com/articles/sbi-manager-security-deputy-manager-security-recruitment-2026-3078308",
+   "note": "Official notification linked above. Apply / details: https://ibpsreg.ibps.in/sbirscooct26/",
+   "vacancies": "60"
   },
   {
    "id": "sbi-3083829",
