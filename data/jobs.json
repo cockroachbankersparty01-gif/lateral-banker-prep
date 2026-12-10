@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:58:10Z",
+ "updated": "2026-12-10T11:59:24Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -301,6 +301,19 @@
    "src": "https://www.freejobalert.com/articles/sbi-assistant-manager-engineer-fire-recruitment-2026-3083829",
    "note": "Official notification linked above. Apply / details: https://ibpsreg.ibps.in/sbiameoct26/",
    "vacancies": "17"
+  },
+  {
+   "id": "sbi-3089384",
+   "addedAt": "2026-12-10T11:59:17Z",
+   "bank": "State Bank of India",
+   "post": "DGM (Incident Response)",
+   "scale": "Officer",
+   "notified": "2026-12-10",
+   "lastDate": "2026-12-31",
+   "link": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+   "src": "https://www.freejobalert.com/articles/sbi-dgm-incident-response-recruitment-2026-3089384",
+   "note": "Official notification linked above. Apply / details: https://sbi.bank.in/web/careers",
+   "vacancies": "1"
   },
   {
    "id": "sbi-cbo-2025-26-18",
