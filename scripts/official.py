@@ -186,6 +186,10 @@ def main():
                 reads += 1
                 body = text_of(href)
                 last = last_date_in(body)
+                if not last and "--dry" in sys.argv:
+                    flat = " ".join(body.split())
+                    for m in list(re.finditer(r"(?i)last\s*date|closure|on or before|schedule|important dates", flat))[:6]:
+                        print("      ctx:", flat[max(0, m.start() - 60):m.start() + 160])
             else:
                 body = ""
             print(f"   checked: {text[:90]} | last date: {last}")
