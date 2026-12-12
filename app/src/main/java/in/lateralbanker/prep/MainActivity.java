@@ -7,6 +7,7 @@ import android.graphics.Color;
 import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
+import android.view.WindowManager;
 import android.widget.FrameLayout;
 
 import org.json.JSONObject;
@@ -46,6 +47,8 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        // no screenshots, screen recording or screen casting of the app
+        getWindow().setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE);
         getWindow().setStatusBarColor(Color.parseColor("#0F1729"));
 
         web = new WebView(this);
@@ -105,10 +108,10 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> startActivity(new Intent(MainActivity.this, PdfActivity.class)));
         }
 
-        /** Saves the notes PDF to the phone (Downloads › Lateral Banker Prep). */
+        /** Kept for older pages: the notes can no longer be downloaded, so this only opens the in-app reader. */
         @JavascriptInterface
         public void saveNotes() {
-            runOnUiThread(() -> NotesFile.save(MainActivity.this));
+            openNotes();
         }
 
         /** Last page the user read in the notes (1-based), or 0 if never opened. */
@@ -253,12 +256,6 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         if (web != null) web.evaluateJavascript("window.onAppResume && window.onAppResume()", null);
-    }
-
-    @Override
-    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        if (requestCode == NotesFile.REQ_SAVE) NotesFile.onSaveResult(this, resultCode, data);
     }
 
     @Override

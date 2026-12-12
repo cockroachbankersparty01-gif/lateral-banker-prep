@@ -16,6 +16,7 @@ import android.text.TextUtils;
 import android.text.style.StyleSpan;
 import android.view.Gravity;
 import android.view.ViewGroup;
+import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -57,6 +58,7 @@ public class PdfActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        getWindow().setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE);
         getWindow().setStatusBarColor(Color.parseColor("#0F1729"));
         screenW = getResources().getDisplayMetrics().widthPixels;
 
@@ -115,11 +117,6 @@ public class PdfActivity extends Activity {
         TextView contents = barButton("Contents", 14);
         contents.setOnClickListener(v -> showContents());
         bar.addView(contents);
-
-        TextView save = barButton("Download", 14);
-        save.setTextColor(Color.parseColor("#F29F1A"));
-        save.setOnClickListener(v -> NotesFile.save(this));
-        bar.addView(save);
 
         root.addView(bar, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(56)));
 
@@ -246,12 +243,6 @@ public class PdfActivity extends Activity {
 
     private int dp(int v) {
         return Math.round(v * getResources().getDisplayMetrics().density);
-    }
-
-    @Override
-    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        super.onActivityResult(requestCode, resultCode, data);
-        if (requestCode == NotesFile.REQ_SAVE) NotesFile.onSaveResult(this, resultCode, data);
     }
 
     @Override
