@@ -26,10 +26,11 @@ import java.util.Map;
  * Google Play subscriptions. Play Console must have two subscriptions, each with three base plans:
  *   premium       -> weekly (Rs 49), monthly (Rs 149), yearly (Rs 999)
  *   premium_plus  -> weekly (Rs 99), monthly (Rs 349), yearly (Rs 1,999)
+ *   job_alerts    -> monthly (Rs 29), yearly (Rs 299)      (job notifications only; also included in both plans above)
  * The plan the user owns ("free", "premium" or "plus") is saved so the app works offline.
  */
 final class Billing {
-    static final String PREMIUM = "premium", PLUS = "premium_plus";
+    static final String PREMIUM = "premium", PLUS = "premium_plus", ALERTS = "job_alerts";
     private static final String PREFS = "billing";
 
     interface Listener { void tierChanged(String tier); }
@@ -52,6 +53,11 @@ final class Billing {
 
     static String tier(Context c) {
         return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString("tier", "free");
+    }
+
+    /** Job alerts: the Job Alerts plan, or included in Premium / Premium Plus. */
+    static boolean alertsAllowed(Context c) {
+        return !"free".equals(tier(c)) || c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean("alerts", false);
     }
 
     private void setTier(String t) {
@@ -79,7 +85,7 @@ final class Billing {
 
     private void loadProducts() {
         List<QueryProductDetailsParams.Product> ps = new ArrayList<>();
-        for (String id : new String[]{PREMIUM, PLUS}) {
+        for (String id : new String[]{PREMIUM, PLUS, ALERTS}) {
             ps.add(QueryProductDetailsParams.Product.newBuilder().setProductId(id).setProductType(BillingClient.ProductType.SUBS).build());
         }
         client.queryProductDetailsAsync(QueryProductDetailsParams.newBuilder().setProductList(ps).build(), (r, list) -> {
@@ -108,7 +114,7 @@ final class Billing {
     }
 
     private void handle(List<Purchase> list) {
-        boolean plus = false, prem = false;
+        boolean plus = false, prem = false, alerts = false;
         for (Purchase p : list) {
             if (p.getPurchaseState() != Purchase.PurchaseState.PURCHASED) continue;
             if (!p.isAcknowledged()) {
@@ -116,7 +122,11 @@ final class Billing {
             }
             if (p.getProducts().contains(PLUS)) plus = true;
             if (p.getProducts().contains(PREMIUM)) prem = true;
+            if (p.getProducts().contains(ALERTS)) alerts = true;
         }
+        boolean oldAlerts = act.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean("alerts", false);
+        act.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean("alerts", alerts).apply();
+        if (alerts != oldAlerts && listener != null) act.runOnUiThread(() -> listener.tierChanged(tier(act)));
         setTier(plus ? "plus" : prem ? "premium" : "free");
     }
 
@@ -136,7 +146,7 @@ final class Billing {
             JSONObject out = new JSONObject();
             synchronized (details) {
                 if (details.isEmpty()) return "null";
-                for (String id : new String[]{PREMIUM, PLUS}) {
+                for (String id : new String[]{PREMIUM, PLUS, ALERTS}) {
                     JSONObject p = new JSONObject();
                     for (String b : new String[]{"weekly", "monthly", "yearly"}) {
                         ProductDetails.SubscriptionOfferDetails o = offer(details.get(id), b);

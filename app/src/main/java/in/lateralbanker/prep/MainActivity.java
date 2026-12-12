@@ -144,6 +144,12 @@ public class MainActivity extends Activity {
             return Billing.tier(MainActivity.this);
         }
 
+        /** True when job alerts are paid for (Job Alerts plan, Premium or Premium Plus). */
+        @JavascriptInterface
+        public boolean hasAlertsPlan() {
+            return Billing.alertsAllowed(MainActivity.this);
+        }
+
         /** Plan prices from Google Play (JSON), or "null" before they load. */
         @JavascriptInterface
         public String getPrices() {

@@ -206,7 +206,7 @@ final class JobAlerts {
     /** One check: download, compare with the last check, notify, remember. */
     static void check(Context c) throws Exception {
         JSONObject s = settings(c);
-        if (!s.optBoolean("on", false)) return;
+        if (!s.optBoolean("on", false) || !Billing.alertsAllowed(c)) return;   // a paid feature
         JSONArray jobs = new JSONObject(fetch(JOBS_URL)).getJSONArray("jobs");
         SharedPreferences p = prefs(c);
         JSONObject seen = new JSONObject(p.getString("seen", "{}"));
