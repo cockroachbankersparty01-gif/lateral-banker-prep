@@ -31,7 +31,7 @@ BANKS = [
     (r"\bboi\b|bank of india", "Bank of India", "boi"),
     (r"indian bank", "Indian Bank", "indianbank"),
     (r"central bank of india", "Central Bank of India", "cbi"),
-    (r"punjab (?:&|and) sind", "Punjab & Sind Bank", "psb"),
+    (r"punjab ?(?:&|and)? ?sind|\bpsb\b(?! ?(?:bank )?(?:clerk|po)\b)", "Punjab & Sind Bank", "psb"),
     (r"bank of maharashtra", "Bank of Maharashtra", "bom"),
     (r"\biob\b|indian overseas bank", "Indian Overseas Bank", "iob"),
     (r"\buco\b", "UCO Bank", "uco"),
