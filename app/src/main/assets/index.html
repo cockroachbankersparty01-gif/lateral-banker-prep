@@ -297,7 +297,7 @@ header{padding-bottom:14px!important}
       <button id="chatclose" type="button" aria-label="Close chat">✕</button>
     </div>
     <div id="chatbody">
-      <p class="stat" id="chatintro" style="margin-bottom:10px">Type your question or tap a suggestion, then tap Ask ChatGPT. Your question goes with exam-mentor instructions.</p>
+      <p class="stat" id="chatintro" style="margin-bottom:10px">Type your question or tap a suggestion, then tap Ask.</p>
       <div id="chatlog"></div>
       <div class="chips" id="sugg" style="margin:4px 0 6px"></div>
     </div>
@@ -306,8 +306,7 @@ header{padding-bottom:14px!important}
       <button class="btn" id="chatsend" aria-label="Ask here">Ask here</button>
     </form>
     <div id="aiapps">
-      <a class="aib gptmain" data-ai="chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener"><i style="background:#10a37f">G</i>Ask ChatGPT (free)</a>
-      <details class="moreai"><summary>More AI apps</summary>
+      <details class="moreai"><summary>Open in another AI app</summary>
       <div class="aig">
         <a class="aib" data-ai="gemini" href="https://gemini.google.com/app" target="_blank" rel="noopener"><i style="background:#4b6ef5">✦</i>Gemini</a>
         <a class="aib" data-ai="claude" href="https://claude.ai/new" target="_blank" rel="noopener"><i style="background:#d97757">C</i>Claude</a>
@@ -316,7 +315,7 @@ header{padding-bottom:14px!important}
         <button class="aib" type="button" id="aicopy"><i style="background:#667085">⧉</i>Copy</button>
       </div></details>
     </div>
-    <p class="note" id="chatnote" style="padding:0 14px 10px;margin:0">Opens ChatGPT with your question and exam context already typed – free with your own ChatGPT account (free-plan usage limits apply). AI answers may contain errors – check official sources.</p>
+    <p class="note" id="chatnote" style="padding:0 14px 10px;margin:0">Answers appear right here. You can also open your question in another AI app. AI answers may contain errors – check official sources.</p>
   </div>
 </div>
 <div class="toast" id="toast"></div>
@@ -538,7 +537,7 @@ function closeChat(){$("chatwrap").classList.add("hide");$("fab").classList.remo
 $("fab").onclick=openChat;$("chatclose").onclick=()=>{if(PANEL_OPEN){try{Android.closePanel();}catch(e){}setPanelUi(false);return;}closeChat();};
 $("chatwrap").onclick=e=>{if(e.target.id==="chatwrap")closeChat();};
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("chatwrap").classList.contains("hide"))closeChat();});
-const SUGG=["Explain the October 2026 MPC decision","Difference between SDF and MSF?","What is asked in SBI CBO interview?","Which openings are open now?","SARFAESI steps for a Scale III branch head","Make 5 MCQs on KYC"];
+const SUGG=["Explain the December 2026 MPC decision","Difference between SDF and MSF?","What is asked in SBI CBO interview?","Which openings are open now?","SARFAESI steps for a Scale III branch head","Make 5 MCQs on KYC"];
 $("sugg").innerHTML=SUGG.map(q=>`<button class="chip" type="button">${esc(q)}</button>`).join("");
 $("sugg").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;$("chatin").value=b.textContent;$("chatin").dispatchEvent(new Event("input"));$("chatin").focus();};
 $("chatform").onsubmit=e=>{e.preventDefault();sendChat();};
@@ -583,7 +582,7 @@ async function sendChat(){
     bot.content=r.text||bot.content||"Sorry, I couldn't answer that.";bot.src=r.sources||[];bot.qs=r.queries||[];
   }catch(e){
     bot.err=true;
-    bot.content=e&&e.code==="rate_limited"?"The free AI limit is busy right now. Please wait a minute or use Ask ChatGPT.":e&&e.code==="not_granted"?"The chatbot isn't enabled for this view.":(e&&e.text)||"Something went wrong. Please try again.";
+    bot.content=e&&e.code==="rate_limited"?"The free AI limit is busy right now. Please wait a minute or open it in another AI app.":e&&e.code==="not_granted"?"The chatbot isn't enabled for this view.":(e&&e.text)||"Something went wrong. Please try again.";
   }
   chatBusy=false;$("chatsend").disabled=false;drawChat();
 }
@@ -617,7 +616,7 @@ document.querySelectorAll("#aiapps a.aib").forEach(a=>a.addEventListener("click"
   if(!AI_PREFILL[k])toast(ok?`Question copied – paste it in ${AI_NAME[k]}`:`Opening ${AI_NAME[k]} – type your question there`);
 }));
 $("aicopy").onclick=async()=>{if(!$("chatin").value.trim()){toast("Type your question first");return;}toast(await aiCopy()?"Question copied – paste it in any AI app":"Couldn't copy – select the text and copy it");};
-(function(){try{const k=localStorage.getItem("lbp_ai");const a=k&&k!=="chatgpt"&&document.querySelector(`#aiapps .aig a[data-ai="${k}"]`);if(a){a.classList.add("fav");a.parentNode.prepend(a);}}catch(_){}})();
+(function(){try{const k=localStorage.getItem("lbp_ai");const a=k&&document.querySelector(`#aiapps .aig a[data-ai="${k}"]`);if(a){a.classList.add("fav");a.parentNode.prepend(a);}}catch(_){}})();
 
 // ---- Live data for the Android app: the phone itself checks Google News and official career pages (no Claude, no server) ----
 const LIVE_KEY="lbp_live_v2",SEEN_KEY="lbp_live_first";
@@ -1278,7 +1277,7 @@ let MENTOR_URL="";
 try{MENTOR_URL=localStorage.getItem("lbp_mentor")||"";}catch(e){}
 function mentorUi(){const on=!!MENTOR_URL;$("chatsend").style.display="";
   $("chatsend").textContent="Ask";
-  $("chatnote").textContent=on?"Answers come from Google Gemini with live Google Search (free tier), with sources shown under each answer; busy times may hit daily limits – then use Ask ChatGPT. Don't share personal or account details. AI answers may contain errors – check official sources.":"Ask: Google's free AI answer – it searches Google and shows source links right here in Ask Mentor (tap ✕ to return to the chat). Or use ChatGPT. AI answers may contain errors – check official sources.";
+  $("chatnote").textContent=on?"Answers come from Google Gemini with live Google Search (free tier), with sources shown under each answer; busy times may hit daily limits – then open it in another AI app. Don't share personal or account details. AI answers may contain errors – check official sources.":"Ask: Google's free AI answer – it searches Google and shows source links right here in Ask Mentor (tap ✕ to return to the chat). AI answers may contain errors – check official sources.";
   $("chatintro").textContent=on?"Ask anything about banking awareness, RBI policy, JAIIB/CAIIB, promotions, exam pattern or interviews – answers appear right here.":"Type your question or tap a suggestion, then tap Ask. You'll get the best answer from a Google search with source links, without leaving the app.";}
 (async()=>{mentorUi();try{const r=await fetch(CONFIG_URL+"?t="+Date.now(),{cache:"no-store"});if(r.ok){const c=await r.json();const u=/^https:\/\//.test(c.mentorUrl||"")?c.mentorUrl:"";MENTOR_URL=u;try{localStorage.setItem("lbp_mentor",u);}catch(e){}mentorUi();}}catch(e){}})();
 function mentorCtx(){
@@ -1292,7 +1291,7 @@ async function workerSample(hist,opts){
   const r=await fetch(MENTOR_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:hist,context:mentorCtx()}),signal:opts&&opts.signal});
   if(r.status===429)throw{code:"rate_limited"};
   let d={};try{d=await r.json();}catch(e){}
-  if(!r.ok)throw{code:"error",text:"The in-app mentor is unavailable right now. Please use Ask ChatGPT."};
+  if(!r.ok)throw{code:"error",text:"The in-app mentor is unavailable right now. Please try again later or open it in another AI app."};
   if(opts&&opts.onText)opts.onText({text:d.text||""});
   return {text:d.text||"",sources:d.sources||[],queries:d.queries||[]};
 }
