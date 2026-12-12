@@ -21,7 +21,7 @@ from update_jobs import TODAY, bank_of, in_scope, kw, pdate, scale_of  # noqa: E
 from official import fetch, last_date_in, text_of  # noqa: E402
 
 SITE = "https://sarkariresult.com.cm/"
-LISTS = {"job": ["latest-jobs/", ""], "admit": ["admit-card/"], "result": ["result/"]}
+LISTS = {"home": [""], "job": ["latest-jobs/"], "admit": ["admit-card/"], "result": ["result/"]}
 OFFICIAL = [
     "sbi.bank.in", "sbi.co.in", "bankofbaroda.bank.in", "bankofbaroda.in", "unionbankofindia.bank.in", "unionbankofindia.co.in",
     "pnb.bank.in", "pnbindia.in", "canarabank.bank.in", "canarabank.com", "bankofindia.bank.in", "bankofindia.co.in",
@@ -152,33 +152,55 @@ def main():
         print(f"   ADDED {j['id']}")
 
     # 2) admit cards / interview letters / results -> stage of an existing opening
+    def tags(t):
+        t = t.lower()
+        g = {k for k, p in [("so", r"\bso\b|specialist|\bsco\b|\bspl\b"), ("lbo", r"\blbo\b|local bank officer"),
+                            ("ga", r"grade.?a\b|assistant manager"), ("gb", r"grade.?b\b"), ("rrb", r"\brrb|regional rural"),
+                            ("cbo", r"\bcbo\b|circle based"), ("mt", r"management trainee")] if re.search(p, t)}
+        r = set(re.findall(r"\b(xi{0,3}v?|xv|xvi|xvii|xviii|xix|xx)\b", t)) - {"x", ""}
+        return g, r
+
     for kind in ("admit", "result"):
         pat = r"admit|interview|call letter" if kind == "admit" else r"result|score|marks|merit"
         items = {h: t for h, t in allitems.items() if re.search(pat, t, re.I)}
         print(f"{kind} leads:", len(items))
         for href, title in items.items():
             bank, _ = bank_of(title)
-            if not bank or not re.search(r"officer|manager|specialist|\bso\b|grade|scale|lbo|cbo|management trainee", title, re.I):
+            if not bank or not in_scope(title):
                 continue
-            tw = twin_of(bank, title)
-            # a result / admit card can only belong to an opening whose applications have closed
-            if not tw or tw.get("stageLead") == href or (tw.get("lastDate") and tw["lastDate"] >= TODAY.isoformat()):
+            g, r = tags(title)
+            if not g:
+                continue
+            cands = []
+            for j in jobs:
+                if j["bank"] != bank or j.get("stageType") == "final" or (j.get("lastDate") and j["lastDate"] >= TODAY.isoformat()):
+                    continue
+                jg, jr = tags(j["post"] + " " + j.get("scale", ""))
+                if not (g & jg) or (r and jr and not (r & jr)):
+                    continue
+                cands.append(j)
+            if len(cands) != 1:   # none, or ambiguous: leave it
+                continue
+            tw = cands[0]
+            m = re.search(r"((?:stage-?\s*[iv12]+|phase-?\s*[iv12]+|pre|prelims?|mains|final|interview)\s+)?(result|admit card|interview letter|call letter|score card)", title, re.I)
+            what = (m.group(0) if m else ("result" if kind == "result" else "admit card")).strip()
+            word = re.sub(r"(?i)\s*(letter|card)$", "", what.split()[-1]).lower()
+            if tw.get("stageLead") == href or re.search(re.escape(what), tw.get("stage", ""), re.I) or \
+               (word in tw.get("stage", "").lower() and not re.search(r"mains|final|interview", what, re.I)):
                 continue
             _, links, _ = post_page(href)
-            ok = next((u for l, u in links if not APPLY_ONLY.search(u) or kind == "admit"), None)
+            ok = next((u for l, u in links if kind == "admit" or not APPLY_ONLY.search(u)), None)
             if not ok or not fetch(ok, 1):
                 print(f"  not verified (no working official link): {title[:70]}")
                 continue
-            final = kind == "result" and re.search(r"final|marks|merit|selection", title, re.I)
-            what = ("Final result" if final else "Result") if kind == "result" else \
-                   ("Interview call letters" if re.search(r"interview", title, re.I) else "Admit card")
-            tw["stage"] = f"{what} out ({TODAY.strftime('%d.%m.%Y')}) – check the official site"
+            final = kind == "result" and re.search(r"final|merit|selection", title, re.I)
+            tw["stage"] = f"{what[0].upper() + what[1:]} out – see the official site"
             tw["stageType"] = "final" if final else "in-process"
             tw["resultDate"] = TODAY.isoformat()
             tw["resultLink"] = ok
             tw["stageLead"] = href
             staged += 1
-            print(f"   stage {tw['id']}: {tw['stage']} (verified {urlparse(ok).netloc})")
+            print(f"   stage {tw['id']}: {tw['stage']} (verified on {urlparse(ok).netloc}) <- {title[:60]}")
 
     print(f"sarkariresult leads: added {added}, stages updated {staged}")
     if not dry and (added or staged):
