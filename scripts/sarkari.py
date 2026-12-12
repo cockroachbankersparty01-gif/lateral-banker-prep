@@ -93,7 +93,14 @@ def main():
         return max(cands, key=lambda c: c[0])[1] if cands else None
 
     # 1) new openings
-    items = listing("job")
+    allitems = {}
+    for k in LISTS:
+        allitems.update(listing(k))
+    if "--dry" in sys.argv:
+        for h, t in allitems.items():
+            if bank_of(t)[0]:
+                print("   lead:", t[:90], "|", urlparse(h).path)
+    items = {h: t for h, t in allitems.items() if not re.search(r"result|admit|answer|interview|syllabus|score|call letter", t, re.I)}
     print("job leads:", len(items))
     for href, title in items.items():
         bank, slug = bank_of(title)
@@ -146,7 +153,8 @@ def main():
 
     # 2) admit cards / interview letters / results -> stage of an existing opening
     for kind in ("admit", "result"):
-        items = listing(kind)
+        pat = r"admit|interview|call letter" if kind == "admit" else r"result|score|marks|merit"
+        items = {h: t for h, t in allitems.items() if re.search(pat, t, re.I)}
         print(f"{kind} leads:", len(items))
         for href, title in items.items():
             bank, _ = bank_of(title)
