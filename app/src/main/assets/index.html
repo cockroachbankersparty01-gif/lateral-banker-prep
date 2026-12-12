@@ -134,6 +134,30 @@ details.sd summary .tag{margin-left:auto;font-weight:600}
 .msrc .msh{font-weight:700;color:var(--mut);text-transform:uppercase;font-size:11px;letter-spacing:.05em;margin-bottom:2px}
 .msrc a{display:block;color:var(--navy2);padding:3px 0;word-break:break-word}
 .msrc .mq{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.msrc .mq a.chip{display:inline-block;font-size:12px;padding:4px 10px;text-decoration:none}
+/* bottom navigation */
+nav#nav{position:fixed;left:0;right:0;bottom:0;z-index:44;margin:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;overflow:visible;background:#0F1729;border-top:1px solid rgba(255,255,255,.08);padding:4px 4px calc(4px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(15,23,41,.18)}
+nav#nav>button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;padding:6px 2px;border:0;border-radius:12px;background:none;color:#9fb0cf;font:600 11.5px Inter,sans-serif;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent}
+nav#nav>button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+nav#nav>button.on{color:#fff}
+nav#nav>button.on::before{content:"";position:absolute;top:2px;left:50%;width:42px;height:30px;transform:translateX(-50%);border-radius:15px;background:rgba(232,119,46,.22);z-index:-1}
+nav#nav>button.on svg{color:var(--acc)}
+nav#nav .nb{position:absolute;top:4px;left:calc(50% + 8px);min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--acc);color:#fff;font:700 10px/17px Inter,sans-serif;text-align:center}
+#navsheet{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom));z-index:43;margin:0 auto;max-width:720px;background:#fff;border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(15,23,41,.25);padding:10px 14px 16px;transform:translateY(110%);transition:transform .25s cubic-bezier(.2,.8,.2,1);visibility:hidden}
+#navsheet.open{transform:none;visibility:visible}
+#navsheet .grab{width:38px;height:4px;border-radius:2px;background:#d5dbe6;margin:0 auto 10px}
+#navsheet h3{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut);margin:0 4px 8px}
+#navsheet .g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#navsheet button{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border:1px solid var(--line);border-radius:14px;background:#f8fafc;color:var(--ink);font:600 12.5px Inter,sans-serif;cursor:pointer;text-align:center}
+#navsheet button svg{width:24px;height:24px;fill:none;stroke:var(--navy2);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#navsheet button.on{border-color:var(--acc);background:#fff4ec;color:var(--acc)}
+#navsheet button.on svg{stroke:var(--acc)}
+#navdim{position:fixed;inset:0;z-index:42;background:rgba(15,23,41,.35);opacity:0;pointer-events:none;transition:opacity .25s}
+#navdim.open{opacity:1;pointer-events:auto}
+main{padding-bottom:150px!important}
+#fab{bottom:calc(78px + env(safe-area-inset-bottom))!important}
+.toast{bottom:calc(140px + env(safe-area-inset-bottom))!important;max-width:86vw;text-align:center}
+header{padding-bottom:14px!important}
+
 </style>
 </head>
 <body>
@@ -896,7 +920,9 @@ function newsToggleSave(k){let s=newsSaved();const i=s.findIndex(x=>newsKey(x.t)
   if(i>=0)s.splice(i,1);else{const it=(NEWS&&NEWS.items||[]).find(x=>newsKey(x.t)===k);if(it)s.unshift(it);}
   try{localStorage.setItem(NEWS_SAVED,JSON.stringify(s.slice(0,300)));}catch(e){}renderNews();}
 function newsNewCount(){return (NEWS&&NEWS.items||[]).filter(i=>(i.fs||0)>NEWS_SEEN_AT&&NEWS_SEEN_AT).length;}
-function newsBadge(){const b=$("nav").querySelector('[data-v="news"]');if(!b)return;const n=$("v-news").classList.contains("hide")?newsNewCount():0;b.textContent=n?`Banking Updates (${n>99?"99+":n})`:"Banking Updates";}
+function newsBadge(){const b=$("nav").querySelector('[data-v="news"]');if(!b)return;const n=$("v-news").classList.contains("hide")?newsNewCount():0;
+  if(!b.querySelector("svg")){b.textContent=n?`Banking Updates (${n>99?"99+":n})`:"Banking Updates";return;}
+  let s=b.querySelector(".nb");if(!n){if(s)s.remove();return;}if(!s){s=document.createElement("span");s.className="nb";b.appendChild(s);}s.textContent=n>99?"99+":n;}
 function newsDayLabel(ms){const d=new Date(ms),t=new Date();const ds=d.toDateString(),y=new Date(t-864e5).toDateString();
   const s=d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});return ds===t.toDateString()?"Today · "+s:ds===y?"Yesterday · "+s:d.toLocaleDateString("en-IN",{weekday:"short"})+" · "+s;}
 function newsItemHtml(i,saved){
@@ -1380,6 +1406,43 @@ $("a-save").onclick=()=>{
   ["a-q","a-o","a-c","a-e","a-src"].forEach(i=>$(i).value="");upd();toast("Question saved to your bank");
 };
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200);}
+
+// ---- bottom navigation: 4 main sections + More sheet (the buttons stay inside #nav, so all existing tab code keeps working) ----
+(function(){
+  const NAV=$("nav"),hasNews=!!NAV.querySelector('[data-v="news"]');
+  const I={jobs:'<path d="M4 8h16v11H4z"/><path d="M9 8V5h6v3"/><path d="M4 13h16"/>',news:'<path d="M5 5h11v14H6a1 1 0 0 1-1-1z"/><path d="M16 9h3v9a1 1 0 0 1-2 0V9"/><path d="M8 9h5M8 12h5M8 15h3"/>',
+    home:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/>',study:'<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',
+    cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',pat:'<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="5" cy="6" r="1"/><circle cx="5" cy="12" r="1"/><circle cx="5" cy="18" r="1"/>',
+    gist:'<path d="M5 19L19 5"/><circle cx="7" cy="7" r="2"/><circle cx="17" cy="17" r="2"/>',mistakes:'<path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17v.5"/>',
+    add:'<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/>',more:'<circle cx="6" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="18" cy="12" r="1.3"/>'};
+  const SHORT={jobs:"Jobs",news:"Updates",home:"Practice",study:"Study",gist:"Policy",cal:"Calendar",pat:"Pattern",mistakes:"Mistakes",add:"Add Q"};
+  const FULL={jobs:"Latest Jobs",news:"Banking Updates",home:"Practice",study:"Study",cal:"Exam Calendar",pat:"Exam Pattern",gist:"Policy Gist",mistakes:"My Mistakes",add:"Add Question"};
+  const MAIN=hasNews?["jobs","news","home","study"]:["jobs","home","study","gist"];
+  const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]||I.more}</svg>`;
+  const btns=[...NAV.querySelectorAll("button[data-v]")];
+  const dim=document.createElement("div");dim.id="navdim";document.body.appendChild(dim);
+  const sheet=document.createElement("div");sheet.id="navsheet";sheet.innerHTML='<div class="grab"></div><h3>More sections</h3><div class="g"></div>';
+  NAV.innerHTML="";document.body.appendChild(NAV);   // nav leaves the header and sits at the bottom
+  MAIN.forEach(v=>{const b=btns.find(x=>x.dataset.v===v);if(!b)return;b.innerHTML=svg(v)+`<span>${SHORT[v]}</span>`;b.setAttribute("aria-label",FULL[v]);NAV.appendChild(b);});
+  const more=document.createElement("button");more.type="button";more.id="navmore";more.innerHTML=svg("more")+"<span>More</span>";more.setAttribute("aria-label","More sections");
+  btns.filter(b=>!MAIN.includes(b.dataset.v)).forEach(b=>{b.innerHTML=svg(b.dataset.v)+`<span>${FULL[b.dataset.v]||b.textContent}</span>`;sheet.querySelector(".g").appendChild(b);});
+  NAV.appendChild(more);NAV.appendChild(sheet);
+  const close=()=>{sheet.classList.remove("open");dim.classList.remove("open");};
+  NAV.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+    if(b===more){e.stopImmediatePropagation();const o=!sheet.classList.contains("open");sheet.classList.toggle("open",o);dim.classList.toggle("open",o);return;}
+    close();},true);
+  dim.onclick=close;
+  const _show=show;
+  show=function(v){_show(v);const k=(v==="quiz"||v==="result")?"home":v;
+    NAV.querySelectorAll("button[data-v]").forEach(b=>b.classList.toggle("on",b.dataset.v===k));
+    more.classList.toggle("on",!MAIN.includes(k)&&!!sheet.querySelector(`[data-v="${k}"]`));};
+  if(hasNews&&typeof newsBadge==="function"){
+    newsBadge=function(){const b=NAV.querySelector('[data-v="news"]');if(!b)return;const n=$("v-news").classList.contains("hide")?newsNewCount():0;
+      let s=b.querySelector(".nb");if(!n){if(s)s.remove();return;}if(!s){s=document.createElement("span");s.className="nb";b.appendChild(s);}s.textContent=n>99?"99+":n;};
+    try{newsBadge();}catch(e){}
+  }
+})();
+
 </script>
 </body>
 </html>
