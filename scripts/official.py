@@ -126,17 +126,34 @@ def text_of(url):
     return BeautifulSoup(r.text, "html.parser").get_text(" ", strip=True)[:20000]
 
 
+LABEL = re.compile(r"last\s*(?:date|day)|closing\s*date|closure\s*of|on\s*or\s*before|close[sd]?\s*on", re.I)
+NOTAPPLY = re.compile(r"print|admit|call\s*letter|exam(?!ination\s*fee)|interview|refund|eligib|\bage\b|cut.?off|experience|result|hard\s*copy", re.I)
+
+
 def last_date_in(text):
-    """Earliest date that follows a 'last date ... application' phrase; None if not stated."""
+    """Earliest closing date for applications stated in the text; None if not stated."""
     text = " ".join(text.split())
     found = []
-    for m in LASTPHRASE.finditer(text):
-        tail = text[m.end():m.end() + 40]
-        if re.search(r"print|admit|exam|interview|fee refund", text[m.start():m.end()], re.I):
+    for m in LABEL.finditer(text):
+        win = text[m.end():m.end() + 220]
+        d = re.search(DATE, win)
+        if not d:
             continue
-        d = re.match(r"\s*[:\-–(]*\s*" + DATE, tail)
-        if d and pdate(d.group(1)):
-            found.append(pdate(d.group(1)))
+        gap = text[m.start():m.end() + d.start()]
+        if NOTAPPLY.search(gap) or not re.search(r"appl|regist|submi|fee|online|receipt|resume", gap + " " + text[max(0, m.start() - 40):m.start()], re.I):
+            continue
+        x = pdate(d.group(1))
+        # "08.08.2026 to 24.08.2026": the closing date is the second one
+        r = re.match(r"\s*(?:to|till|-|–)\s*" + DATE, win[d.end():])
+        if r and pdate(r.group(1)):
+            x = pdate(r.group(1))
+        if x:
+            found.append(x)
+    # "Online Registration 08.08.2026 to 24.08.2026"
+    for m in re.finditer(r"(?:online\s*registration|registration\s*of\s*application|online\s*application)[^0-9]{0,40}" + DATE + r"\s*(?:to|till|-|–)\s*" + DATE, text, re.I):
+        x = pdate(m.group(2))
+        if x:
+            found.append(x)
     found = [d for d in found if TODAY - dt.timedelta(days=200) <= d <= TODAY + dt.timedelta(days=120)]
     return min(found) if found else None
 
