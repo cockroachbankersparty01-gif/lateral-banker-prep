@@ -158,6 +158,19 @@ main{padding-bottom:150px!important}
 .toast{bottom:calc(140px + env(safe-area-inset-bottom))!important;max-width:86vw;text-align:center}
 header{padding-bottom:14px!important}
 
+/* job alerts card */
+.alc{border:1.5px solid var(--navy2)}
+.alc .alhead{display:flex;align-items:center;gap:10px}
+.alc .alhead h2{margin:0;font-size:16px;flex:1}
+.sw{position:relative;width:46px;height:26px;border-radius:13px;background:#cfd6e3;border:0;flex:none;cursor:pointer;transition:background .2s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .2s}
+.sw.on{background:var(--ok)}.sw.on::after{left:23px}
+.alopt{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.alopt input{width:18px;height:18px;accent-color:var(--navy2);flex:none}
+.alopt small{display:block;color:var(--mut);font-size:12px}
+.albanks{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.albanks .chip{font-size:12.5px;padding:5px 10px}
+
 </style>
 </head>
 <body>
@@ -1405,6 +1418,51 @@ $("a-save").onclick=()=>{
   ["a-q","a-o","a-c","a-e","a-src"].forEach(i=>$(i).value="");upd();toast("Question saved to your bank");
 };
 function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200);}
+
+// ---- Job alerts: settings card on the Jobs tab. The Android app checks the jobs list every few hours in the background
+//      and notifies new openings, admit cards / results and last-date reminders. ----
+const AL_BANKS=[["State Bank of India","SBI"],["Bank of Baroda","BoB"],["Union Bank of India","Union"],["Punjab National Bank","PNB"],["Canara Bank","Canara"],
+  ["Bank of India","BoI"],["Indian Bank","Indian Bank"],["Central Bank of India","Central"],["Punjab & Sind Bank","PSB"],["Bank of Maharashtra","BoM"],
+  ["Indian Overseas Bank","IOB"],["UCO Bank","UCO"],["IBPS","IBPS"],["Reserve Bank of India","RBI"],["SIDBI","SIDBI"],["EXIM Bank","EXIM"],["NABARD","NABARD"],
+  ["SEBI","SEBI"],["PFRDA","PFRDA"],["IRDAI","IRDAI"],["National Housing Bank","NHB"]];
+const AL_DEF={on:false,newJobs:true,stages:true,deadlines:true,banks:[]};
+let alOpen=false;
+const alNative=()=>!!(window.Android&&Android.getAlerts);
+function alGet(){try{const r=alNative()?Android.getAlerts():localStorage.getItem("lbp_alerts");return Object.assign({},AL_DEF,r?JSON.parse(r):{});}catch(e){return Object.assign({},AL_DEF);}}
+function alSet(a){const s=JSON.stringify(a);try{if(alNative())Android.setAlerts(s);else localStorage.setItem("lbp_alerts",s);}catch(e){}}
+function alSummary(a){if(!a.on)return "Off – switch on to get notified about new openings, admit cards, results and last dates.";
+  const what=[a.newJobs&&"new openings",a.stages&&"admit cards & results",a.deadlines&&"last-date reminders"].filter(Boolean).join(", ")||"nothing selected";
+  return `On · ${what} · ${a.banks.length?a.banks.length+" bank"+(a.banks.length>1?"s":""):"all banks"}`;}
+function alertsCard(){
+  const a=alGet();
+  let h=`<div class="card alc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts</h2>
+    <button type="button" class="sw ${a.on?"on":""}" data-al="on" role="switch" aria-checked="${a.on}" aria-label="Job alerts on or off"></button></div>
+    <p class="stat" style="margin-top:6px;font-size:13px">${esc(alSummary(a))}</p>`;
+  h+=`<button type="button" class="chip" data-al="toggle" style="margin-top:8px">${alOpen?"Hide settings ▲":"Alert settings ▼"}</button>`;
+  if(alOpen){
+    const opt=(k,t,s)=>`<label class="alopt"><input type="checkbox" data-alk="${k}" ${a[k]?"checked":""}><span>${t}<small>${s}</small></span></label>`;
+    h+=`<div style="margin-top:8px">${opt("newJobs","New openings","As soon as a new officer / specialist / lateral opening is listed")}
+      ${opt("stages","Admit cards, interviews & results","When an opening you could have applied for moves to the next stage")}
+      ${opt("deadlines","Last-date reminders","2 days before and on the last day to apply")}
+      <div class="alopt" style="display:block"><span>Banks<small>Tap to choose. None selected = all banks.</small></span>
+      <div class="albanks">${AL_BANKS.map(([n,s])=>`<button type="button" class="chip ${a.banks.includes(n)?"on":""}" data-alb="${esc(n)}">${esc(s)}</button>`).join("")}</div></div>
+      ${alNative()&&Android.testAlert?'<button type="button" class="btn sec" data-al="test" style="width:100%;margin-top:10px">Send a test alert</button>':""}
+      <p class="stat" style="font-size:12px;margin-top:8px">${alNative()?"The app checks for updates about every 4 hours, even when it's closed. Allow notifications when your phone asks.":"Alerts are sent by the Lateral Banker Prep Android app – a web page can't notify your phone. Your choices here are a preview."}</p></div>`;
+  }
+  return h+"</div>";
+}
+function alRedraw(){const c=$("alcard");if(c)c.outerHTML=alertsCard();}
+document.addEventListener("click",e=>{
+  const c=e.target.closest&&e.target.closest("#alcard");if(!c)return;
+  const b=e.target.closest("[data-al],[data-alb]");if(!b)return;
+  const a=alGet();
+  if(b.dataset.al==="toggle"){alOpen=!alOpen;alRedraw();return;}
+  if(b.dataset.al==="on"){a.on=!a.on;alSet(a);if(a.on){alOpen=true;toast(alNative()?"Job alerts on":"Saved – alerts work in the Android app");}else toast("Job alerts off");alRedraw();return;}
+  if(b.dataset.al==="test"){try{Android.testAlert();}catch(_){}return;}
+  if(b.dataset.alb){const n=b.dataset.alb,i=a.banks.indexOf(n);if(i>=0)a.banks.splice(i,1);else a.banks.push(n);alSet(a);alRedraw();}
+});
+document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.alk;if(!k)return;const a=alGet();a[k]=e.target.checked;alSet(a);alRedraw();});
+(function(){const _rj=renderJobs;renderJobs=function(){_rj();const box=$("jobs");if(box&&!$("alcard"))box.insertAdjacentHTML("afterbegin",alertsCard());};})();
 
 // ---- bottom navigation: 4 main sections + More sheet (the buttons stay inside #nav, so all existing tab code keeps working) ----
 (function(){

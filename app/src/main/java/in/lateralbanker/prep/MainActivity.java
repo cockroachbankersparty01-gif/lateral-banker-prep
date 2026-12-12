@@ -51,6 +51,8 @@ public class MainActivity extends Activity {
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE);
         getWindow().setStatusBarColor(Color.parseColor("#0F1729"));
 
+        if (JobAlerts.settings(this).optBoolean("on", false)) JobAlerts.schedule(this);
+
         web = new WebView(this);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -112,6 +114,30 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void saveNotes() {
             openNotes();
+        }
+
+        /** Job alert settings (JSON) for the Jobs tab card. */
+        @JavascriptInterface
+        public String getAlerts() {
+            return JobAlerts.settings(MainActivity.this).toString();
+        }
+
+        /** Saves job alert settings; switching on asks for notification permission (Android 13+) and starts the background check. */
+        @JavascriptInterface
+        public void setAlerts(String json) {
+            JobAlerts.saveSettings(MainActivity.this, json);
+            try {
+                if (new JSONObject(json).optBoolean("on", false)) runOnUiThread(MainActivity.this::askNotifyPermission);
+            } catch (Exception ignored) { }
+        }
+
+        /** Shows a sample notification so the user can see alerts work. */
+        @JavascriptInterface
+        public void testAlert() {
+            runOnUiThread(() -> {
+                if (!JobAlerts.canNotify(MainActivity.this)) { askNotifyPermission(); return; }
+                JobAlerts.test(MainActivity.this);
+            });
         }
 
         /** Last page the user read in the notes (1-based), or 0 if never opened. */
@@ -256,6 +282,21 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         if (web != null) web.evaluateJavascript("window.onAppResume && window.onAppResume()", null);
+    }
+
+    void askNotifyPermission() {
+        if (android.os.Build.VERSION.SDK_INT >= 33 && !JobAlerts.canNotify(this)) {
+            requestPermissions(new String[]{android.Manifest.permission.POST_NOTIFICATIONS}, 7300);
+        }
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        if (requestCode == 7300 && web != null) {
+            boolean ok = grantResults.length > 0 && grantResults[0] == android.content.pm.PackageManager.PERMISSION_GRANTED;
+            web.evaluateJavascript("window.toast && toast(" + JSONObject.quote(ok ? "Job alerts on" : "Notifications are blocked – allow them in Settings › Apps › Lateral Banker Prep") + ")", null);
+        }
     }
 
     @Override
