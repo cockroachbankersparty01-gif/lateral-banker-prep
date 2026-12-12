@@ -29,6 +29,8 @@ jobs:
         run: python scripts/update_jobs.py data/jobs.json
       - name: Check the banks' own recruitment pages
         run: python scripts/official.py data/jobs.json || echo "Official-page check failed; keeping job-site data"
+      - name: Leads from sarkariresult.com.cm, verified on the official sites
+        run: python scripts/sarkari.py data/jobs.json || echo "Lead check failed; keeping data"
       - name: Check the file is valid
         run: python -c "import json; json.load(open('data/jobs.json')); print('ok')"
       - name: Save changes

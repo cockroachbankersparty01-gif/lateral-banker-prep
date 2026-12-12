@@ -190,7 +190,8 @@ def main():
                (re.search(word + r"\w*\s+(?:out|declared|released|published)", tw.get("stage", ""), re.I) and not re.search(r"mains|final|interview", what, re.I)):
                 continue
             _, links, _ = post_page(href)
-            ok = next((u for l, u in links if kind == "admit" or not APPLY_ONLY.search(u)), None)
+            want = r"admit|call letter|interview|download" if kind == "admit" else r"result|score|marks|merit|selected|list"
+            ok = next((u for l, u in links if re.search(want, l, re.I) and not re.search(r"official website", l, re.I)), None)
             if not ok or not fetch(ok, 1):
                 print(f"  not verified (no working official link): {title[:70]}")
                 continue
