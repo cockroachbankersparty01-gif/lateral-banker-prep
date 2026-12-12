@@ -59,7 +59,6 @@ public class PdfActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE);
-        getWindow().setStatusBarColor(Color.parseColor("#0F1729"));
         screenW = getResources().getDisplayMetrics().widthPixels;
 
         try {
@@ -145,6 +144,7 @@ public class PdfActivity extends Activity {
         });
         root.addView(web, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
         setContentView(root);
+        Bars.apply(this, root);
         web.loadUrl("file:///android_asset/pdfview.html");
     }
 

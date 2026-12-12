@@ -52,7 +52,6 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         // no screenshots, screen recording or screen casting of the app
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE);
-        getWindow().setStatusBarColor(Color.parseColor("#0F1729"));
 
         JobAlerts.schedule(this);              // job alerts (if on) and study reminders
         Engage.opened(this);
@@ -96,6 +95,11 @@ public class MainActivity extends Activity {
         adBox.setBackgroundColor(Color.parseColor("#0F1729"));
         outer.addView(adBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
         setContentView(outer);
+        Bars.apply(this, outer);
+        // back gesture (Android 13+; required behaviour when targeting Android 16)
+        if (android.os.Build.VERSION.SDK_INT >= 33) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::handleBack);
+        }
         Ads.start(this, adBox);
         billing = new Billing(this, t -> {
             Ads.setOff(MainActivity.this, adBox, "plus".equals(t));
@@ -408,13 +412,17 @@ public class MainActivity extends Activity {
     }
 
     @Override
-    public void onBackPressed() {
+    public void onBackPressed() {      // Android 12 and older
+        handleBack();
+    }
+
+    private void handleBack() {
         if (panelOpen()) {
             if (panel.canGoBack()) panel.goBack();
             else hidePanel(true);
             return;
         }
         if (web.canGoBack()) web.goBack();
-        else super.onBackPressed();
+        else finish();
     }
 }
