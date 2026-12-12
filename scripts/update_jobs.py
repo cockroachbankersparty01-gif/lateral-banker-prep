@@ -133,7 +133,7 @@ def article_last_date(soup):
             score = 2 if GOODROW.search(label) else 1
             if re.search(r"extend", label + " " + value, re.I):
                 ext, score = True, score + 2
-            if best is None or score > best[0] or (score == best[0] and d > best[1]):
+            if best is None or score > best[0] or (score == best[0] and d < best[1]):   # same kind of row: earliest wins
                 best = (score, d)
     text = soup.get_text(" ", strip=True)[:6000]
     m = re.search(r"(?:has (?:now )?been|now|is) extended (?:to|till|up ?to|until)\s+([^.;]{6,30})", text, re.I)
@@ -258,6 +258,7 @@ def main():
             notice, site = links(art, asoup)
             j = {"id": jid, "addedAt": now_iso, "bank": bank, "post": post, "scale": scale_of(post),
                  "notified": posted.isoformat() if posted else "", "lastDate": last.isoformat(),
+                 "dateFrom": "notice" if asoup else "listing",
                  "link": notice or site or art, "src": art,
                  "note": ("Official notification linked above." + (f" Apply / details: {site}" if site and notice else ""))
                  if notice else "Details from a job-news listing; confirm on the official site."}
@@ -281,9 +282,11 @@ def main():
         if not asoup:
             continue
         real, ext = article_last_date(asoup)
-        if real and real != ld:
-            print(f"  corrected {j['id']}: {ld} -> {real}")
+        # an already verified date only moves when the notice clearly says it was extended
+        if real and real != ld and (ext or j.get("dateFrom") != "notice"):
+            print(f"  corrected {j['id']}: {ld} -> {real}{' (extended)' if ext else ''}")
             j["lastDate"] = real.isoformat()
+            j["dateFrom"] = "notice"
             if ext and "extended" not in j.get("note", "").lower():
                 j["note"] = "Last date extended. " + j.get("note", "")
             fixed += 1

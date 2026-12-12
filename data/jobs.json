@@ -58,11 +58,12 @@
    "post": "Management Trainee & Manager",
    "scale": "MT",
    "notified": "2026-12-12",
-   "lastDate": "2026-12-20",
+   "lastDate": "2026-12-11",
    "link": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
    "src": "https://www.freejobalert.com/articles/exim-bank-recruitment-2026-apply-online-for-120-management-trainee-and-manager-posts-3080153",
    "note": "Last date extended. Official notification linked above. Apply / details: https://ibpsreg.ibps.in/iebmtmnov26/",
-   "vacancies": "120"
+   "vacancies": "120",
+   "dateFrom": "notice"
   },
   {
    "id": "exim-3080961",
@@ -287,7 +288,8 @@
    "link": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
    "src": "https://www.freejobalert.com/articles/sbi-manager-security-deputy-manager-security-recruitment-2026-3078308",
    "note": "Last date extended from 25 Nov to 2 Dec 2026. Official notification linked above. Apply / details: https://ibpsreg.ibps.in/sbirscooct26/",
-   "vacancies": "60"
+   "vacancies": "60",
+   "dateFrom": "notice"
   },
   {
    "id": "sbi-3083829",
