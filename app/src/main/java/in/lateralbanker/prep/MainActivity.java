@@ -9,6 +9,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.WindowManager;
 import android.widget.FrameLayout;
+import android.widget.LinearLayout;
 
 import org.json.JSONObject;
 
@@ -29,6 +30,7 @@ public class MainActivity extends Activity {
 
     private WebView web;
     private FrameLayout root;
+    private FrameLayout adBox;
     private WebView panel;   // Google answer shown inside the Ask Mentor screen
 
     // Light restyle of Google's answer page to match the app (background, text, links, font). Google's own logo and labels are left as they are.
@@ -79,7 +81,15 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(new Bridge(), "Android");
         root = new FrameLayout(this);
         root.addView(web, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
-        setContentView(root);
+        // the app on top, a banner ad strip under it (free users only)
+        LinearLayout outer = new LinearLayout(this);
+        outer.setOrientation(LinearLayout.VERTICAL);
+        outer.addView(root, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        adBox = new FrameLayout(this);
+        adBox.setBackgroundColor(Color.parseColor("#0F1729"));
+        outer.addView(adBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
+        setContentView(outer);
+        Ads.start(this, adBox);
         if (savedInstanceState != null) {
             web.restoreState(savedInstanceState);
         } else {
@@ -114,6 +124,12 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void saveNotes() {
             openNotes();
+        }
+
+        /** Premium / Jobs Plus will call this to remove ads (and to bring them back when a plan ends). */
+        @JavascriptInterface
+        public void setAdsOff(boolean off) {
+            runOnUiThread(() -> Ads.setOff(MainActivity.this, adBox, off));
         }
 
         /** Job alert settings (JSON) for the Jobs tab card. */
@@ -279,8 +295,15 @@ public class MainActivity extends Activity {
     }
 
     @Override
+    protected void onPause() {
+        Ads.pause(adBox);
+        super.onPause();
+    }
+
+    @Override
     protected void onResume() {
         super.onResume();
+        Ads.resume(adBox);
         if (web != null) web.evaluateJavascript("window.onAppResume && window.onAppResume()", null);
     }
 
