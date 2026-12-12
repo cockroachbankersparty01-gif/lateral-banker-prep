@@ -39,7 +39,7 @@ def official(u):
 
 
 def listing(kind):
-    out = {}
+    out = []
     for p in LISTS[kind]:
         r = fetch(SITE + p)
         if not r:
@@ -52,7 +52,8 @@ def listing(kind):
                 continue
             if re.search(r"/(category|tag|page|latest-jobs|result|admit-card|answer-key|syllabus|admission)/?$", href):
                 continue
-            out.setdefault(href, t)
+            if (href, t) not in out:
+                out.append((href, t))
         if out:
             break
     return out
@@ -93,14 +94,14 @@ def main():
         return max(cands, key=lambda c: c[0])[1] if cands else None
 
     # 1) new openings
-    allitems = {}
+    allitems = []
     for k in LISTS:
-        allitems.update(listing(k))
+        allitems += [x for x in listing(k) if x not in allitems]
     if "--dry" in sys.argv:
-        for h, t in allitems.items():
+        for h, t in allitems:
             if bank_of(t)[0]:
                 print("   lead:", t[:90], "|", urlparse(h).path)
-    items = {h: t for h, t in allitems.items() if not re.search(r"result|admit|answer|interview|syllabus|score|call letter", t, re.I)}
+    items = {h: t for h, t in allitems if not re.search(r"result|admit|answer|interview|syllabus|score|call letter", t, re.I)}
     print("job leads:", len(items))
     for href, title in items.items():
         bank, slug = bank_of(title)
@@ -162,9 +163,9 @@ def main():
 
     for kind in ("admit", "result"):
         pat = r"admit|interview|call letter" if kind == "admit" else r"result|score|marks|merit"
-        items = {h: t for h, t in allitems.items() if re.search(pat, t, re.I)}
+        items = [(h, t) for h, t in allitems if re.search(pat, t, re.I)]
         print(f"{kind} leads:", len(items))
-        for href, title in items.items():
+        for href, title in items:
             bank, _ = bank_of(title)
             if not bank or not in_scope(title):
                 continue
@@ -186,7 +187,7 @@ def main():
             what = (m.group(0) if m else ("result" if kind == "result" else "admit card")).strip()
             word = re.sub(r"(?i)\s*(letter|card)$", "", what.split()[-1]).lower()
             if tw.get("stageLead") == href or re.search(re.escape(what), tw.get("stage", ""), re.I) or \
-               (word in tw.get("stage", "").lower() and not re.search(r"mains|final|interview", what, re.I)):
+               (re.search(word + r"\w*\s+(?:out|declared|released|published)", tw.get("stage", ""), re.I) and not re.search(r"mains|final|interview", what, re.I)):
                 continue
             _, links, _ = post_page(href)
             ok = next((u for l, u in links if kind == "admit" or not APPLY_ONLY.search(u)), None)
