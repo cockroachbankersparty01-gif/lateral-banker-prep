@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:03:59Z",
+ "updated": "2026-12-12T20:24:16Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -37,7 +37,12 @@
    "notified": "2026-11-04",
    "post": "Specialist Officers (various departments)",
    "scale": "Various",
-   "vacancies": "837 (as reported)"
+   "vacancies": "837 (as reported)",
+   "stage": "Admit Card out – see the official site",
+   "stageType": "in-process",
+   "resultDate": "2026-12-13",
+   "resultLink": "https://ibpsreg.ibps.in/bobdoct26/oecla_oct26/login.php?appid=f45182b711dcad2d160e2b9de0f01c64",
+   "stageLead": "https://sarkariresult.com.cm/bob-so-2026/"
   },
   {
    "id": "boi-so-2026-27-02",
@@ -116,12 +121,13 @@
    "link": "https://www.ibps.in",
    "notified": "2026-06-30",
    "post": "CRP SPL-XVI Specialist Officers (IT, Agri, Law, HR, Marketing, Rajbhasha)",
-   "resultDate": "2026-10-15",
-   "resultLink": "https://www.ibps.in",
+   "resultDate": "2026-12-13",
+   "resultLink": "https://ibpsreg.ibps.in/crpspxvimy26/intgcla_nove26/login.php?appid=48a41c41efd3752f87b2b53ff54c3f50",
    "scale": "JMGS-I",
-   "stage": "Prelims result out; Mains held 01.11.2026 – interviews Nov–Dec, final allotment expected Jan 2027",
+   "stage": "Interview Letter out – see the official site",
    "stageType": "in-process",
-   "vacancies": "about 1,040"
+   "vacancies": "about 1,040",
+   "stageLead": "https://sarkariresult.com.cm/ibps-so-xvi-2026/"
   },
   {
    "id": "indianbank-ai-cybersecurity-issd-2026-11",
@@ -274,7 +280,9 @@
    "link": "https://img2.freejobalert.com/news/2026/12/852369-6b0d16d2bcc5717529710.pdf",
    "src": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
    "note": "Official notification linked above. Apply / details: https://www.rbi.org.in/",
-   "vacancies": "40"
+   "vacancies": "40",
+   "lead": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
+   "official": "https://www.rbi.org.in/"
   },
   {
    "id": "rbi-grade-b-py2026",
