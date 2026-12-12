@@ -54,7 +54,13 @@ public class MainActivity extends Activity {
         getWindow().setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE);
         getWindow().setStatusBarColor(Color.parseColor("#0F1729"));
 
-        if (JobAlerts.settings(this).optBoolean("on", false)) JobAlerts.schedule(this);
+        JobAlerts.schedule(this);              // job alerts (if on) and study reminders
+        Engage.opened(this);
+        // ask once for notification permission (Android 13+), a few seconds after the first launch
+        if (!getSharedPreferences("alerts", MODE_PRIVATE).getBoolean("askedNotify", false)) {
+            getSharedPreferences("alerts", MODE_PRIVATE).edit().putBoolean("askedNotify", true).apply();
+            new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(this::askNotifyPermission, 4000);
+        }
 
         web = new WebView(this);
         WebSettings s = web.getSettings();
@@ -356,6 +362,7 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         Ads.resume(adBox);
+        Engage.opened(this);
         if (billing != null) billing.refresh();
         if (web != null) web.evaluateJavascript("window.onAppResume && window.onAppResume()", null);
     }

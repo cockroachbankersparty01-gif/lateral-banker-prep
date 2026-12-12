@@ -1451,7 +1451,7 @@ const AL_BANKS=[["State Bank of India","SBI"],["Bank of Baroda","BoB"],["Union B
   ["Bank of India","BoI"],["Indian Bank","Indian Bank"],["Central Bank of India","Central"],["Punjab & Sind Bank","PSB"],["Bank of Maharashtra","BoM"],
   ["Indian Overseas Bank","IOB"],["UCO Bank","UCO"],["IBPS","IBPS"],["Reserve Bank of India","RBI"],["SIDBI","SIDBI"],["EXIM Bank","EXIM"],["NABARD","NABARD"],
   ["SEBI","SEBI"],["PFRDA","PFRDA"],["IRDAI","IRDAI"],["National Housing Bank","NHB"]];
-const AL_DEF={on:false,newJobs:true,stages:true,deadlines:true,banks:[]};
+const AL_DEF={on:false,newJobs:true,stages:true,deadlines:true,nudge:true,banks:[]};
 let alOpen=false;
 const alNative=()=>!!(window.Android&&Android.getAlerts);
 function alGet(){try{const r=alNative()?Android.getAlerts():localStorage.getItem("lbp_alerts");return Object.assign({},AL_DEF,r?JSON.parse(r):{});}catch(e){return Object.assign({},AL_DEF);}}
@@ -1470,6 +1470,7 @@ function alertsCard(){
     h+=`<div style="margin-top:8px">${opt("newJobs","New openings","As soon as a new officer / specialist / lateral opening is listed")}
       ${opt("stages","Admit cards, interviews & results","When an opening you could have applied for moves to the next stage")}
       ${opt("deadlines","Last-date reminders","2 days before and on the last day to apply")}
+      ${opt("nudge","Study reminders","A nudge with open jobs or a quick quiz if you haven't opened the app for 10 hours (8 am – 9 pm)")}
       <div class="alopt" style="display:block"><span>Banks<small>Tap to choose. None selected = all banks.</small></span>
       <div class="albanks">${AL_BANKS.map(([n,s])=>`<button type="button" class="chip ${a.banks.includes(n)?"on":""}" data-alb="${esc(n)}">${esc(s)}</button>`).join("")}</div></div>
       ${alNative()&&Android.testAlert?'<button type="button" class="btn sec" data-al="test" style="width:100%;margin-top:10px">Send a test alert</button>':""}

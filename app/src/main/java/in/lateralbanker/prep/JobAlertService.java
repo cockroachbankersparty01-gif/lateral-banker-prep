@@ -14,6 +14,11 @@ public class JobAlertService extends JobService {
             } catch (Exception e) {
                 retry = true;            // no internet or a bad download: try again later
             }
+            try {
+                Engage.check(getApplicationContext());
+            } catch (Exception e) {
+                retry = true;            // no internet or a bad download: try again later
+            }
             jobFinished(params, retry);
         }).start();
         return true;

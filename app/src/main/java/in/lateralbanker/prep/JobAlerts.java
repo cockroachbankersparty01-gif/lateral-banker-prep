@@ -38,7 +38,7 @@ import java.util.TimeZone;
  */
 final class JobAlerts {
     static final String JOBS_URL = "https://raw.githubusercontent.com/cockroachbankersparty01-gif/lateral-banker-prep/main/data/jobs.json";
-    static final String CHANNEL = "jobs";
+    static final String CHANNEL = "jobs", NUDGE_CHANNEL = "reminders";
     static final int PERIODIC_ID = 7001, NOW_ID = 7002;
     private static final String PREFS = "alerts";
     private static final TimeZone IST = TimeZone.getTimeZone("Asia/Kolkata");
@@ -62,12 +62,8 @@ final class JobAlerts {
             JSONObject s = new JSONObject(json);
             boolean wasOn = settings(c).optBoolean("on", false);
             prefs(c).edit().putString("settings", s.toString()).apply();
-            if (s.optBoolean("on", false)) {
-                schedule(c);
-                if (!wasOn) runSoon(c);       // first check records what is listed now, so switching on doesn't flood
-            } else {
-                cancel(c);
-            }
+            schedule(c);                       // also runs study reminders, so it stays scheduled
+            if (s.optBoolean("on", false) && !wasOn) runSoon(c);   // first check records what is listed now, so switching on doesn't flood
         } catch (Exception ignored) { }
     }
 
@@ -111,6 +107,24 @@ final class JobAlerts {
         nm.createNotificationChannel(ch);
     }
 
+    static void notifyChannel(Context c, String ch, int id, String title, String text) {
+        if (!canNotify(c)) return;
+        if (Build.VERSION.SDK_INT >= 26) {
+            NotificationManager nm = c.getSystemService(NotificationManager.class);
+            if (nm.getNotificationChannel(NUDGE_CHANNEL) == null) {
+                NotificationChannel n = new NotificationChannel(NUDGE_CHANNEL, "Reminders", NotificationManager.IMPORTANCE_DEFAULT);
+                n.setDescription("A nudge with open jobs or a quick quiz when you haven't opened the app for a while");
+                nm.createNotificationChannel(n);
+            }
+        }
+        Intent open = new Intent(c, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        PendingIntent pi = PendingIntent.getActivity(c, id, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        Notification.Builder b = Build.VERSION.SDK_INT >= 26 ? new Notification.Builder(c, ch) : new Notification.Builder(c);
+        b.setSmallIcon(R.drawable.ic_notify).setColor(Color.parseColor("#E8772E")).setContentTitle(title).setContentText(text)
+                .setStyle(new Notification.BigTextStyle().bigText(text)).setAutoCancel(true).setContentIntent(pi);
+        ((NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE)).notify(id, b.build());
+    }
+
     static void notify(Context c, int id, String title, String text, List<String> lines) {
         if (!canNotify(c)) return;
         channel(c);
@@ -142,7 +156,7 @@ final class JobAlerts {
         return f.format(new Date());
     }
 
-    private static int daysLeft(String last) {
+    static int daysLeft(String last) {
         try {
             SimpleDateFormat f = new SimpleDateFormat("yyyy-MM-dd", Locale.US);
             f.setTimeZone(IST);
@@ -153,7 +167,7 @@ final class JobAlerts {
         }
     }
 
-    private static String nice(String iso) {
+    static String nice(String iso) {
         try {
             SimpleDateFormat in = new SimpleDateFormat("yyyy-MM-dd", Locale.US), out = new SimpleDateFormat("d MMM", Locale.US);
             in.setTimeZone(IST);
@@ -173,7 +187,7 @@ final class JobAlerts {
         return false;
     }
 
-    private static String download(String address) throws Exception {
+    static String fetch(String address) throws Exception {
         HttpURLConnection con = (HttpURLConnection) new URL(address + "?t=" + System.currentTimeMillis()).openConnection();
         con.setConnectTimeout(20000);
         con.setReadTimeout(30000);
@@ -193,7 +207,7 @@ final class JobAlerts {
     static void check(Context c) throws Exception {
         JSONObject s = settings(c);
         if (!s.optBoolean("on", false)) return;
-        JSONArray jobs = new JSONObject(download(JOBS_URL)).getJSONArray("jobs");
+        JSONArray jobs = new JSONObject(fetch(JOBS_URL)).getJSONArray("jobs");
         SharedPreferences p = prefs(c);
         JSONObject seen = new JSONObject(p.getString("seen", "{}"));
         Set<String> reminded = new HashSet<>(p.getStringSet("reminded", new HashSet<>()));
