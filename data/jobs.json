@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:47:30Z",
+ "updated": "2026-12-12T11:27:59Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -50,6 +50,19 @@
    "stage": "Admit card out (18.11.2026) – online exam on 27.11.2026",
    "stageType": "in-process",
    "vacancies": "205"
+  },
+  {
+   "id": "exim-3080153",
+   "addedAt": "2026-12-12T11:27:51Z",
+   "bank": "EXIM Bank",
+   "post": "Management Trainee & Manager",
+   "scale": "MT",
+   "notified": "2026-12-12",
+   "lastDate": "2026-12-20",
+   "link": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
+   "src": "https://www.freejobalert.com/articles/exim-bank-recruitment-2026-apply-online-for-120-management-trainee-and-manager-posts-3080153",
+   "note": "Official notification linked above. Apply / details: https://ibpsreg.ibps.in/iebmtmnov26/",
+   "vacancies": "120"
   },
   {
    "id": "exim-3080961",
