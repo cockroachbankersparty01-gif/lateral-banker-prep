@@ -1608,6 +1608,13 @@ window.__tierChanged=function(t){tierChanged();if(t&&t!=="free"){closePaywall();
   setTimeout(()=>{if(tier()==="free"&&rawTier()==="free"&&previewLeft()===0&&$("v-study")&&!$("v-study").classList.contains("locked"))applyLocks();},PREVIEW_MS+2000);
   setInterval(()=>{if(previewLeft()===0&&!$("v-study").classList.contains("locked")&&rawTier()==="free")applyLocks();},5000);})();
 
+
+// ---- owner switch: 7 quick taps on the logo turn test ads on/off for this phone only ----
+(function(){let n=0,t=0;const logo=document.querySelector("header h1 svg");if(!logo||!(window.Android&&Android.toggleTestAds))return;
+  logo.addEventListener("click",()=>{const now=Date.now();n=now-t<1500?n+1:1;t=now;
+    if(n>=7){n=0;let on=false;try{on=Android.toggleTestAds();}catch(e){}toast(on?"Test ads ON for this phone – reloading…":"Test ads OFF – real ads on this phone");}});
+  try{if(Android.testAdsOn&&Android.testAdsOn())setTimeout(()=>toast("Test ads mode is on for this phone"),2500);}catch(e){}})();
+
 // ---- bottom navigation: 4 main sections + More sheet (the buttons stay inside #nav, so all existing tab code keeps working) ----
 (function(){
   const NAV=$("nav"),hasNews=!!NAV.querySelector('[data-v="news"]');

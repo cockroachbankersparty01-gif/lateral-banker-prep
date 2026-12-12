@@ -18,6 +18,7 @@ import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback;
 import androidx.annotation.NonNull;
 import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.MobileAds;
+import com.google.android.gms.ads.RequestConfiguration;
 
 /** One adaptive AdMob banner under the app for free users. Premium / Jobs Plus turn it off (setOff). */
 final class Ads {
@@ -83,8 +84,35 @@ final class Ads {
         return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean("off", false);
     }
 
+    /** Owner's phone: only Google test ads (no risk of invalid clicks on real ads). */
+    static boolean testMode(Context c) {
+        return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean("test", false);
+    }
+
+    static boolean toggleTestMode(Context c) {
+        boolean t = !testMode(c);
+        c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean("test", t).apply();
+        return t;
+    }
+
+    private static String deviceHash(Context c) {
+        try {
+            String id = android.provider.Settings.Secure.getString(c.getContentResolver(), android.provider.Settings.Secure.ANDROID_ID);
+            byte[] d = java.security.MessageDigest.getInstance("MD5").digest(id.getBytes("UTF-8"));
+            StringBuilder sb = new StringBuilder();
+            for (byte b : d) sb.append(String.format("%02X", b));
+            return sb.toString();
+        } catch (Exception e) {
+            return "";
+        }
+    }
+
     static void start(final Activity a, final FrameLayout box) {
         box.setVisibility(View.GONE);                 // shown only once an ad has loaded
+        if (testMode(a)) {
+            MobileAds.setRequestConfiguration(new RequestConfiguration.Builder()
+                    .setTestDeviceIds(java.util.Collections.singletonList(deviceHash(a))).build());
+        }
         if (off(a)) return;
         new Thread(() -> MobileAds.initialize(a, status -> a.runOnUiThread(() -> { load(a, box); preload(a); }))).start();
     }

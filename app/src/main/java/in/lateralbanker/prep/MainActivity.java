@@ -150,6 +150,19 @@ public class MainActivity extends Activity {
             return Billing.alertsAllowed(MainActivity.this);
         }
 
+        /** Owner switch (7 taps on the logo): test ads only on this phone. Returns the new state; the app reloads. */
+        @JavascriptInterface
+        public boolean toggleTestAds() {
+            boolean on = Ads.toggleTestMode(MainActivity.this);
+            runOnUiThread(() -> new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(MainActivity.this::recreate, 1500));
+            return on;
+        }
+
+        @JavascriptInterface
+        public boolean testAdsOn() {
+            return Ads.testMode(MainActivity.this);
+        }
+
         /** Plan prices from Google Play (JSON), or "null" before they load. */
         @JavascriptInterface
         public String getPrices() {
