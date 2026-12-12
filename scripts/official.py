@@ -74,23 +74,39 @@ def fetch(url, n=2):
 
 def notice_links(page_url, html):
     soup = BeautifulSoup(html, "html.parser")
+    for bad in soup.find_all(["nav", "header", "footer", "script", "style"]):
+        bad.decompose()
     out, seen = [], set()
     for a in soup.find_all("a", href=True):
         href = urljoin(page_url, a["href"].strip())
-        if not href.startswith("http") or href in seen:
+        if not href.startswith("http") or href in seen or href.rstrip("/") == page_url.rstrip("/"):
             continue
-        # text of the link plus its row / list item, which usually holds the post name and dates
-        box = a.find_parent(["tr", "li"]) or a.parent
-        text = " ".join((box.get_text(" ", strip=True) if box else a.get_text(" ", strip=True)).split())[:400]
-        if len(text) < 12 or SKIP.search(text):
-            continue
-        if not (NOTICE.search(text) or href.lower().endswith(".pdf")):
-            continue
-        if not in_scope(text):
+        own = " ".join(a.get_text(" ", strip=True).split())
+        box = a.find_parent(["tr", "li"])
+        row = " ".join(box.get_text(" ", strip=True).split()) if box else ""
+        # the row (table line / list item) only counts when it is short, i.e. one notice and not a whole menu
+        text = row if 12 <= len(row) <= 350 else own
+        if len(text) < 12 or SKIP.search(text) or not NOTICE.search(text) or not in_scope(text):
             continue
         seen.add(href)
         out.append((text, href))
     return out
+
+
+def recent_hint(text, href):
+    """True when the link or its row carries a date from the last ~90 days (PSB-style upload timestamps count)."""
+    lo = TODAY - dt.timedelta(days=90)
+    for m in re.finditer(r"(20\d{2})(\d{2})(\d{2})", href):
+        try:
+            if dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3))) >= lo:
+                return True
+        except ValueError:
+            pass
+    for m in re.finditer(DATE, text):
+        x = pdate(m.group(1))
+        if x and x >= lo:
+            return True
+    return bool(re.search(r"\b%d-%02d\b|/%d/" % (TODAY.year, TODAY.year % 100 + 1, TODAY.year), text + " " + href))
 
 
 def text_of(url):
@@ -146,7 +162,8 @@ def main():
         pages_ok += 1
         items = notice_links(page, r.text)
         print(f"{bank}: {page} -> {len(items)} officer-level notice links")
-        for text, href in items[:25]:
+        reads = 0
+        for text, href in items:
             if href in known:
                 continue
             open_same = [j for j in jobs if j["bank"] == bank and j.get("stageType") not in ("final", "result")
@@ -162,9 +179,16 @@ def main():
                     linked += 1
                 known.add(href)
                 continue
-            body = text_of(href) if (href.lower().endswith(".pdf") or "recruit" in href.lower()) else ""
-            last = last_date_in(text) or last_date_in(body)
-            print(f"   new? {text[:90]} | last date: {last}")
+            last = last_date_in(text)
+            if not last:
+                if not recent_hint(text, href) or reads >= 8:
+                    continue
+                reads += 1
+                body = text_of(href)
+                last = last_date_in(body)
+            else:
+                body = ""
+            print(f"   checked: {text[:90]} | last date: {last}")
             if not last or last < TODAY:
                 continue
             post = re.sub(r"\s+", " ", re.split(r"\s(?:last date|dated?|advt|ref)\b", text, flags=re.I)[0]).strip(" -–:|")[:140]
