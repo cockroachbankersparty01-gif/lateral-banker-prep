@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:29:23Z",
+ "updated": "2026-12-12T20:03:59Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -63,7 +63,8 @@
    "src": "https://www.freejobalert.com/articles/exim-bank-recruitment-2026-apply-online-for-120-management-trainee-and-manager-posts-3080153",
    "note": "Last date extended. Official notification linked above. Apply / details: https://ibpsreg.ibps.in/iebmtmnov26/",
    "vacancies": "120",
-   "dateFrom": "notice"
+   "dateFrom": "notice",
+   "official": "https://ibpsreg.ibps.in/iebmtmnov26/"
   },
   {
    "id": "exim-3080961",
@@ -247,6 +248,20 @@
    "stage": "Selection done – joining schedule (second and final opportunity) published",
    "stageType": "final",
    "vacancies": "30"
+  },
+  {
+   "id": "psb-3086094",
+   "addedAt": "2026-12-12T20:03:45Z",
+   "bank": "Punjab & Sind Bank",
+   "post": "Manager, Senior Manager and More",
+   "scale": "Officer",
+   "notified": "2026-12-01",
+   "lastDate": "2026-12-15",
+   "dateFrom": "notice",
+   "link": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+   "src": "https://www.freejobalert.com/articles/psb-recruitment-2026-manager-senior-manager-3086094",
+   "note": "Official notification linked above. Apply / details: https://ibpsreg.ibps.in/psbltoct26/",
+   "vacancies": "171"
   },
   {
    "id": "rbi-3086126",
