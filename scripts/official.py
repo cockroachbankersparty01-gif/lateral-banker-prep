@@ -51,8 +51,8 @@ PAGES = {
 }
 SLUG = {name: slug for _, name, slug in BANKS}
 NOTICE = re.compile(r"recruit|engagement|appointment|advertisement|notification|vacanc|hiring|invites? applications|lateral", re.I)
-SKIP = re.compile(r"result|interview|call letter|admit|score|shortlist|list of|selected|provisional|merit|corrigendum|"
-                  r"addendum|cancel|waiting|document verification|\bdv\b|answer key|empanel|vendor|tender|rfp|eoi", re.I)
+SKIP = re.compile(r"\b(?:result|interview|call letter|admit|score|shortlist|list of|selected|provisional|merit|corrigendum|"
+                  r"addendum|cancel|waiting|document verification|dv|answer key|empanel|vendor|tender|rfp|eoi|syllabus|onboarding)", re.I)
 LASTPHRASE = re.compile(r"last\s*date\s*(?:for|of)?\s*(?:online\s*)?(?:submission|registration|receipt|applying|apply|application)[^0-9]{0,80}"
                         r"|closure\s*of\s*registration[^0-9]{0,60}|on\s*or\s*before[^0-9]{0,20}|last\s*date[^0-9]{0,40}", re.I)
 DATE = r"(\d{1,2}[./-]\d{1,2}[./-]20\d{2}|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9}\.?,?\s+20\d{2}|[A-Za-z]{3,9}\.?\s+\d{1,2}(?:st|nd|rd|th)?,?\s+20\d{2})"
@@ -190,6 +190,14 @@ def main():
                 body = ""
             print(f"   checked: {text[:90]} | last date: {last}")
             if not last or last < TODAY:
+                continue
+            twin = next((j for j in jobs if j["bank"] == bank and j.get("lastDate") == last.isoformat()), None)
+            if twin:   # same bank, same closing date: the opening is already listed
+                if not twin.get("official"):
+                    twin["official"] = href
+                    linked += 1
+                    print(f"   linked official notice to {twin['id']} (same last date)")
+                known.add(href)
                 continue
             post = re.sub(r"\s+", " ", re.split(r"\s(?:last date|dated?|advt|ref)\b", text, flags=re.I)[0]).strip(" -–:|")[:140]
             jid = f"{SLUG.get(bank, 'bank')}-off-{hashlib.md5(href.encode()).hexdigest()[:7]}"
