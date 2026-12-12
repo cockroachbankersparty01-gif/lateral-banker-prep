@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- AdMob IDs. These are Google's public TEST IDs (they show "Test Ad" and earn nothing).
-         Replace both with the IDs from your own AdMob account before publishing. -->
-    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
-    <string name="admob_banner_id" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
-    <string name="admob_interstitial_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
-    <string name="admob_rewarded_id" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    <!-- Lateral Banker Prep's own AdMob IDs (account ca-app-pub-4808930960605945). -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-4808930960605945~2350626193</string>
+    <string name="admob_banner_id" translatable="false">ca-app-pub-4808930960605945/2759875642</string>
+    <string name="admob_interstitial_id" translatable="false">ca-app-pub-4808930960605945/1446793978</string>
+    <string name="admob_rewarded_id" translatable="false">ca-app-pub-4808930960605945/8676361396</string>
 </resources>
