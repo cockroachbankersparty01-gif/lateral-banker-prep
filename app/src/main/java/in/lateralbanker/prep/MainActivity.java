@@ -31,6 +31,7 @@ public class MainActivity extends Activity {
     private WebView web;
     private FrameLayout root;
     private FrameLayout adBox;
+    private Billing billing;
     private WebView panel;   // Google answer shown inside the Ask Mentor screen
 
     // Light restyle of Google's answer page to match the app (background, text, links, font). Google's own logo and labels are left as they are.
@@ -90,6 +91,11 @@ public class MainActivity extends Activity {
         outer.addView(adBox, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT));
         setContentView(outer);
         Ads.start(this, adBox);
+        billing = new Billing(this, t -> {
+            Ads.setOff(MainActivity.this, adBox, "plus".equals(t));
+            if (web != null) web.evaluateJavascript("window.__tierChanged && __tierChanged(" + JSONObject.quote(t) + ")", null);
+        });
+        Ads.setOff(this, adBox, "plus".equals(Billing.tier(this)));
         if (savedInstanceState != null) {
             web.restoreState(savedInstanceState);
         } else {
@@ -124,6 +130,46 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void saveNotes() {
             openNotes();
+        }
+
+        /** The plan this Google account owns: "free", "premium" or "plus". */
+        @JavascriptInterface
+        public String getTier() {
+            return Billing.tier(MainActivity.this);
+        }
+
+        /** Plan prices from Google Play (JSON), or "null" before they load. */
+        @JavascriptInterface
+        public String getPrices() {
+            return billing == null ? "null" : billing.prices();
+        }
+
+        /** Starts a Google Play subscription purchase: product "premium" or "premium_plus", base plan "weekly" / "monthly" / "yearly". */
+        @JavascriptInterface
+        public void buy(String product, String basePlan) {
+            runOnUiThread(() -> {
+                if (billing == null || !billing.buy(product, basePlan)) {
+                    web.evaluateJavascript("window.toast && toast('This plan is not available yet – please try again later')", null);
+                }
+            });
+        }
+
+        /** Re-checks Google Play for an existing subscription (new phone, reinstall). */
+        @JavascriptInterface
+        public void restore() {
+            runOnUiThread(() -> { if (billing != null) billing.refresh(); });
+        }
+
+        @JavascriptInterface
+        public void showInterstitial() {
+            runOnUiThread(() -> Ads.showInterstitial(MainActivity.this));
+        }
+
+        @JavascriptInterface
+        public void showRewarded() {
+            runOnUiThread(() -> Ads.showRewarded(MainActivity.this, earned -> {
+                if (web != null) web.evaluateJavascript(earned ? "window.__rewardDone && __rewardDone(true)" : "window.__adUnavailable && __adUnavailable()", null);
+            }));
         }
 
         /** Premium / Jobs Plus will call this to remove ads (and to bring them back when a plan ends). */
@@ -295,6 +341,12 @@ public class MainActivity extends Activity {
     }
 
     @Override
+    protected void onDestroy() {
+        if (billing != null) billing.end();
+        super.onDestroy();
+    }
+
+    @Override
     protected void onPause() {
         Ads.pause(adBox);
         super.onPause();
@@ -304,6 +356,7 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         Ads.resume(adBox);
+        if (billing != null) billing.refresh();
         if (web != null) web.evaluateJavascript("window.onAppResume && window.onAppResume()", null);
     }
 

@@ -10,6 +10,12 @@ import com.google.android.gms.ads.AdListener;
 import com.google.android.gms.ads.AdRequest;
 import com.google.android.gms.ads.AdSize;
 import com.google.android.gms.ads.AdView;
+import com.google.android.gms.ads.FullScreenContentCallback;
+import com.google.android.gms.ads.interstitial.InterstitialAd;
+import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
+import com.google.android.gms.ads.rewarded.RewardedAd;
+import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback;
+import androidx.annotation.NonNull;
 import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.MobileAds;
 
@@ -17,7 +23,61 @@ import com.google.android.gms.ads.MobileAds;
 final class Ads {
     private static final String PREFS = "ads";
 
+    private static InterstitialAd inter;
+    private static RewardedAd reward;
+    private static boolean loadingInter, loadingReward;
+
     private Ads() { }
+
+    /** Full-screen ads are only for the Free plan. */
+    static boolean popAllowed(Context c) {
+        return "free".equals(Billing.tier(c)) && !off(c);
+    }
+
+    static void preload(final Activity a) {
+        if (!popAllowed(a)) return;
+        if (inter == null && !loadingInter) {
+            loadingInter = true;
+            InterstitialAd.load(a, a.getString(R.string.admob_interstitial_id), new AdRequest.Builder().build(), new InterstitialAdLoadCallback() {
+                @Override public void onAdLoaded(@NonNull InterstitialAd ad) { inter = ad; loadingInter = false; }
+                @Override public void onAdFailedToLoad(@NonNull LoadAdError e) { inter = null; loadingInter = false; }
+            });
+        }
+        if (reward == null && !loadingReward) {
+            loadingReward = true;
+            RewardedAd.load(a, a.getString(R.string.admob_rewarded_id), new AdRequest.Builder().build(), new RewardedAdLoadCallback() {
+                @Override public void onAdLoaded(@NonNull RewardedAd ad) { reward = ad; loadingReward = false; }
+                @Override public void onAdFailedToLoad(@NonNull LoadAdError e) { reward = null; loadingReward = false; }
+            });
+        }
+    }
+
+    /** Full-screen ad after a finished quiz (the page limits how often). */
+    static void showInterstitial(final Activity a) {
+        if (!popAllowed(a)) return;
+        if (inter == null) { preload(a); return; }
+        InterstitialAd ad = inter;
+        inter = null;
+        ad.setFullScreenContentCallback(new FullScreenContentCallback() {
+            @Override public void onAdDismissedFullScreenContent() { preload(a); }
+        });
+        ad.show(a);
+    }
+
+    public interface RewardDone { void done(boolean earned); }
+
+    /** "Watch an ad for 10 more questions": calls back with true only if the user watched to the end. */
+    static void showRewarded(final Activity a, final RewardDone cb) {
+        if (reward == null) { preload(a); cb.done(false); return; }
+        RewardedAd ad = reward;
+        reward = null;
+        final boolean[] earned = {false};
+        ad.setFullScreenContentCallback(new FullScreenContentCallback() {
+            @Override public void onAdDismissedFullScreenContent() { cb.done(earned[0]); preload(a); }
+            @Override public void onAdFailedToShowFullScreenContent(@NonNull com.google.android.gms.ads.AdError e) { cb.done(false); preload(a); }
+        });
+        ad.show(a, item -> earned[0] = true);
+    }
 
     static boolean off(Context c) {
         return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean("off", false);
@@ -26,7 +86,7 @@ final class Ads {
     static void start(final Activity a, final FrameLayout box) {
         box.setVisibility(View.GONE);                 // shown only once an ad has loaded
         if (off(a)) return;
-        new Thread(() -> MobileAds.initialize(a, status -> a.runOnUiThread(() -> load(a, box)))).start();
+        new Thread(() -> MobileAds.initialize(a, status -> a.runOnUiThread(() -> { load(a, box); preload(a); }))).start();
     }
 
     private static void load(Activity a, FrameLayout box) {

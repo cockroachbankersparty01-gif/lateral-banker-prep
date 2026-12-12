@@ -171,6 +171,32 @@ header{padding-bottom:14px!important}
 .albanks{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .albanks .chip{font-size:12.5px;padding:5px 10px}
 
+/* plans, locks, paywall, ad previews */
+.locked>*:not(.lockc){display:none!important}
+.lockc{border:1.5px solid #e8c06a;background:linear-gradient(180deg,#fffaf0,#fff)}
+.lockc h2{display:flex;align-items:center;gap:8px}
+.tierpill{margin-left:auto;flex:none;border:0;border-radius:99px;padding:6px 11px;font:700 12px Inter,sans-serif;cursor:pointer;background:#F29F1A;color:#0F1729}
+.tierpill.prem{background:#1f3b73;color:#fff}.tierpill.plus{background:linear-gradient(90deg,#F29F1A,#e8772e);color:#fff}
+#pw{position:fixed;inset:0;z-index:70;background:rgba(15,23,41,.55);display:flex;align-items:flex-end;justify-content:center}
+#pw .sheet{background:#fff;width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom))}
+#pw h2{font-size:19px;margin:0}
+#pw .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#eef1f6;border-radius:12px;padding:4px;margin:12px 0}
+#pw .seg button{border:0;border-radius:9px;padding:9px;font:700 13.5px Inter,sans-serif;background:none;color:var(--mut);cursor:pointer}
+#pw .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+#pw .plans{display:grid;gap:8px}
+#pw .plan{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:12px;cursor:pointer;background:#fff;text-align:left;font:inherit;width:100%}
+#pw .plan.on{border-color:var(--acc);background:#fff7f0}
+#pw .plan b{font-size:15px}#pw .plan .pr{margin-left:auto;text-align:right;font-weight:700;font-size:16px}
+#pw .plan small{display:block;color:var(--mut);font-size:12px;font-weight:500}
+#pw .best{background:var(--ok);color:#fff;border-radius:6px;font-size:10.5px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+#pw ul{margin:10px 0 4px 18px;font-size:13.5px}#pw li{margin:3px 0}
+#pw .x{float:right;border:0;background:#eef1f6;border-radius:10px;width:34px;height:34px;font-size:16px;cursor:pointer}
+#adov{position:fixed;inset:0;z-index:80;background:#0b1220;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#adov .box{width:100%;max-width:340px;aspect-ratio:1.2;border:2px dashed #33415c;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#8fa0bf;font-weight:700}
+#adov button{border:0;border-radius:99px;padding:10px 20px;font:700 14px Inter,sans-serif;background:#fff;color:#0F1729;cursor:pointer}
+#adov button:disabled{opacity:.5}
+.qleft{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:600;color:var(--navy2);background:#eef3ff;border-radius:99px;padding:3px 10px}
+
 </style>
 </head>
 <body>
@@ -1463,6 +1489,114 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.alk;if(!k)return;const a=alGet();a[k]=e.target.checked;alSet(a);alRedraw();});
 (function(){const _rj=renderJobs;renderJobs=function(){_rj();const box=$("jobs");if(box&&!$("alcard"))box.insertAdjacentHTML("afterbegin",alertsCard());};})();
+
+// ---- Plans: Free (ads, 10 questions a day), Premium (all content, small banner only), Premium Plus (all content, no ads) ----
+// In the Android app the plan comes from Google Play billing (Android.getTier / Android.buy). In the online version
+// the Premium screen works in demo mode so the flow can be checked.
+const PLANS={premium:{name:"Premium",periods:{weekly:49,monthly:149,yearly:999},feats:["Unlimited practice and timed mocks","Study modules, monthly capsules and one-liners","Detailed Banking Notes (in-app reader)","My Mistakes revision and Ask Mentor","Only a small banner ad – no pop-up ads"]},
+  premium_plus:{name:"Premium Plus",periods:{weekly:99,monthly:349,yearly:1999},feats:["Everything in Premium","No ads at all – fully ad-free","Priority access to new mocks and capsules"]}};
+const PER={weekly:["Weekly",7],monthly:["Monthly",30],yearly:["Yearly",365]};
+const FREE_Q=10,PREVIEW_MS=5*60000,INTER_GAP=3*60000;
+const nat=n=>!!(window.Android&&typeof Android[n]==="function");
+let pwSel={p:"premium",b:"monthly"},PRICES=null;
+function rawTier(){try{if(nat("getTier"))return Android.getTier()||"free";return localStorage.getItem("lbp_tier_demo")||"free";}catch(e){return "free";}}
+function firstSeen(){try{let f=+localStorage.getItem("lbp_first")||0;if(!f){f=Date.now();localStorage.setItem("lbp_first",String(f));}return f;}catch(e){return Date.now();}}
+const PREVIEW_END=firstSeen()+PREVIEW_MS;
+function previewLeft(){return Math.max(0,PREVIEW_END-Date.now());}
+function tier(){const t=rawTier();if(t!=="free")return t;return previewLeft()>0?"preview":"free";}
+const isPaid=()=>tier()!=="free";                       // premium, plus or the first-5-minute preview
+const showsPopAds=()=>tier()==="free";
+function qDay(){const d=new Date().toISOString().slice(0,10);let q={};try{q=JSON.parse(localStorage.getItem("lbp_qday")||"{}");}catch(e){}if(q.d!==d)q={d,used:0,bonus:0};return q;}
+function qSave(q){try{localStorage.setItem("lbp_qday",JSON.stringify(q));}catch(e){}}
+function qLeft(){const q=qDay();return Math.max(0,FREE_Q+q.bonus-q.used);}
+function fmtLeft(ms){const s=Math.ceil(ms/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");}
+
+// ---- tier badge in the header
+function tierPill(){let b=$("tierpill");if(!b){b=document.createElement("button");b.id="tierpill";b.type="button";b.className="tierpill";b.onclick=()=>openPaywall();const h=document.querySelector("header h1");if(h)h.appendChild(b);}
+  const t=tier();b.className="tierpill"+(t==="premium"?" prem":t==="plus"?" plus":"");
+  b.textContent=t==="plus"?"★ Plus":t==="premium"?"★ Premium":t==="preview"?"Free preview "+fmtLeft(previewLeft()):"Go Premium";}
+setInterval(()=>{if(tier()==="preview"||$("tierpill")&&/preview/i.test($("tierpill").textContent))tierPill();},1000);
+
+// ---- locked sections
+const LOCKS={study:["Study material","Scale-wise modules, monthly capsules, one-liners and the Detailed Banking Notes."],
+  mistakes:["My Mistakes","Revise every question you got wrong until you get it right."]};
+function lockCard(k){return `<div class="card lockc"><h2>🔒 ${LOCKS[k][0]}</h2><p class="stat">${LOCKS[k][1]}</p><p class="stat" style="margin-top:6px">Included in Premium (from ₹${PLANS.premium.periods.weekly}/week) and Premium Plus.</p>
+  <button class="btn" type="button" data-pw="1" style="width:100%;margin-top:10px">See Premium plans</button></div>`;}
+function applyLocks(){Object.keys(LOCKS).forEach(k=>{const s=$("v-"+k);if(!s)return;const lock=!isPaid();s.classList.toggle("locked",lock);
+  let c=s.querySelector(".lockc");if(lock&&!c){s.insertAdjacentHTML("afterbegin",lockCard(k));}if(!lock&&c)c.remove();});
+  const h=$("v-home");if(h){let el=$("qleftnote");if(!el){el=document.createElement("span");el.id="qleftnote";el.className="qleft";const c=$("count");if(c)c.after(el);}
+    el.style.display=isPaid()?"none":"inline-block";el.textContent=`Free today: ${qLeft()} of ${FREE_Q+qDay().bonus} questions left`;}
+  tierPill();
+  const ap=$("adprev");if(ap){const off=rawTier()==="plus";ap.style.display=off?"none":"";document.body.classList.toggle("adp",!off);}
+  if(nat("setAdsOff"))try{Android.setAdsOff(rawTier()==="plus");}catch(e){}}
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-pw]")){e.preventDefault();openPaywall();}});
+// Detailed Notes and Ask Mentor are Premium
+document.addEventListener("click",e=>{const n=e.target.closest&&e.target.closest("[data-notes],#fab");if(!n||isPaid())return;
+  e.preventDefault();e.stopImmediatePropagation();openPaywall(n.id==="fab"?"Ask Mentor is part of Premium.":"The Detailed Banking Notes are part of Premium.");},true);
+// Mock mode is Premium
+document.addEventListener("click",e=>{const m=e.target.closest&&e.target.closest('[data-m="mock"]');if(!m||isPaid())return;e.preventDefault();e.stopImmediatePropagation();openPaywall("Timed mocks are part of Premium.");},true);
+
+// ---- practice limit for free users
+const _startQuiz=startQuiz;
+startQuiz=function(list,mode){
+  if(isPaid())return _startQuiz(list,mode);
+  if(mode==="mock"){openPaywall("Timed mocks are part of Premium.");return;}
+  const left=qLeft();if(!left){limitSheet();return;}
+  const take=shuffle(list).slice(0,left);const q=qDay();q.used+=take.length;qSave(q);
+  if(take.length<list.length)toast(`Free plan: ${take.length} question${take.length>1?"s":""} in this set`);
+  _startQuiz(take,mode);applyLocks();
+};
+// ---- interstitial after a finished quiz (free users, at most once every 3 minutes)
+const _finish=finish;
+finish=function(){_finish();if(!showsPopAds())return;let last=0;try{last=+localStorage.getItem("lbp_inter")||0;}catch(e){}
+  const answered=quiz?Object.keys(quiz.ans).length:0;if(answered<3||Date.now()-last<INTER_GAP)return;
+  try{localStorage.setItem("lbp_inter",String(Date.now()));}catch(e){}setTimeout(()=>showInterstitial(),600);};
+function showInterstitial(){if(nat("showInterstitial")){try{Android.showInterstitial();}catch(e){}return;}adPreview("Full-screen ad (preview)",3,false);}
+// ---- rewarded: +10 questions
+function limitSheet(){openPaywall(`You've used today's ${FREE_Q+qDay().bonus} free questions.`,true);}
+function watchForMore(){if(nat("showRewarded")){try{Android.showRewarded();}catch(e){toast("No ad available right now – try again later");}return;}adPreview("Rewarded video ad (preview)",5,true);}
+window.__rewardDone=function(ok){if(!ok){toast("Watch the whole ad to get the questions");return;}const q=qDay();q.bonus+=10;qSave(q);closePaywall();applyLocks();toast("+10 questions unlocked for today");};
+window.__adUnavailable=function(){toast("No ad available right now – try again in a little while");};
+function adPreview(label,secs,reward){const o=document.createElement("div");o.id="adov";
+  o.innerHTML=`<div style="font-size:12px;opacity:.7">The Android app shows a real Google ad here</div><div class="box">${esc(label)}</div><button type="button" disabled>Close in ${secs}</button>`;
+  document.body.appendChild(o);const b=o.querySelector("button");let n=secs;const t=setInterval(()=>{n--;if(n>0)b.textContent="Close in "+n;else{clearInterval(t);b.disabled=false;b.textContent=reward?"Close & get +10 questions":"Close";}},1000);
+  b.onclick=()=>{o.remove();if(reward)window.__rewardDone(true);};}
+
+// ---- Premium screen
+function price(p,b){try{if(PRICES&&PRICES[p]&&PRICES[p][b])return PRICES[p][b];}catch(e){}return "₹"+PLANS[p].periods[b].toLocaleString("en-IN");}
+function perDay(p,b){if(PRICES&&PRICES[p]&&PRICES[p][b])return "";const v=PLANS[p].periods[b]/PER[b][1];return "≈ ₹"+(v<10?Number(v.toFixed(1)):Math.round(v))+" a day";}
+function openPaywall(why,limit){if(nat("getPrices")){try{PRICES=JSON.parse(Android.getPrices()||"null");}catch(e){}}
+  let o=$("pw");if(!o){o=document.createElement("div");o.id="pw";document.body.appendChild(o);o.addEventListener("click",pwClick);}
+  o.dataset.why=why||"";o.dataset.limit=limit?"1":"";drawPaywall();o.style.display="flex";document.body.style.overflow="hidden";}
+function closePaywall(){const o=$("pw");if(o)o.style.display="none";document.body.style.overflow="";}
+function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=rawTier(),demo=!nat("buy");
+  const cur=t==="free"?"":`<p class="stat" style="margin-top:6px">Your plan: <b>${t==="plus"?"Premium Plus":"Premium"}</b></p>`;
+  o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>
+   ${o.dataset.why?`<p class="stat" style="margin-top:4px">${esc(o.dataset.why)}</p>`:""}${cur}
+   ${o.dataset.limit&&!isPaid()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – get 10 more questions today</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
+   <div class="seg"><button type="button" data-pp="premium" class="${pwSel.p==="premium"?"on":""}">Premium</button><button type="button" data-pp="premium_plus" class="${pwSel.p==="premium_plus"?"on":""}">Premium Plus · no ads</button></div>
+   <div class="plans">${Object.keys(PER).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${perDay(pwSel.p,b)}</small></span><span class="pr">${price(pwSel.p,b)}</span></button>`).join("")}</div>
+   <ul>${P.feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
+   <button class="btn" type="button" data-buy="1" style="width:100%;margin-top:10px">${demo?"Continue (demo)":"Subscribe "+price(pwSel.p,pwSel.b)+" / "+PER[pwSel.b][0].toLowerCase().replace("ly","")}</button>
+   <p class="stat" style="font-size:11.5px;margin-top:8px;text-align:center">${demo?"Demo in the online version – no payment is taken. Real payment is through Google Play in the Android app.":"Billed by Google Play. Renews automatically; cancel any time in Play Store › Subscriptions."}</p>
+   <div style="display:flex;justify-content:center;gap:16px;margin-top:6px">${demo?'<button class="chip" type="button" data-demo="free">Demo: back to Free</button>':'<button class="chip" type="button" data-restore="1">Restore purchase</button>'}</div></div>`;}
+function pwClick(e){const t=e.target;if(t.id==="pw"||t.closest("[data-x]")){closePaywall();return;}
+  const p=t.closest("[data-pp]");if(p){pwSel.p=p.dataset.pp;drawPaywall();return;}
+  const b=t.closest("[data-pb]");if(b){pwSel.b=b.dataset.pb;drawPaywall();return;}
+  if(t.closest("[data-rw]")){watchForMore();return;}
+  if(t.closest("[data-restore]")){try{Android.restore();}catch(_){}toast("Checking your Google Play purchases…");return;}
+  if(t.closest("[data-demo]")){try{localStorage.setItem("lbp_tier_demo","free");}catch(_){}tierChanged();closePaywall();return;}
+  if(t.closest("[data-buy]")){if(nat("buy")){try{Android.buy(pwSel.p,pwSel.b);}catch(_){toast("Google Play isn't available right now");}return;}
+    try{localStorage.setItem("lbp_tier_demo",pwSel.p==="premium_plus"?"plus":"premium");}catch(_){}tierChanged();closePaywall();toast(`Demo: ${PLANS[pwSel.p].name} unlocked`);}}
+function tierChanged(){applyLocks();try{if(!$("v-study").classList.contains("hide"))renderStudy();}catch(e){}}
+window.__tierChanged=function(t){tierChanged();if(t&&t!=="free"){closePaywall();toast(t==="plus"?"Premium Plus is active – no ads. Thank you!":"Premium is active. Thank you!");}};
+// Premium tile in the More sheet, and start
+(function(){setTimeout(()=>{const g=document.querySelector("#navsheet .g");if(!g||$("pwtile"))return;const b=document.createElement("button");b.type="button";b.id="pwtile";
+    b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Premium plans</span>';
+    b.addEventListener("click",e=>{e.stopPropagation();const sh=$("navsheet"),dm=$("navdim");if(sh)sh.classList.remove("open");if(dm)dm.classList.remove("open");openPaywall();});g.appendChild(b);},0);
+  applyLocks();if(tier()==="preview"&&!localStorage.getItem("lbp_prevtoast")){try{localStorage.setItem("lbp_prevtoast","1");}catch(e){}setTimeout(()=>toast("Welcome! Everything is unlocked for your first 5 minutes."),1200);}
+  setTimeout(()=>{if(tier()==="free"&&rawTier()==="free"&&previewLeft()===0&&$("v-study")&&!$("v-study").classList.contains("locked"))applyLocks();},PREVIEW_MS+2000);
+  setInterval(()=>{if(previewLeft()===0&&!$("v-study").classList.contains("locked")&&rawTier()==="free")applyLocks();},5000);})();
 
 // ---- bottom navigation: 4 main sections + More sheet (the buttons stay inside #nav, so all existing tab code keeps working) ----
 (function(){
