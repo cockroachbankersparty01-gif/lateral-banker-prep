@@ -78,13 +78,74 @@ def get(url):
     return None
 
 
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
 def pdate(s):
-    for f in ("%d-%m-%Y", "%d/%m/%Y", "%Y-%m-%d"):
+    """Parses 25-11-2026, 25/11/2026, 25.11.2026, 2026-11-25, 25 November 2026, 25th Nov 2026, November 25, 2026."""
+    s = (s or "").strip()
+    m = re.search(r"\b(\d{1,2})[./-](\d{1,2})[./-](20\d{2})\b", s)
+    if m:
         try:
-            return dt.datetime.strptime((s or "").strip(), f).date()
+            return dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
         except ValueError:
-            pass
+            return None
+    m = re.search(r"\b(20\d{2})-(\d{2})-(\d{2})\b", s)
+    if m:
+        try:
+            return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        except ValueError:
+            return None
+    m = re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s+(20\d{2})\b", s) or \
+        re.search(r"\b([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})\b", s)
+    if m:
+        a, b, y = m.groups()
+        day, mon = (a, b) if a.isdigit() else (b, a)
+        mo = MONTHS.get(mon[:3].lower())
+        if mo:
+            try:
+                return dt.date(int(y), mo, int(day))
+            except ValueError:
+                return None
     return None
+
+
+LASTROW = re.compile(r"last\s*date|closing\s*date|end\s*date|closes|extended", re.I)
+GOODROW = re.compile(r"apply|application|registration|online|submission|fee", re.I)
+BADROW = re.compile(r"print|admit|call letter|exam|interview|result|edit|correction|age|eligibility|cut.?off|hard ?copy|start|open", re.I)
+
+
+def article_last_date(soup):
+    """Reads the closing date for applications from the article's Important Dates table (not the listing column,
+    which sometimes shows the print-application or addendum date). Returns (date, extended?)."""
+    best, ext = None, False
+    for t in soup.find_all("table"):
+        for tr in t.find_all("tr"):
+            cells = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])]
+            if len(cells) < 2:
+                continue
+            label, value = cells[0], " ".join(cells[1:])
+            if not LASTROW.search(label) or (BADROW.search(label) and not GOODROW.search(label)) or re.search(r"print", label, re.I):
+                continue
+            d = pdate(value)
+            if not d:
+                continue
+            score = 2 if GOODROW.search(label) else 1
+            if re.search(r"extend", label + " " + value, re.I):
+                ext, score = True, score + 2
+            if best is None or score > best[0] or (score == best[0] and d > best[1]):
+                best = (score, d)
+    text = soup.get_text(" ", strip=True)[:6000]
+    m = re.search(r"(?:has (?:now )?been|now|is) extended (?:to|till|up ?to|until)\s+([^.;]{6,30})", text, re.I)
+    if m and pdate(m.group(1)):
+        d = pdate(m.group(1))
+        if best is None or d > best[1]:
+            best, ext = (9, d), True
+    return (best[1] if best else None), ext
+
+
+def kw(t):
+    return set(re.findall(r"[a-z0-9]{3,}", t.lower())) - GENERIC
 
 
 def rows(soup, need):
@@ -109,8 +170,8 @@ def bank_of(text):
     return None, None
 
 
-def links(url):
-    soup = get(url)
+def links(url, soup=None):
+    soup = soup or get(url)
     if not soup:
         return None, None
     found = []
@@ -165,14 +226,36 @@ def main():
             if not in_scope(title):
                 continue
             last, posted = pdate(c.get("Last Date")), pdate(c.get("Post Date"))
-            if not last or last < TODAY:
+            if not last or last < TODAY - dt.timedelta(days=30):
+                continue
+            asoup = get(art)
+            if asoup:
+                real, ext = article_last_date(asoup)
+                if real:
+                    if real != last:
+                        print(f"  date fix: {title[:60]} listing {last} -> notice {real}")
+                    last = real
+            else:
+                ext = False
+            if last < TODAY:
                 continue
             m = re.search(r"(\d[\d,]*)\s*Posts?", title, re.I)
             post = re.sub(r"\s*[–-]\s*\d[\d,]*\s*Posts?\s*$", "", title).strip()
             jid = f"{slug}-{re.search(r'(\d+)$', art.rstrip('/')).group(1)}"
             if jid in by_id or any(j["bank"] == bank and j.get("lastDate") == last.isoformat() for j in jobs):
                 continue
-            notice, site = links(art)
+            # same recruitment already listed (seed or earlier article)? update it instead of adding a duplicate
+            twin = next((j for j in jobs if j["bank"] == bank and j.get("stageType") != "final"
+                         and len(kw(post) & kw(j["post"])) >= 2
+                         and abs((dt.date.fromisoformat((j.get("notified") or j.get("addedAt", "")[:10] or TODAY.isoformat())) - (posted or TODAY)).days) <= 75), None)
+            if twin:
+                if twin.get("lastDate") != last.isoformat():
+                    twin["lastDate"] = last.isoformat()
+                    if ext:
+                        twin["note"] = "Last date extended. " + twin.get("note", "")
+                twin.setdefault("src", art)
+                continue
+            notice, site = links(art, asoup)
             j = {"id": jid, "addedAt": now_iso, "bank": bank, "post": post, "scale": scale_of(post),
                  "notified": posted.isoformat() if posted else "", "lastDate": last.isoformat(),
                  "link": notice or site or art, "src": art,
@@ -180,10 +263,44 @@ def main():
                  if notice else "Details from a job-news listing; confirm on the official site."}
             if m:
                 j["vacancies"] = m.group(1)
+            if ext:
+                j["note"] = "Last date extended. " + j["note"]
             jobs.append(j)
             by_id[jid] = j
             added += 1
     print("new notifications:", added)
+
+    # 1b) re-read the notice page of entries that are open or closed in the last 5 days (catches extensions)
+    fixed = 0
+    for j in jobs:
+        src = j.get("src") or ""
+        ld = pdate(j.get("lastDate"))
+        if "freejobalert.com/articles/" not in src or not ld or ld < TODAY - dt.timedelta(days=5):
+            continue
+        asoup = get(src)
+        if not asoup:
+            continue
+        real, ext = article_last_date(asoup)
+        if real and real != ld:
+            print(f"  corrected {j['id']}: {ld} -> {real}")
+            j["lastDate"] = real.isoformat()
+            if ext and "extended" not in j.get("note", "").lower():
+                j["note"] = "Last date extended. " + j.get("note", "")
+            fixed += 1
+    print("dates corrected:", fixed)
+
+    # 1c) drop exact duplicates of one recruitment (keep the entry with the official notice link)
+    keep = []
+    for j in sorted(jobs, key=lambda x: (0 if x.get("src") else 1, x.get("addedAt", ""))):
+        dup = next((k for k in keep if k["bank"] == j["bank"] and len(kw(j["post"]) & kw(k["post"])) >= 3
+                    and not j.get("stage") and not k.get("stage")), None)
+        if dup:
+            if (j.get("lastDate") or "") > (dup.get("lastDate") or "") and not dup.get("src"):
+                dup["lastDate"] = j["lastDate"]
+            print("  merged duplicate:", j["id"], "into", dup["id"])
+            continue
+        keep.append(j)
+    jobs[:] = keep
 
     # 2) progress: admit cards and results for banks already in the list
     for path, need, kind in [("admit-card/", "Post/Exam Name", "admit"), ("exam-results/", "Post/Exam Name", "result")]:
@@ -199,8 +316,6 @@ def main():
             bank, _ = bank_of(board) if bank_of(board)[0] else bank_of(exam)
             if not bank or not in_scope(exam):
                 continue
-            def kw(t):
-                return set(re.findall(r"[a-z0-9]{3,}", t.lower())) - GENERIC
             words = kw(exam)
             cands = [j for j in jobs if j["bank"] == bank and j.get("stageType") != "final"]
             best = max(cands, key=lambda j: len(words & kw(j["post"] + " " + j.get("scale", ""))), default=None)

@@ -464,6 +464,7 @@ function jobState(j,t){
   if(j.stageType==="result"||j.stageType==="final")return "res";
   if(j.stageType==="in-process")return "proc";
   if(j.lastDate&&j.lastDate<t)return "proc";
+  if(j.live&&!j.lastDate)return "proc";   // news headline only: don't call it open without a confirmed last date
   return "open";
 }
 function renderJobs(){
@@ -479,7 +480,10 @@ function renderJobs(){
   if(!list.length){box.innerHTML=`<div class="card stat">${empty[jfilter]}</div>`;return;}
   const badge={open:['#e8f6ef','#1a8f5a','Open'],proc:['#eef2fa','#1f3b73','In process'],res:['#f3ecfb','#6b3fa0','Result out']};
   box.innerHTML=list.map(j=>{const isNew=(j.addedAt||"")>=wk,u=safeUrl(j.link),ru=safeUrl(j.resultLink),bd=badge[j._s];
-    let stage=j.stage||(j._s==="open"?"Applications open":j._s==="proc"?"Applications closed – exam/result awaited":"");
+    const fd=x=>{const d=new Date((x||"")+"T00:00:00");return isNaN(d)?(x||""):d.toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});};
+    const left=j.lastDate?Math.round((new Date(j.lastDate+"T23:59:59")-Date.now())/864e5):null;
+    const ldTxt=j.lastDate?fd(j.lastDate)+(left<0?" (closed)":left===0?" (closes today)":left<=3?` (${left} day${left>1?"s":""} left)`:""):"";
+    let stage=j.stage||(j._s==="open"?"Applications open":j._s==="proc"?(j.lastDate&&left<0?`Applications closed on ${fd(j.lastDate)} – exam/result awaited`:j.live?"Reported in the news – check the official site for dates":"Applications closed – exam/result awaited"):"");
     return `<div class="card"><div class="tags">${isNew?'<span class="tag" style="background:#fff1e5;color:#c25e17">New</span>':""}
     <span class="tag" style="background:${bd[0]};color:${bd[1]}">${bd[2]}</span>
     ${j.scale?`<span class="tag">${esc(j.scale)}</span>`:""}${j.live?'<span class="tag" style="background:#fff8e6;color:#9a6a00">From news</span>':""}</div>
@@ -487,9 +491,9 @@ function renderJobs(){
     <dl style="display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin-top:6px">
     ${j.vacancies?`<dt class="stat">Vacancies</dt><dd>${esc(j.vacancies)}</dd>`:""}
     ${j.experience?`<dt class="stat">Experience</dt><dd>${esc(j.experience)}</dd>`:""}
-    ${j.notified?`<dt class="stat">Notified</dt><dd>${esc(j.notified)}</dd>`:""}
-    ${j.lastDate?`<dt class="stat">Last date</dt><dd>${esc(j.lastDate)}</dd>`:""}
-    ${stage?`<dt class="stat">Result / Status</dt><dd style="color:${bd[1]}">${esc(stage)}${j.resultDate?` <span class="stat">(${esc(j.resultDate)})</span>`:""}</dd>`:""}</dl>
+    ${j.notified?`<dt class="stat">${j.live?"In the news":"Notified"}</dt><dd>${esc(fd(j.notified))}</dd>`:""}
+    ${j.lastDate?`<dt class="stat">Last date${j.live?" (as reported)":""}</dt><dd style="${left!==null&&left<0?"color:#a33":left!==null&&left<=3?"color:#c25e17;font-weight:600":""}">${esc(ldTxt)}</dd>`:""}
+    ${stage?`<dt class="stat">Result / Status</dt><dd style="color:${bd[1]}">${esc(stage)}${j.resultDate?` <span class="stat">(${esc(fd(j.resultDate))})</span>`:""}</dd>`:""}</dl>
     ${j.note?`<p class="note">${esc(j.note)}</p>`:""}
     <div class="src">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(j.linkLabel||"Official notification")}</a>`:""}${u&&ru?" · ":""}${ru?`<a href="${esc(ru)}" target="_blank" rel="noopener">Result page</a>`:""}</div></div>`}).join("")
   +`<p class="note" style="padding:0 4px 10px">Details are collected automatically from public sources. Always verify on the bank's official site.</p>`;
