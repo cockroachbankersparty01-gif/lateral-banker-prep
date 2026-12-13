@@ -1514,7 +1514,7 @@ const PLANS={premium:{name:"Premium",periods:{weekly:49,monthly:149,yearly:999},
 PLANS.premium.feats.splice(4,0,"Job alerts included");PLANS.premium_plus.feats.splice(1,0,"Job alerts included");
 function alertsOK(){if(rawTier()!=="free")return true;try{if(nat("hasAlertsPlan"))return !!Android.hasAlertsPlan();return localStorage.getItem("lbp_alerts_demo")==="1";}catch(e){return false;}}
 const PER={weekly:["Weekly",7],monthly:["Monthly",30],yearly:["Yearly",365]};
-const FREE_Q=10,PREVIEW_MS=5*60000,INTER_GAP=3*60000;
+const FREE_Q=10,PREVIEW_MS=0,INTER_GAP=3*60000;   // free trial now comes from Google Play (once per Google account)
 const nat=n=>!!(window.Android&&typeof Android[n]==="function");
 let pwSel={p:"premium",b:"monthly"},PRICES=null;
 function rawTier(){try{if(nat("getTier"))return Android.getTier()||"free";return localStorage.getItem("lbp_tier_demo")||"free";}catch(e){return "free";}}
@@ -1581,6 +1581,8 @@ function adPreview(label,secs,reward){const o=document.createElement("div");o.id
   b.onclick=()=>{o.remove();if(reward)window.__rewardDone(true);};}
 
 // ---- Premium screen
+const DEMO_TRIAL={premium:{monthly:"3 days free"}};
+function trial(p,b){try{if(PRICES&&PRICES[p])return PRICES[p][b+"_trial"]||"";}catch(e){}return nat("buy")?"":((DEMO_TRIAL[p]||{})[b]||"");}
 function price(p,b){try{if(PRICES&&PRICES[p]&&PRICES[p][b])return PRICES[p][b];}catch(e){}return "₹"+PLANS[p].periods[b].toLocaleString("en-IN");}
 function perDay(p,b){if(PRICES&&PRICES[p]&&PRICES[p][b])return "";const v=PLANS[p].periods[b]/PER[b][1];return "≈ ₹"+(v<10?Number(v.toFixed(1)):Math.round(v))+" a day";}
 function openPaywall(why,limit,plan){if(plan){pwSel.p=plan;pwSel.b="monthly";}if(nat("getPrices")){try{PRICES=JSON.parse(Android.getPrices()||"null");}catch(e){}}
@@ -1593,10 +1595,10 @@ function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=raw
    ${o.dataset.why?`<p class="stat" style="margin-top:4px">${esc(o.dataset.why)}</p>`:""}${cur}
    ${o.dataset.limit&&!isPaid()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – get 10 more questions today</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
    <div class="seg" style="grid-template-columns:1fr 1fr 1fr"><button type="button" data-pp="job_alerts" class="${pwSel.p==="job_alerts"?"on":""}">🔔 Job Alerts</button><button type="button" data-pp="premium" class="${pwSel.p==="premium"?"on":""}">Premium</button><button type="button" data-pp="premium_plus" class="${pwSel.p==="premium_plus"?"on":""}">Plus · no ads</button></div>
-   <div class="plans">${Object.keys(PER).filter(b=>P.periods[b]).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${perDay(pwSel.p,b)}</small></span><span class="pr">${price(pwSel.p,b)}</span></button>`).join("")}</div>
+   <div class="plans">${Object.keys(PER).filter(b=>P.periods[b]).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${trial(pwSel.p,b)?`<b style="color:var(--ok)">${esc(trial(pwSel.p,b))}</b>, then `:""}${perDay(pwSel.p,b)}</small></span><span class="pr">${price(pwSel.p,b)}</span></button>`).join("")}</div>
    <ul>${P.feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
-   <button class="btn" type="button" data-buy="1" style="width:100%;margin-top:10px">${demo?"Continue (demo)":"Subscribe "+price(pwSel.p,pwSel.b)+" / "+PER[pwSel.b][0].toLowerCase().replace("ly","")}</button>
-   <p class="stat" style="font-size:11.5px;margin-top:8px;text-align:center">${demo?"Demo in the online version – no payment is taken. Real payment is through Google Play in the Android app.":"Billed by Google Play. Renews automatically; cancel any time in Play Store › Subscriptions."}</p>
+   <button class="btn" type="button" data-buy="1" style="width:100%;margin-top:10px">${trial(pwSel.p,pwSel.b)?"Start free trial – "+esc(trial(pwSel.p,pwSel.b))+(demo?" (demo)":""):demo?"Continue (demo)":"Subscribe "+price(pwSel.p,pwSel.b)+" / "+PER[pwSel.b][0].toLowerCase().replace("ly","")}</button>
+   <p class="stat" style="font-size:11.5px;margin-top:8px;text-align:center">${demo?"Demo in the online version – no payment is taken. Real payment is through Google Play in the Android app.":(trial(pwSel.p,pwSel.b)?"Free trial once per Google account. You won't be charged if you cancel before it ends. ":"")+"Billed by Google Play. Renews automatically; cancel any time in Play Store › Subscriptions."}</p>
    <div style="display:flex;justify-content:center;gap:16px;margin-top:6px">${demo?'<button class="chip" type="button" data-demo="free">Demo: back to Free</button>':'<button class="chip" type="button" data-restore="1">Restore purchase</button>'}</div></div>`;}
 function pwClick(e){const t=e.target;if(t.id==="pw"||t.closest("[data-x]")){closePaywall();return;}
   const p=t.closest("[data-pp]");if(p){pwSel.p=p.dataset.pp;if(!PLANS[pwSel.p].periods[pwSel.b])pwSel.b="monthly";drawPaywall();return;}

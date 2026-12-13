@@ -153,6 +153,9 @@ final class Billing {
                         if (o == null) continue;
                         List<ProductDetails.PricingPhase> ph = o.getPricingPhases().getPricingPhaseList();
                         p.put(b, ph.get(ph.size() - 1).getFormattedPrice());          // the regular price after any trial
+                        if (ph.size() > 1 && ph.get(0).getPriceAmountMicros() == 0) {   // free trial this account can still use
+                            p.put(b + "_trial", period(ph.get(0).getBillingPeriod()) + " free");
+                        }
                     }
                     out.put(id, p);
                 }
@@ -160,6 +163,19 @@ final class Billing {
             return out.toString();
         } catch (Exception e) {
             return "null";
+        }
+    }
+
+    /** "P3D" -> "3 days", "P1W" -> "1 week", "P1M" -> "1 month". */
+    private static String period(String iso) {
+        try {
+            java.util.regex.Matcher m = java.util.regex.Pattern.compile("P(\\d+)([DWMY])").matcher(iso);
+            if (!m.find()) return "Trial";
+            int n = Integer.parseInt(m.group(1));
+            String u = m.group(2).equals("D") ? "day" : m.group(2).equals("W") ? "week" : m.group(2).equals("M") ? "month" : "year";
+            return n + " " + u + (n > 1 ? "s" : "");
+        } catch (Exception e) {
+            return "Trial";
         }
     }
 
