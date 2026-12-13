@@ -5,4 +5,6 @@
     <string name="admob_banner_id" translatable="false">ca-app-pub-4808930960605945/2759875642</string>
     <string name="admob_interstitial_id" translatable="false">ca-app-pub-4808930960605945/1446793978</string>
     <string name="admob_rewarded_id" translatable="false">ca-app-pub-4808930960605945/8676361396</string>
+    <!-- App open ad: Google TEST ID until an "App open" ad unit is created in AdMob -->
+    <string name="admob_appopen_id" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
 </resources>

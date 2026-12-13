@@ -1508,9 +1508,9 @@ document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.datase
 // ---- Plans: Free (ads, 10 questions a day), Premium (all content, small banner only), Premium Plus (all content, no ads) ----
 // In the Android app the plan comes from Google Play billing (Android.getTier / Android.buy). In the online version
 // the Premium screen works in demo mode so the flow can be checked.
-const PLANS={premium:{name:"Premium",periods:{weekly:49,monthly:149,yearly:999},feats:["Unlimited practice and timed mocks","Study modules, monthly capsules and one-liners","Detailed Banking Notes (in-app reader)","My Mistakes revision and Ask Mentor","Only a small banner ad – no pop-up ads"]},
-  premium_plus:{name:"Premium Plus",periods:{weekly:99,monthly:349,yearly:1999},feats:["Everything in Premium","No ads at all – fully ad-free","Priority access to new mocks and capsules"]},
-  job_alerts:{name:"Job Alerts",periods:{monthly:29,yearly:299},feats:["Instant notification for every new officer / specialist opening","Admit card, interview and result alerts","Last-date reminders 2 days before and on the day","Choose your banks – works even when the app is closed"]}};
+const PLANS={premium:{name:"Premium",periods:{weekly:49,monthly:149,yearly:999},feats:["Unlimited practice and timed mocks","Study modules, monthly capsules and one-liners","Detailed Banking Notes (in-app reader)","My Mistakes revision and Ask Mentor","Small banner + one full-screen ad every 8 hours"]},
+  premium_plus:{name:"Premium Plus",periods:{weekly:99,monthly:349,yearly:1999},feats:["Everything in Premium","No full-screen ads – only a small banner","Priority access to new mocks and capsules"]},
+  job_alerts:{name:"Job Alerts",periods:{monthly:29,yearly:299},feats:["Instant notification for every new officer / specialist opening","Admit card, interview and result alerts","Last-date reminders 2 days before and on the day","Choose your banks – works even when the app is closed","Weekly bonus: 10 extra practice questions"]}};
 PLANS.premium.feats.splice(4,0,"Job alerts included");PLANS.premium_plus.feats.splice(1,0,"Job alerts included");
 function alertsOK(){if(rawTier()!=="free")return true;try{if(nat("hasAlertsPlan"))return !!Android.hasAlertsPlan();return localStorage.getItem("lbp_alerts_demo")==="1";}catch(e){return false;}}
 const PER={weekly:["Weekly",7],monthly:["Monthly",30],yearly:["Yearly",365]};
@@ -1545,8 +1545,8 @@ function applyLocks(){Object.keys(LOCKS).forEach(k=>{const s=$("v-"+k);if(!s)ret
   const h=$("v-home");if(h){let el=$("qleftnote");if(!el){el=document.createElement("span");el.id="qleftnote";el.className="qleft";const c=$("count");if(c)c.after(el);}
     el.style.display=isPaid()?"none":"inline-block";el.textContent=`Free today: ${qLeft()} of ${FREE_Q+qDay().bonus} questions left`;}
   tierPill();
-  const ap=$("adprev");if(ap){const off=rawTier()==="plus";ap.style.display=off?"none":"";document.body.classList.toggle("adp",!off);}
-  if(nat("setAdsOff"))try{Android.setAdsOff(rawTier()==="plus");}catch(e){}}
+  const ap=$("adprev");if(ap){ap.style.display="";document.body.classList.add("adp");}
+  if(nat("setAdsOff"))try{Android.setAdsOff(false);}catch(e){}}   // every plan shows the small banner
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-pw]")){e.preventDefault();openPaywall();}});
 // Detailed Notes and Ask Mentor are Premium
 document.addEventListener("click",e=>{const n=e.target.closest&&e.target.closest("[data-notes],#fab");if(!n||isPaid())return;
@@ -1571,6 +1571,10 @@ finish=function(){_finish();if(!showsPopAds())return;let last=0;try{last=+localS
   try{localStorage.setItem("lbp_inter",String(Date.now()));}catch(e){}setTimeout(()=>showInterstitial(),600);};
 function showInterstitial(){if(nat("showInterstitial")){try{Android.showInterstitial();}catch(e){}return;}adPreview("Full-screen ad (preview)",3,false);}
 // ---- rewarded: +10 questions
+function wkKey(){const d=new Date();const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);
+  const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return t.getUTCFullYear()+"-W"+Math.ceil(((t-y)/864e5+1)/7);}
+function weeklyBonusLeft(){let ok=false;try{ok=alertsOK()&&rawTier()==="free";}catch(e){}if(!ok)return false;try{return localStorage.getItem("lbp_wkbonus")!==wkKey();}catch(e){return false;}}
+function useWeeklyBonus(){try{localStorage.setItem("lbp_wkbonus",wkKey());}catch(e){}const q=qDay();q.bonus+=10;qSave(q);closePaywall();applyLocks();toast("🎁 Weekly bonus: +10 questions unlocked");}
 function limitSheet(){openPaywall(`You've used today's ${FREE_Q+qDay().bonus} free questions.`,true);}
 function watchForMore(){if(nat("showRewarded")){try{Android.showRewarded();}catch(e){toast("No ad available right now – try again later");}return;}adPreview("Rewarded video ad (preview)",5,true);}
 window.__rewardDone=function(ok){if(!ok){toast("Watch the whole ad to get the questions");return;}const q=qDay();q.bonus+=10;qSave(q);closePaywall();applyLocks();toast("+10 questions unlocked for today");};
@@ -1593,8 +1597,9 @@ function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=raw
   const cur=t==="free"?"":`<p class="stat" style="margin-top:6px">Your plan: <b>${t==="plus"?"Premium Plus":"Premium"}</b></p>`;
   o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>
    ${o.dataset.why?`<p class="stat" style="margin-top:4px">${esc(o.dataset.why)}</p>`:""}${cur}
+   ${o.dataset.limit&&weeklyBonusLeft()?`<button class="btn" type="button" data-wb="1" style="width:100%;margin-top:10px">🎁 Use this week's bonus – 10 more questions</button>`:""}
    ${o.dataset.limit&&!isPaid()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – get 10 more questions today</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
-   <div class="seg" style="grid-template-columns:1fr 1fr 1fr"><button type="button" data-pp="job_alerts" class="${pwSel.p==="job_alerts"?"on":""}">🔔 Job Alerts</button><button type="button" data-pp="premium" class="${pwSel.p==="premium"?"on":""}">Premium</button><button type="button" data-pp="premium_plus" class="${pwSel.p==="premium_plus"?"on":""}">Plus · no ads</button></div>
+   <div class="seg" style="grid-template-columns:1fr 1fr 1fr"><button type="button" data-pp="job_alerts" class="${pwSel.p==="job_alerts"?"on":""}">🔔 Job Alerts</button><button type="button" data-pp="premium" class="${pwSel.p==="premium"?"on":""}">Premium</button><button type="button" data-pp="premium_plus" class="${pwSel.p==="premium_plus"?"on":""}">Plus · no pop-ups</button></div>
    <div class="plans">${Object.keys(PER).filter(b=>P.periods[b]).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${trial(pwSel.p,b)?`<b style="color:var(--ok)">${esc(trial(pwSel.p,b))}</b>, then `:""}${perDay(pwSel.p,b)}</small></span><span class="pr">${price(pwSel.p,b)}</span></button>`).join("")}</div>
    <ul>${P.feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
    <button class="btn" type="button" data-buy="1" style="width:100%;margin-top:10px">${trial(pwSel.p,pwSel.b)?"Start free trial – "+esc(trial(pwSel.p,pwSel.b))+(demo?" (demo)":""):demo?"Continue (demo)":"Subscribe "+price(pwSel.p,pwSel.b)+" / "+PER[pwSel.b][0].toLowerCase().replace("ly","")}</button>
@@ -1604,12 +1609,13 @@ function pwClick(e){const t=e.target;if(t.id==="pw"||t.closest("[data-x]")){clos
   const p=t.closest("[data-pp]");if(p){pwSel.p=p.dataset.pp;if(!PLANS[pwSel.p].periods[pwSel.b])pwSel.b="monthly";drawPaywall();return;}
   const b=t.closest("[data-pb]");if(b){pwSel.b=b.dataset.pb;drawPaywall();return;}
   if(t.closest("[data-rw]")){watchForMore();return;}
+  if(t.closest("[data-wb]")){useWeeklyBonus();return;}
   if(t.closest("[data-restore]")){try{Android.restore();}catch(_){}toast("Checking your Google Play purchases…");return;}
   if(t.closest("[data-demo]")){try{localStorage.setItem("lbp_tier_demo","free");localStorage.removeItem("lbp_alerts_demo");}catch(_){}tierChanged();closePaywall();return;}
   if(t.closest("[data-buy]")){if(nat("buy")){try{Android.buy(pwSel.p,pwSel.b);}catch(_){toast("Google Play isn't available right now");}return;}
     try{if(pwSel.p==="job_alerts")localStorage.setItem("lbp_alerts_demo","1");else localStorage.setItem("lbp_tier_demo",pwSel.p==="premium_plus"?"plus":"premium");}catch(_){}tierChanged();closePaywall();toast(`Demo: ${PLANS[pwSel.p].name} unlocked`);}}
 function tierChanged(){applyLocks();try{alRedraw();}catch(e){}try{if(!$("v-study").classList.contains("hide"))renderStudy();}catch(e){}}
-window.__tierChanged=function(t){tierChanged();if(t&&t!=="free"){closePaywall();toast(t==="plus"?"Premium Plus is active – no ads. Thank you!":"Premium is active. Thank you!");}};
+window.__tierChanged=function(t){tierChanged();if(t&&t!=="free"){closePaywall();toast(t==="plus"?"Premium Plus is active – no full-screen ads. Thank you!":"Premium is active. Thank you!");}};
 // Premium tile in the More sheet, and start
 (function(){setTimeout(()=>{const g=document.querySelector("#navsheet .g");if(!g||$("pwtile"))return;const b=document.createElement("button");b.type="button";b.id="pwtile";
     b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Premium plans</span>';
@@ -1624,6 +1630,17 @@ window.__tierChanged=function(t){tierChanged();if(t&&t!=="free"){closePaywall();
   logo.addEventListener("click",()=>{const now=Date.now();n=now-t<1500?n+1:1;t=now;
     if(n>=7){n=0;let on=false;try{on=Android.toggleTestAds();}catch(e){}toast(on?"Test ads ON for this phone – reloading…":"Test ads OFF – real ads on this phone");}});
   try{if(Android.testAdsOn&&Android.testAdsOn())setTimeout(()=>toast("Test ads mode is on for this phone"),2500);}catch(e){}})();
+
+
+// ---- full-screen ad when the app is opened (Google "App open" ad): Free every 4 h, Premium every 8 h, Plus and Job Alerts never ----
+function appOpenGap(){const t=rawTier();if(t==="plus")return 0;if(t==="premium")return 8*3600e3;let al=false;try{al=alertsOK();}catch(e){}return al?0:4*3600e3;}
+function maybeAppOpenAd(){const gap=appOpenGap();if(!gap)return;let first=0,last=0;try{first=+localStorage.getItem("lbp_first")||0;last=+localStorage.getItem("lbp_openad")||0;}catch(e){}
+  if(!first||Date.now()-first<30*60e3)return;          // not during the first half hour after install
+  if(Date.now()-last<gap)return;let inter=0;try{inter=+localStorage.getItem("lbp_inter")||0;}catch(e){}if(Date.now()-inter<3*60e3)return;
+  try{localStorage.setItem("lbp_openad",String(Date.now()));}catch(e){}
+  if(nat("showAppOpen")){try{Android.showAppOpen();}catch(e){}}else adPreview("App-open ad (preview)",3,false);}
+window.__appResumed=function(){setTimeout(maybeAppOpenAd,400);};
+setTimeout(maybeAppOpenAd,1500);
 
 // ---- bottom navigation: 4 main sections + More sheet (the buttons stay inside #nav, so all existing tab code keeps working) ----
 (function(){

@@ -11,6 +11,7 @@ import com.google.android.gms.ads.AdRequest;
 import com.google.android.gms.ads.AdSize;
 import com.google.android.gms.ads.AdView;
 import com.google.android.gms.ads.FullScreenContentCallback;
+import com.google.android.gms.ads.appopen.AppOpenAd;
 import com.google.android.gms.ads.interstitial.InterstitialAd;
 import com.google.android.gms.ads.interstitial.InterstitialAdLoadCallback;
 import com.google.android.gms.ads.rewarded.RewardedAd;
@@ -30,13 +31,39 @@ final class Ads {
 
     private Ads() { }
 
-    /** Full-screen ads are only for the Free plan. */
+    private static AppOpenAd openAd;
+    private static boolean loadingOpen;
+
+    /** Full-screen ads: Free and Premium (the page decides when); never for Premium Plus. */
     static boolean popAllowed(Context c) {
-        return "free".equals(Billing.tier(c)) && !off(c);
+        return !"plus".equals(Billing.tier(c));
+    }
+
+    /** "App open" full-screen ad: shown when the page asks (Free every 4 h, Premium every 8 h). */
+    static void showAppOpen(final Activity a) {
+        if (!popAllowed(a)) return;
+        if (openAd == null) { preloadOpen(a); return; }
+        AppOpenAd ad = openAd;
+        openAd = null;
+        ad.setFullScreenContentCallback(new FullScreenContentCallback() {
+            @Override public void onAdDismissedFullScreenContent() { preloadOpen(a); }
+            @Override public void onAdFailedToShowFullScreenContent(@NonNull com.google.android.gms.ads.AdError e) { preloadOpen(a); }
+        });
+        ad.show(a);
+    }
+
+    static void preloadOpen(final Activity a) {
+        if (!popAllowed(a) || openAd != null || loadingOpen) return;
+        loadingOpen = true;
+        AppOpenAd.load(a, a.getString(R.string.admob_appopen_id), new AdRequest.Builder().build(), new AppOpenAd.AppOpenAdLoadCallback() {
+            @Override public void onAdLoaded(@NonNull AppOpenAd ad) { openAd = ad; loadingOpen = false; }
+            @Override public void onAdFailedToLoad(@NonNull LoadAdError e) { openAd = null; loadingOpen = false; }
+        });
     }
 
     static void preload(final Activity a) {
         if (!popAllowed(a)) return;
+        preloadOpen(a);
         if (inter == null && !loadingInter) {
             loadingInter = true;
             InterstitialAd.load(a, a.getString(R.string.admob_interstitial_id), new AdRequest.Builder().build(), new InterstitialAdLoadCallback() {

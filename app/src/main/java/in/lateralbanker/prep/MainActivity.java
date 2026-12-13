@@ -32,6 +32,7 @@ public class MainActivity extends Activity {
     private FrameLayout root;
     private FrameLayout adBox;
     private Billing billing;
+    private boolean resumedOnce;
     private WebView panel;   // Google answer shown inside the Ask Mentor screen
 
     // Light restyle of Google's answer page to match the app (background, text, links, font). Google's own logo and labels are left as they are.
@@ -102,10 +103,9 @@ public class MainActivity extends Activity {
         }
         Ads.start(this, adBox);
         billing = new Billing(this, t -> {
-            Ads.setOff(MainActivity.this, adBox, "plus".equals(t));
             if (web != null) web.evaluateJavascript("window.__tierChanged && __tierChanged(" + JSONObject.quote(t) + ")", null);
         });
-        Ads.setOff(this, adBox, "plus".equals(Billing.tier(this)));
+        Ads.setOff(this, adBox, false);        // every plan shows the small banner
         if (savedInstanceState != null) {
             web.restoreState(savedInstanceState);
         } else {
@@ -187,6 +187,11 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void restore() {
             runOnUiThread(() -> { if (billing != null) billing.refresh(); });
+        }
+
+        @JavascriptInterface
+        public void showAppOpen() {
+            runOnUiThread(() -> Ads.showAppOpen(MainActivity.this));
         }
 
         @JavascriptInterface
@@ -385,6 +390,8 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         Ads.resume(adBox);
+        if (web != null && resumedOnce) web.evaluateJavascript("window.__appResumed && __appResumed()", null);
+        resumedOnce = true;
         Engage.opened(this);
         if (billing != null) billing.refresh();
         if (web != null) web.evaluateJavascript("window.onAppResume && window.onAppResume()", null);
