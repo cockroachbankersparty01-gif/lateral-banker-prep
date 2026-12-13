@@ -1526,7 +1526,11 @@ const isPaid=()=>tier()!=="free";                       // premium, plus or the 
 const showsPopAds=()=>tier()==="free";
 function qDay(){const d=new Date().toISOString().slice(0,10);let q={};try{q=JSON.parse(localStorage.getItem("lbp_qday")||"{}");}catch(e){}if(q.d!==d)q={d,used:0,bonus:0};return q;}
 function qSave(q){try{localStorage.setItem("lbp_qday",JSON.stringify(q));}catch(e){}}
-function qLeft(){const q=qDay();return Math.max(0,FREE_Q+q.bonus-q.used);}
+function hasAlertsTier(){try{return alertsOK()&&rawTier()==="free";}catch(e){return false;}}
+const AD_Q=5;   // Free plan: 5 questions a day, unlocked by watching one ad
+function baseQ(){return hasAlertsTier()?FREE_Q:0;}
+function adUnlockLeft(){return hasAlertsTier()||qDay().bonus<AD_Q;}
+function qLeft(){const q=qDay();return Math.max(0,baseQ()+q.bonus-q.used);}
 function fmtLeft(ms){const s=Math.ceil(ms/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");}
 
 // ---- tier badge in the header
@@ -1543,7 +1547,8 @@ function lockCard(k){return `<div class="card lockc"><h2>🔒 ${LOCKS[k][0]}</h2
 function applyLocks(){Object.keys(LOCKS).forEach(k=>{const s=$("v-"+k);if(!s)return;const lock=!isPaid();s.classList.toggle("locked",lock);
   let c=s.querySelector(".lockc");if(lock&&!c){s.insertAdjacentHTML("afterbegin",lockCard(k));}if(!lock&&c)c.remove();});
   const h=$("v-home");if(h){let el=$("qleftnote");if(!el){el=document.createElement("span");el.id="qleftnote";el.className="qleft";const c=$("count");if(c)c.after(el);}
-    el.style.display=isPaid()?"none":"inline-block";el.textContent=`Free today: ${qLeft()} of ${FREE_Q+qDay().bonus} questions left`;}
+    el.style.display=isPaid()?"none":"inline-block";
+    el.textContent=hasAlertsTier()?`Today: ${qLeft()} of ${FREE_Q+qDay().bonus} questions left`:(qDay().bonus?`Today: ${qLeft()} of ${AD_Q} free questions left`:`Free plan: watch a short ad to unlock today's ${AD_Q} questions`);}
   tierPill();
   const ap=$("adprev");if(ap){ap.style.display="";document.body.classList.add("adp");}
   if(nat("setAdsOff"))try{Android.setAdsOff(false);}catch(e){}}   // every plan shows the small banner
@@ -1575,14 +1580,17 @@ function wkKey(){const d=new Date();const t=new Date(Date.UTC(d.getFullYear(),d.
   const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return t.getUTCFullYear()+"-W"+Math.ceil(((t-y)/864e5+1)/7);}
 function weeklyBonusLeft(){let ok=false;try{ok=alertsOK()&&rawTier()==="free";}catch(e){}if(!ok)return false;try{return localStorage.getItem("lbp_wkbonus")!==wkKey();}catch(e){return false;}}
 function useWeeklyBonus(){try{localStorage.setItem("lbp_wkbonus",wkKey());}catch(e){}const q=qDay();q.bonus+=10;qSave(q);closePaywall();applyLocks();toast("🎁 Weekly bonus: +10 questions unlocked");}
-function limitSheet(){openPaywall(`You've used today's ${FREE_Q+qDay().bonus} free questions.`,true);}
+function limitSheet(){const al=hasAlertsTier(),q=qDay();
+  openPaywall(al?`You've used today's ${FREE_Q+q.bonus} questions.`:(q.bonus?`You've used today's ${AD_Q} free questions. Come back tomorrow, or go Premium for unlimited practice.`:`On the Free plan, watch one short ad to unlock today's ${AD_Q} practice questions.`),true);}
 function watchForMore(){if(nat("showRewarded")){try{Android.showRewarded();}catch(e){toast("No ad available right now – try again later");}return;}adPreview("Rewarded video ad (preview)",5,true);}
-window.__rewardDone=function(ok){if(!ok){toast("Watch the whole ad to get the questions");return;}const q=qDay();q.bonus+=10;qSave(q);closePaywall();applyLocks();toast("+10 questions unlocked for today");};
+window.__rewardDone=function(ok){if(!ok){toast("Watch the whole ad to get the questions");return;}const q=qDay(),n=hasAlertsTier()?10:AD_Q;
+  if(!hasAlertsTier()&&q.bonus>=AD_Q){closePaywall();return;}q.bonus+=n;qSave(q);closePaywall();applyLocks();toast(`+${n} questions unlocked for today`);};
 window.__adUnavailable=function(){toast("No ad available right now – try again in a little while");};
 function adPreview(label,secs,reward){const o=document.createElement("div");o.id="adov";
   o.innerHTML=`<div style="font-size:12px;opacity:.7">The Android app shows a real Google ad here</div><div class="box">${esc(label)}</div><button type="button" disabled>Close in ${secs}</button>`;
-  document.body.appendChild(o);const b=o.querySelector("button");let n=secs;const t=setInterval(()=>{n--;if(n>0)b.textContent="Close in "+n;else{clearInterval(t);b.disabled=false;b.textContent=reward?"Close & get +10 questions":"Close";}},1000);
+  document.body.appendChild(o);const b=o.querySelector("button");let n=secs;const t=setInterval(()=>{n--;if(n>0)b.textContent="Close in "+n;else{clearInterval(t);b.disabled=false;b.textContent=reward?"Close & get "+adPreviewLabel():"Close";}},1000);
   b.onclick=()=>{o.remove();if(reward)window.__rewardDone(true);};}
+function adPreviewLabel(){return hasAlertsTier()?"+10 questions":"today's "+AD_Q+" questions";}
 
 // ---- Premium screen
 const DEMO_TRIAL={premium:{monthly:"3 days free"}};
@@ -1598,7 +1606,7 @@ function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=raw
   o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>
    ${o.dataset.why?`<p class="stat" style="margin-top:4px">${esc(o.dataset.why)}</p>`:""}${cur}
    ${o.dataset.limit&&weeklyBonusLeft()?`<button class="btn" type="button" data-wb="1" style="width:100%;margin-top:10px">🎁 Use this week's bonus – 10 more questions</button>`:""}
-   ${o.dataset.limit&&!isPaid()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – get 10 more questions today</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
+   ${o.dataset.limit&&!isPaid()&&adUnlockLeft()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – ${hasAlertsTier()?"get 10 more questions":"unlock today's "+AD_Q+" questions"}</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
    <div class="seg" style="grid-template-columns:1fr 1fr 1fr"><button type="button" data-pp="job_alerts" class="${pwSel.p==="job_alerts"?"on":""}">🔔 Job Alerts</button><button type="button" data-pp="premium" class="${pwSel.p==="premium"?"on":""}">Premium</button><button type="button" data-pp="premium_plus" class="${pwSel.p==="premium_plus"?"on":""}">Plus · no pop-ups</button></div>
    <div class="plans">${Object.keys(PER).filter(b=>P.periods[b]).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${trial(pwSel.p,b)?`<b style="color:var(--ok)">${esc(trial(pwSel.p,b))}</b>, then `:""}${perDay(pwSel.p,b)}</small></span><span class="pr">${price(pwSel.p,b)}</span></button>`).join("")}</div>
    <ul>${P.feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
