@@ -86,7 +86,7 @@ def _post(model, prompt, search, temp):
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": temp}}
     if search:
         body["tools"] = [{"google_search": {}}]
-    return requests.post(url, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"}, json=body, timeout=180)
+    return requests.post(url, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"}, json=body, timeout=150)
 
 
 def ask(prompt, temp=0.7, want_search=True):
@@ -134,6 +134,15 @@ def cross_check(items):
     m = re.search(r"\[[-0-9,\s]*\]", text)
     ans = json.loads(m.group(0)) if m else []
     return [i < len(ans) and ans[i] == x["a"] for i, x in enumerate(items)]
+
+
+T0 = time.time()
+LIMIT_S = int(os.environ.get("LIMIT_MIN", "40")) * 60
+
+
+def save(qs):
+    d = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(qs), "questions": qs}
+    json.dump(d, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
 
 def main():
@@ -188,10 +197,13 @@ def main():
                        "added": today.isoformat()})
             stems.append(norm(x["q"]))
             added += 1
-        print(f"[{topic} | {level}] total now {len(qs)}")
+        print(f"[{topic} | {level}] total now {len(qs)}", flush=True)
+        save(qs)
+        if time.time() - T0 > LIMIT_S:
+            print("time budget used - stopping; the rest next week", flush=True)
+            break
         time.sleep(12)          # stay well inside the free-tier rate limit
-    d = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(qs), "questions": qs}
-    json.dump(d, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    save(qs)
     print(f"added {added}, dropped {dropped}, total {len(qs)}")
 
 
