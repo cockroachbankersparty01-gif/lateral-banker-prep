@@ -21,7 +21,3 @@ jobs:
           done
       - name: Delete the apk branch
         run: gh api -X DELETE "repos/$R/git/refs/heads/apk" && echo "deleted apk branch" || echo "apk branch already gone"
-      - name: Remove this one-time workflow
-        run: |
-          sha=$(gh api "repos/$R/contents/.github/workflows/cleanup-old-apks.yml" --jq .sha)
-          gh api -X DELETE "repos/$R/contents/.github/workflows/cleanup-old-apks.yml" -f message="Remove one-time cleanup workflow" -f sha="$sha"
