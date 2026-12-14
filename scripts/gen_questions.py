@@ -39,7 +39,7 @@ for level: {level}, difficulty mix 40% easy, 40% moderate, 20% hard.
 Rules:
 - Exam standard and wording; exactly one correct answer; 4 options, all plausible.
 - Facts must be stable and verifiable from RBI, Government of India or the statute itself; no rumours,
-  no facts newer than {date}. Use Google Search to confirm figures and current limits.
+  no facts newer than {date}. Prefer long-settled rules; avoid figures that change often unless certain.
 - Each question: a 2-3 sentence explanation citing the Act/section, RBI Master Direction or official source.
 - Do not repeat or closely resemble these existing questions:
 {existing}
@@ -76,21 +76,64 @@ def valid(x, cutoff_year):
     return ""
 
 
+MODEL_LIST = MODELS or [MODEL, "gemini-flash-lite-latest"]
+SEARCH = os.environ.get("GEMINI_SEARCH", "auto")      # free tier has no Google Search grounding; used only if the key allows it
+_search_ok = SEARCH != "off"
+
+
+def _post(model, prompt, search, temp):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": temp}}
+    if search:
+        body["tools"] = [{"google_search": {}}]
+    return requests.post(url, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"}, json=body, timeout=180)
+
+
+def ask(prompt, temp=0.7, want_search=True):
+    """Return (text, links). Tries search grounding (if allowed), then plain, across fallback models."""
+    global _search_ok
+    last = ""
+    for model in MODEL_LIST:
+        for search in ([True, False] if (want_search and _search_ok) else [False]):
+            for attempt in range(2):
+                r = _post(model, prompt, search, temp)
+                if r.status_code == 200:
+                    cand = (r.json().get("candidates") or [{}])[0]
+                    text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []))
+                    links = [c.get("web", {}).get("uri", "") for c in (cand.get("groundingMetadata") or {}).get("groundingChunks", [])]
+                    return text, [u for u in links if u]
+                last = f"{model} search={search} HTTP {r.status_code}: " + " ".join(r.text.split())[:300]
+                if r.status_code == 429 and search:
+                    _search_ok = False          # no grounding quota on this key: stop trying it
+                    break
+                if r.status_code in (429, 500, 503) and attempt == 0:
+                    time.sleep(30)
+                    continue
+                break
+    raise RuntimeError(last)
+
+
 def call(prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    body = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
-            "generationConfig": {"temperature": 0.7}}
-    r = requests.post(url, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"}, json=body, timeout=180)
-    if r.status_code != 200:
-        raise RuntimeError(f"HTTP {r.status_code}: " + " ".join(r.text.split())[:900])
-    j = r.json()
-    cand = (j.get("candidates") or [{}])[0]
-    text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []))
-    links = [c.get("web", {}).get("uri", "") for c in (cand.get("groundingMetadata") or {}).get("groundingChunks", [])]
+    text, links = ask(prompt)
     m = re.search(r"\[.*\]", text, re.S)
     if not m:
         raise RuntimeError("no JSON in reply")
-    return json.loads(m.group(0)), [u for u in links if u]
+    return json.loads(m.group(0)), links
+
+
+VERIFY = """You are checking answers for an Indian bank officer exam. For each question choose the single correct
+option index (0-3) using RBI rules, Indian statutes and standard banking practice. If no option is clearly
+correct, or more than one is, give -1. Return JSON only: a list of integers, one per question, in order.
+{block}"""
+
+
+def cross_check(items):
+    """Second, independent answer for every question; keep only those where both answers agree."""
+    block = "\n".join(f"Q{i+1}. {x['q']}\n" + "\n".join(f"  {j}) {o}" for j, o in enumerate(x["o"])) for i, x in enumerate(items))
+    text, _ = ask(VERIFY.format(block=block), temp=0.0, want_search=False)
+    m = re.search(r"\[[-0-9,\s]*\]", text)
+    ans = json.loads(m.group(0)) if m else []
+    return [i < len(ans) and ans[i] == x["a"] for i, x in enumerate(items)]
 
 
 def main():
@@ -118,8 +161,19 @@ def main():
             print(f"[{topic}] failed: {e}")
             time.sleep(20)
             continue
+        items = [x for x in items if isinstance(x, dict)]
+        pre = [x for x in items if not valid(x, today.year)]
+        try:
+            time.sleep(13)
+            agree = cross_check(pre)
+        except Exception as e:
+            print(f"  cross-check failed ({e}); skipping this batch")
+            continue
+        ok_ids = {id(x) for x, g in zip(pre, agree) if g}
         for x in items:
             why = valid(x, today.year)
+            if not why and id(x) not in ok_ids:
+                why = "second check gave a different answer"
             if not why and too_similar(x["q"], stems):
                 why = "too similar to an existing question"
             if why:
