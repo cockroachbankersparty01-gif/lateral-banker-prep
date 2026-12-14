@@ -1,0 +1,6 @@
+{
+ "active": true,
+ "limit": 100,
+ "spotsLeft": null,
+ "note": "Launch offer for the first 100 subscribers. When Play Console shows 100 subscribers: set active to false AND raise the prices in Play Console the same day. Optional: put a number in spotsLeft (e.g. 37) to show 'Only 37 spots left' - keep it true to Play Console."
+}

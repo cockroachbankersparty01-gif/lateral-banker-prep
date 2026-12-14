@@ -1472,7 +1472,7 @@ function alertsCard(){
   let aok=false;try{aok=alertsOK();}catch(e){}
   if(!aok)return `<div class="card alc lockc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts 🔒</h2></div>
     <p class="stat" style="margin-top:6px;font-size:13px">Get notified the moment a new bank opening, admit card or result is out – plus last-date reminders, even when the app is closed.</p>
-    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹29/month${offerOn()?' <s style="opacity:.7;font-weight:500">₹41</s>':""}</button>
+    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹${offerOn()?'29/month <s style="opacity:.7;font-weight:500">₹41</s>':'41/month'}</button>
     <p class="stat" style="font-size:12px;margin-top:6px;text-align:center">About ₹1 a day · also included in Premium and Premium Plus</p></div>`;
   let h=`<div class="card alc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts</h2>
     <button type="button" class="sw ${a.on?"on":""}" data-al="on" role="switch" aria-checked="${a.on}" aria-label="Job alerts on or off"></button></div>
@@ -1517,7 +1517,12 @@ const PER={weekly:["Weekly",7],monthly:["Monthly",30],yearly:["Yearly",365]};
 // Launch offer: regular prices shown struck through until OFFER_END; after that the offer label disappears
 // (raise the Play Console prices to the regular ones on that date, or extend the offer honestly).
 const OFFER_END="2027-03-31",REGULAR={job_alerts:{monthly:41,yearly:419},premium:{weekly:69,monthly:209,yearly:1389},premium_plus:{weekly:139,monthly:489,yearly:2779}};
-function offerOn(){return new Date().toISOString().slice(0,10)<=OFFER_END;}
+// the offer is switched on/off remotely from data/offer.json (first 100 subscribers); OFFER_END is only a backstop
+let OFFER={active:true,limit:100,spotsLeft:null};try{const c=JSON.parse(localStorage.getItem("lbp_offer")||"null");if(c&&typeof c.active==="boolean")OFFER=c;}catch(e){}
+const OFFER_URL="https://raw.githubusercontent.com/cockroachbankersparty01-gif/lateral-banker-prep/main/data/offer.json";
+(async function(){if(typeof nfetch!=="function"||!window.Android)return;try{const j=JSON.parse(await nfetch(OFFER_URL+"?t="+Date.now()));
+  if(j&&typeof j.active==="boolean"){OFFER=j;try{localStorage.setItem("lbp_offer",JSON.stringify(j));}catch(e){}if($("pw")&&$("pw").style.display!=="none")drawPaywall();try{alRedraw();}catch(e){}}}catch(e){}})();
+function offerOn(){return !!OFFER.active&&new Date().toISOString().slice(0,10)<=OFFER_END;}
 function offerEndNice(){return new Date(OFFER_END+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});}
 function regular(p,b){return offerOn()&&REGULAR[p]&&REGULAR[p][b]?REGULAR[p][b]:0;}
 function offPct(p,b){const r=regular(p,b);return r?Math.round((1-PLANS[p].periods[b]/r)*100):0;}
@@ -1602,15 +1607,16 @@ function adPreviewLabel(){return hasAlertsTier()?"+10 questions":"today's "+AD_Q
 // ---- Premium screen
 const DEMO_TRIAL={premium:{monthly:"3 days free"}};
 function trial(p,b){try{if(PRICES&&PRICES[p])return PRICES[p][b+"_trial"]||"";}catch(e){}return nat("buy")?"":((DEMO_TRIAL[p]||{})[b]||"");}
-function price(p,b){try{if(PRICES&&PRICES[p]&&PRICES[p][b])return PRICES[p][b];}catch(e){}return "₹"+PLANS[p].periods[b].toLocaleString("en-IN");}
-function perDay(p,b){if(PRICES&&PRICES[p]&&PRICES[p][b])return "";const v=PLANS[p].periods[b]/PER[b][1];return "≈ ₹"+(v<10?Number(v.toFixed(1)):Math.round(v))+" a day";}
+function amount(p,b){return !offerOn()&&REGULAR[p]&&REGULAR[p][b]?REGULAR[p][b]:PLANS[p].periods[b];}   // offer over → regular price
+function price(p,b){try{if(PRICES&&PRICES[p]&&PRICES[p][b])return PRICES[p][b];}catch(e){}return "₹"+amount(p,b).toLocaleString("en-IN");}
+function perDay(p,b){if(PRICES&&PRICES[p]&&PRICES[p][b])return "";const v=amount(p,b)/PER[b][1];return "≈ ₹"+(v<10?Number(v.toFixed(1)):Math.round(v))+" a day";}
 function openPaywall(why,limit,plan){if(plan){pwSel.p=plan;pwSel.b="monthly";}if(nat("getPrices")){try{PRICES=JSON.parse(Android.getPrices()||"null");}catch(e){}}
   let o=$("pw");if(!o){o=document.createElement("div");o.id="pw";document.body.appendChild(o);o.addEventListener("click",pwClick);}
   o.dataset.why=why||"";o.dataset.limit=limit?"1":"";drawPaywall();o.style.display="flex";document.body.style.overflow="hidden";}
 function closePaywall(){const o=$("pw");if(o)o.style.display="none";document.body.style.overflow="";}
 function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=rawTier(),demo=!nat("buy");
   const cur=t==="free"?"":`<p class="stat" style="margin-top:6px">Your plan: <b>${t==="plus"?"Premium Plus":"Premium"}</b></p>`;
-  o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>${offerOn()?`<p style="margin:6px 0 0;display:inline-block;background:#fff1e6;color:#c2410c;border-radius:8px;padding:4px 10px;font-size:12.5px;font-weight:700">🎉 Launch offer – up to 29% off till ${offerEndNice()}</p>`:""}
+  o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>${offerOn()?`<p style="margin:6px 0 0;display:inline-block;background:#fff1e6;color:#c2410c;border-radius:8px;padding:4px 10px;font-size:12.5px;font-weight:700">🎉 Launch offer for the first ${OFFER.limit||100} subscribers – up to 29% off${OFFER.spotsLeft>0?` · only ${OFFER.spotsLeft} spots left`:""}</p>`:""}
    ${o.dataset.why?`<p class="stat" style="margin-top:4px">${esc(o.dataset.why)}</p>`:""}${cur}
    ${o.dataset.limit&&weeklyBonusLeft()?`<button class="btn" type="button" data-wb="1" style="width:100%;margin-top:10px">🎁 Use this week's bonus – 10 more questions</button>`:""}
    ${o.dataset.limit&&!isPaid()&&adUnlockLeft()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – ${hasAlertsTier()?"get 10 more questions":"unlock today's "+AD_Q+" questions"}</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
