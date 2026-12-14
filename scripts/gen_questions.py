@@ -19,6 +19,7 @@ MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
 PATH = "data/questions.json"
 PER_CALL = 25
 CALLS = int(os.environ.get("CALLS", "8"))
+MODELS = [m for m in os.environ.get("GEMINI_MODELS", "").split(",") if m]
 TOPICS = [
     "RBI monetary policy tools (repo, SDF, MSF, CRR, SLR, OMO, LAF)", "SARFAESI Act 2002 and recovery of NPAs",
     "Insolvency and Bankruptcy Code 2016 for banks", "KYC, AML and PMLA norms for banks", "Priority sector lending targets and categories",
@@ -81,7 +82,7 @@ def call(prompt):
             "generationConfig": {"temperature": 0.7}}
     r = requests.post(url, headers={"x-goog-api-key": KEY, "Content-Type": "application/json"}, json=body, timeout=180)
     if r.status_code != 200:
-        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
+        raise RuntimeError(f"HTTP {r.status_code}: " + " ".join(r.text.split())[:900])
     j = r.json()
     cand = (j.get("candidates") or [{}])[0]
     text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []))
