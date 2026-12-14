@@ -10,8 +10,8 @@ android {
         applicationId "in.lateralbanker.prep"
         minSdk 24
         targetSdk 36
-        versionCode 36
-        versionName "3.10"
+        versionCode 37
+        versionName "3.11"
     }
 
     // Play upload key: supplied only on GitHub's build servers (repository secrets), never stored in the code

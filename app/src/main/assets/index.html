@@ -1472,7 +1472,7 @@ function alertsCard(){
   let aok=false;try{aok=alertsOK();}catch(e){}
   if(!aok)return `<div class="card alc lockc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts 🔒</h2></div>
     <p class="stat" style="margin-top:6px;font-size:13px">Get notified the moment a new bank opening, admit card or result is out – plus last-date reminders, even when the app is closed.</p>
-    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹41/month</button>
+    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹41/month${offerOn()?' <s style="opacity:.7;font-weight:500">₹59</s>':""}</button>
     <p class="stat" style="font-size:12px;margin-top:6px;text-align:center">About ₹1.4 a day · also included in Premium and Premium Plus</p></div>`;
   let h=`<div class="card alc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts</h2>
     <button type="button" class="sw ${a.on?"on":""}" data-al="on" role="switch" aria-checked="${a.on}" aria-label="Job alerts on or off"></button></div>
@@ -1514,6 +1514,13 @@ const PLANS={premium:{name:"Premium",periods:{weekly:69,monthly:209,yearly:1389}
 PLANS.premium.feats.splice(4,0,"Job alerts included");PLANS.premium_plus.feats.splice(1,0,"Job alerts included");
 function alertsOK(){if(rawTier()!=="free")return true;try{if(nat("hasAlertsPlan"))return !!Android.hasAlertsPlan();return localStorage.getItem("lbp_alerts_demo")==="1";}catch(e){return false;}}
 const PER={weekly:["Weekly",7],monthly:["Monthly",30],yearly:["Yearly",365]};
+// Launch offer: regular prices shown struck through until OFFER_END; after that the offer label disappears
+// (raise the Play Console prices to the regular ones on that date, or extend the offer honestly).
+const OFFER_END="2027-03-31",REGULAR={job_alerts:{monthly:59,yearly:599},premium:{weekly:99,monthly:299,yearly:1999},premium_plus:{weekly:199,monthly:699,yearly:3999}};
+function offerOn(){return new Date().toISOString().slice(0,10)<=OFFER_END;}
+function offerEndNice(){return new Date(OFFER_END+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});}
+function regular(p,b){return offerOn()&&REGULAR[p]&&REGULAR[p][b]?REGULAR[p][b]:0;}
+function offPct(p,b){const r=regular(p,b);return r?Math.round((1-PLANS[p].periods[b]/r)*100):0;}
 const FREE_Q=10,PREVIEW_MS=0,INTER_GAP=3*60000;   // free trial now comes from Google Play (once per Google account)
 const nat=n=>!!(window.Android&&typeof Android[n]==="function");
 let pwSel={p:"premium",b:"monthly"},PRICES=null;
@@ -1603,12 +1610,12 @@ function openPaywall(why,limit,plan){if(plan){pwSel.p=plan;pwSel.b="monthly";}if
 function closePaywall(){const o=$("pw");if(o)o.style.display="none";document.body.style.overflow="";}
 function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=rawTier(),demo=!nat("buy");
   const cur=t==="free"?"":`<p class="stat" style="margin-top:6px">Your plan: <b>${t==="plus"?"Premium Plus":"Premium"}</b></p>`;
-  o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>
+  o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>${offerOn()?`<p style="margin:6px 0 0;display:inline-block;background:#fff1e6;color:#c2410c;border-radius:8px;padding:4px 10px;font-size:12.5px;font-weight:700">🎉 Launch offer – about 30% off till ${offerEndNice()}</p>`:""}
    ${o.dataset.why?`<p class="stat" style="margin-top:4px">${esc(o.dataset.why)}</p>`:""}${cur}
    ${o.dataset.limit&&weeklyBonusLeft()?`<button class="btn" type="button" data-wb="1" style="width:100%;margin-top:10px">🎁 Use this week's bonus – 10 more questions</button>`:""}
    ${o.dataset.limit&&!isPaid()&&adUnlockLeft()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – ${hasAlertsTier()?"get 10 more questions":"unlock today's "+AD_Q+" questions"}</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
    <div class="seg" style="grid-template-columns:1fr 1fr 1fr"><button type="button" data-pp="job_alerts" class="${pwSel.p==="job_alerts"?"on":""}">🔔 Job Alerts</button><button type="button" data-pp="premium" class="${pwSel.p==="premium"?"on":""}">Premium</button><button type="button" data-pp="premium_plus" class="${pwSel.p==="premium_plus"?"on":""}">Plus · no pop-ups</button></div>
-   <div class="plans">${Object.keys(PER).filter(b=>P.periods[b]).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${trial(pwSel.p,b)?`<b style="color:var(--ok)">${esc(trial(pwSel.p,b))}</b>, then `:""}${perDay(pwSel.p,b)}</small></span><span class="pr">${price(pwSel.p,b)}</span></button>`).join("")}</div>
+   <div class="plans">${Object.keys(PER).filter(b=>P.periods[b]).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${trial(pwSel.p,b)?`<b style="color:var(--ok)">${esc(trial(pwSel.p,b))}</b>, then `:""}${perDay(pwSel.p,b)}</small></span><span class="pr">${regular(pwSel.p,b)?`<s style="color:var(--mut);font-weight:500;font-size:13px;margin-right:5px">₹${regular(pwSel.p,b).toLocaleString("en-IN")}</s>`:""}${price(pwSel.p,b)}${regular(pwSel.p,b)?`<small style="color:var(--ok);font-weight:700">${offPct(pwSel.p,b)}% off</small>`:""}</span></button>`).join("")}</div>
    <ul>${P.feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
    <button class="btn" type="button" data-buy="1" style="width:100%;margin-top:10px">${trial(pwSel.p,pwSel.b)?"Start free trial – "+esc(trial(pwSel.p,pwSel.b))+(demo?" (demo)":""):demo?"Continue (demo)":"Subscribe "+price(pwSel.p,pwSel.b)+" / "+PER[pwSel.b][0].toLowerCase().replace("ly","")}</button>
    <p class="stat" style="font-size:11.5px;margin-top:8px;text-align:center">${demo?"Prices include GST. Demo in the online version – no payment is taken; real payment is through Google Play in the Android app.":(trial(pwSel.p,pwSel.b)?"Free trial once per Google account. You won't be charged if you cancel before it ends. ":"")+"Prices include GST. Billed by Google Play. Renews automatically; cancel any time in Play Store › Subscriptions."}</p>
