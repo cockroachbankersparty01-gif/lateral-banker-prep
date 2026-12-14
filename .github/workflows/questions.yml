@@ -1,0 +1,32 @@
+name: Weekly AI questions (Gemini + Google Search)
+on:
+  schedule:
+    - cron: "30 21 * * 6"      # Sunday 03:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+jobs:
+  questions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Write and check new questions
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/gen_questions.py
+      - name: Save
+        run: |
+          git config user.name "question-bot"
+          git config user.email "question-bot@users.noreply.github.com"
+          git add data/questions.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Weekly AI questions"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
