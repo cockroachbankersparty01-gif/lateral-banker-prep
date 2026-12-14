@@ -1,0 +1,27 @@
+name: One-time cleanup – delete old APK releases and apk branch
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R: ${{ github.repository }}
+    steps:
+      - name: Delete every GitHub Release and its tag
+        run: |
+          for t in $(gh release list -R "$R" --limit 500 --json tagName --jq '.[].tagName'); do
+            gh release delete "$t" -R "$R" --yes --cleanup-tag && echo "deleted release $t"
+          done
+      - name: Delete any remaining tags
+        run: |
+          for t in $(gh api "repos/$R/tags?per_page=100" --paginate --jq '.[].name'); do
+            gh api -X DELETE "repos/$R/git/refs/tags/$t" && echo "deleted tag $t"
+          done
+      - name: Delete the apk branch
+        run: gh api -X DELETE "repos/$R/git/refs/heads/apk" && echo "deleted apk branch" || echo "apk branch already gone"
+      - name: Remove this one-time workflow
+        run: |
+          sha=$(gh api "repos/$R/contents/.github/workflows/cleanup-old-apks.yml" --jq .sha)
+          gh api -X DELETE "repos/$R/contents/.github/workflows/cleanup-old-apks.yml" -f message="Remove one-time cleanup workflow" -f sha="$sha"
