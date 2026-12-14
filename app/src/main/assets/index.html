@@ -1472,8 +1472,8 @@ function alertsCard(){
   let aok=false;try{aok=alertsOK();}catch(e){}
   if(!aok)return `<div class="card alc lockc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts 🔒</h2></div>
     <p class="stat" style="margin-top:6px;font-size:13px">Get notified the moment a new bank opening, admit card or result is out – plus last-date reminders, even when the app is closed.</p>
-    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹41/month${offerOn()?' <s style="opacity:.7;font-weight:500">₹59</s>':""}</button>
-    <p class="stat" style="font-size:12px;margin-top:6px;text-align:center">About ₹1.4 a day · also included in Premium and Premium Plus</p></div>`;
+    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹29/month${offerOn()?' <s style="opacity:.7;font-weight:500">₹41</s>':""}</button>
+    <p class="stat" style="font-size:12px;margin-top:6px;text-align:center">About ₹1 a day · also included in Premium and Premium Plus</p></div>`;
   let h=`<div class="card alc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts</h2>
     <button type="button" class="sw ${a.on?"on":""}" data-al="on" role="switch" aria-checked="${a.on}" aria-label="Job alerts on or off"></button></div>
     <p class="stat" style="margin-top:6px;font-size:13px">${esc(alSummary(a))}</p>`;
@@ -1508,15 +1508,15 @@ document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.datase
 // ---- Plans: Free (ads, 10 questions a day), Premium (all content, small banner only), Premium Plus (all content, no ads) ----
 // In the Android app the plan comes from Google Play billing (Android.getTier / Android.buy). In the online version
 // the Premium screen works in demo mode so the flow can be checked.
-const PLANS={premium:{name:"Premium",periods:{weekly:69,monthly:209,yearly:1389},feats:["Unlimited practice and timed mocks","Study modules, monthly capsules and one-liners","Detailed Banking Notes (in-app reader)","My Mistakes revision and Ask Mentor","Small banner + one full-screen ad every 8 hours"]},
-  premium_plus:{name:"Premium Plus",periods:{weekly:139,monthly:489,yearly:2779},feats:["Everything in Premium","No full-screen ads – only a small banner","Priority access to new mocks and capsules"]},
-  job_alerts:{name:"Job Alerts",periods:{monthly:41,yearly:419},feats:["Instant notification for every new officer / specialist opening","Admit card, interview and result alerts","Last-date reminders 2 days before and on the day","Choose your banks – works even when the app is closed","Weekly bonus: 10 extra practice questions"]}};
+const PLANS={premium:{name:"Premium",periods:{weekly:49,monthly:149,yearly:999},feats:["Unlimited practice and timed mocks","Study modules, monthly capsules and one-liners","Detailed Banking Notes (in-app reader)","My Mistakes revision and Ask Mentor","Small banner + one full-screen ad every 8 hours"]},
+  premium_plus:{name:"Premium Plus",periods:{weekly:99,monthly:349,yearly:1999},feats:["Everything in Premium","No full-screen ads – only a small banner","Priority access to new mocks and capsules"]},
+  job_alerts:{name:"Job Alerts",periods:{monthly:29,yearly:299},feats:["Instant notification for every new officer / specialist opening","Admit card, interview and result alerts","Last-date reminders 2 days before and on the day","Choose your banks – works even when the app is closed","Weekly bonus: 10 extra practice questions"]}};
 PLANS.premium.feats.splice(4,0,"Job alerts included");PLANS.premium_plus.feats.splice(1,0,"Job alerts included");
 function alertsOK(){if(rawTier()!=="free")return true;try{if(nat("hasAlertsPlan"))return !!Android.hasAlertsPlan();return localStorage.getItem("lbp_alerts_demo")==="1";}catch(e){return false;}}
 const PER={weekly:["Weekly",7],monthly:["Monthly",30],yearly:["Yearly",365]};
 // Launch offer: regular prices shown struck through until OFFER_END; after that the offer label disappears
 // (raise the Play Console prices to the regular ones on that date, or extend the offer honestly).
-const OFFER_END="2027-03-31",REGULAR={job_alerts:{monthly:59,yearly:599},premium:{weekly:99,monthly:299,yearly:1999},premium_plus:{weekly:199,monthly:699,yearly:3999}};
+const OFFER_END="2027-03-31",REGULAR={job_alerts:{monthly:41,yearly:419},premium:{weekly:69,monthly:209,yearly:1389},premium_plus:{weekly:139,monthly:489,yearly:2779}};
 function offerOn(){return new Date().toISOString().slice(0,10)<=OFFER_END;}
 function offerEndNice(){return new Date(OFFER_END+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});}
 function regular(p,b){return offerOn()&&REGULAR[p]&&REGULAR[p][b]?REGULAR[p][b]:0;}
@@ -1610,7 +1610,7 @@ function openPaywall(why,limit,plan){if(plan){pwSel.p=plan;pwSel.b="monthly";}if
 function closePaywall(){const o=$("pw");if(o)o.style.display="none";document.body.style.overflow="";}
 function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=rawTier(),demo=!nat("buy");
   const cur=t==="free"?"":`<p class="stat" style="margin-top:6px">Your plan: <b>${t==="plus"?"Premium Plus":"Premium"}</b></p>`;
-  o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>${offerOn()?`<p style="margin:6px 0 0;display:inline-block;background:#fff1e6;color:#c2410c;border-radius:8px;padding:4px 10px;font-size:12.5px;font-weight:700">🎉 Launch offer – about 30% off till ${offerEndNice()}</p>`:""}
+  o.innerHTML=`<div class="sheet"><button class="x" type="button" data-x="1" aria-label="Close">✕</button><h2>Go Premium</h2>${offerOn()?`<p style="margin:6px 0 0;display:inline-block;background:#fff1e6;color:#c2410c;border-radius:8px;padding:4px 10px;font-size:12.5px;font-weight:700">🎉 Launch offer – up to 29% off till ${offerEndNice()}</p>`:""}
    ${o.dataset.why?`<p class="stat" style="margin-top:4px">${esc(o.dataset.why)}</p>`:""}${cur}
    ${o.dataset.limit&&weeklyBonusLeft()?`<button class="btn" type="button" data-wb="1" style="width:100%;margin-top:10px">🎁 Use this week's bonus – 10 more questions</button>`:""}
    ${o.dataset.limit&&!isPaid()&&adUnlockLeft()?`<button class="btn sec" type="button" data-rw="1" style="width:100%;margin-top:10px">▶ Watch a short ad – ${hasAlertsTier()?"get 10 more questions":"unlock today's "+AD_Q+" questions"}</button><p class="stat" style="text-align:center;margin:8px 0 0;font-size:12px">or remove the daily limit:</p>`:""}
