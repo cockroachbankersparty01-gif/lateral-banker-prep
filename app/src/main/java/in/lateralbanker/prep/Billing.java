@@ -24,9 +24,9 @@ import java.util.Map;
 
 /**
  * Google Play subscriptions. Play Console must have two subscriptions, each with three base plans:
- *   premium       -> weekly (Rs 49), monthly (Rs 149), yearly (Rs 999)
- *   premium_plus  -> weekly (Rs 99), monthly (Rs 349), yearly (Rs 1,999)
- *   job_alerts    -> monthly (Rs 29), yearly (Rs 299)      (job notifications only; also included in both plans above)
+ *   premium       -> weekly (Rs 69), monthly (Rs 209), yearly (Rs 1,389)        prices include GST
+ *   premium_plus  -> weekly (Rs 139), monthly (Rs 489), yearly (Rs 2,779)
+ *   job_alerts    -> monthly (Rs 41), yearly (Rs 419)      (job notifications only; also included in both plans above)
  * The plan the user owns ("free", "premium" or "plus") is saved so the app works offline.
  */
 final class Billing {

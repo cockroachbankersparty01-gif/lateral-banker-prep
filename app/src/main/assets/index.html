@@ -1472,8 +1472,8 @@ function alertsCard(){
   let aok=false;try{aok=alertsOK();}catch(e){}
   if(!aok)return `<div class="card alc lockc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts 🔒</h2></div>
     <p class="stat" style="margin-top:6px;font-size:13px">Get notified the moment a new bank opening, admit card or result is out – plus last-date reminders, even when the app is closed.</p>
-    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹29/month</button>
-    <p class="stat" style="font-size:12px;margin-top:6px;text-align:center">About ₹1 a day · also included in Premium and Premium Plus</p></div>`;
+    <button class="btn" type="button" data-algo="1" style="width:100%;margin-top:10px">Get Job Alerts – ₹41/month</button>
+    <p class="stat" style="font-size:12px;margin-top:6px;text-align:center">About ₹1.4 a day · also included in Premium and Premium Plus</p></div>`;
   let h=`<div class="card alc" id="alcard"><div class="alhead"><span style="font-size:20px">🔔</span><h2>Job alerts</h2>
     <button type="button" class="sw ${a.on?"on":""}" data-al="on" role="switch" aria-checked="${a.on}" aria-label="Job alerts on or off"></button></div>
     <p class="stat" style="margin-top:6px;font-size:13px">${esc(alSummary(a))}</p>`;
@@ -1508,9 +1508,9 @@ document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.datase
 // ---- Plans: Free (ads, 10 questions a day), Premium (all content, small banner only), Premium Plus (all content, no ads) ----
 // In the Android app the plan comes from Google Play billing (Android.getTier / Android.buy). In the online version
 // the Premium screen works in demo mode so the flow can be checked.
-const PLANS={premium:{name:"Premium",periods:{weekly:49,monthly:149,yearly:999},feats:["Unlimited practice and timed mocks","Study modules, monthly capsules and one-liners","Detailed Banking Notes (in-app reader)","My Mistakes revision and Ask Mentor","Small banner + one full-screen ad every 8 hours"]},
-  premium_plus:{name:"Premium Plus",periods:{weekly:99,monthly:349,yearly:1999},feats:["Everything in Premium","No full-screen ads – only a small banner","Priority access to new mocks and capsules"]},
-  job_alerts:{name:"Job Alerts",periods:{monthly:29,yearly:299},feats:["Instant notification for every new officer / specialist opening","Admit card, interview and result alerts","Last-date reminders 2 days before and on the day","Choose your banks – works even when the app is closed","Weekly bonus: 10 extra practice questions"]}};
+const PLANS={premium:{name:"Premium",periods:{weekly:69,monthly:209,yearly:1389},feats:["Unlimited practice and timed mocks","Study modules, monthly capsules and one-liners","Detailed Banking Notes (in-app reader)","My Mistakes revision and Ask Mentor","Small banner + one full-screen ad every 8 hours"]},
+  premium_plus:{name:"Premium Plus",periods:{weekly:139,monthly:489,yearly:2779},feats:["Everything in Premium","No full-screen ads – only a small banner","Priority access to new mocks and capsules"]},
+  job_alerts:{name:"Job Alerts",periods:{monthly:41,yearly:419},feats:["Instant notification for every new officer / specialist opening","Admit card, interview and result alerts","Last-date reminders 2 days before and on the day","Choose your banks – works even when the app is closed","Weekly bonus: 10 extra practice questions"]}};
 PLANS.premium.feats.splice(4,0,"Job alerts included");PLANS.premium_plus.feats.splice(1,0,"Job alerts included");
 function alertsOK(){if(rawTier()!=="free")return true;try{if(nat("hasAlertsPlan"))return !!Android.hasAlertsPlan();return localStorage.getItem("lbp_alerts_demo")==="1";}catch(e){return false;}}
 const PER={weekly:["Weekly",7],monthly:["Monthly",30],yearly:["Yearly",365]};
@@ -1611,7 +1611,7 @@ function drawPaywall(){const o=$("pw");if(!o)return;const P=PLANS[pwSel.p],t=raw
    <div class="plans">${Object.keys(PER).filter(b=>P.periods[b]).map(b=>`<button type="button" class="plan ${pwSel.b===b?"on":""}" data-pb="${b}"><span><b>${PER[b][0]}</b>${b==="yearly"?'<span class="best">Best value</span>':""}<small>${trial(pwSel.p,b)?`<b style="color:var(--ok)">${esc(trial(pwSel.p,b))}</b>, then `:""}${perDay(pwSel.p,b)}</small></span><span class="pr">${price(pwSel.p,b)}</span></button>`).join("")}</div>
    <ul>${P.feats.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
    <button class="btn" type="button" data-buy="1" style="width:100%;margin-top:10px">${trial(pwSel.p,pwSel.b)?"Start free trial – "+esc(trial(pwSel.p,pwSel.b))+(demo?" (demo)":""):demo?"Continue (demo)":"Subscribe "+price(pwSel.p,pwSel.b)+" / "+PER[pwSel.b][0].toLowerCase().replace("ly","")}</button>
-   <p class="stat" style="font-size:11.5px;margin-top:8px;text-align:center">${demo?"Demo in the online version – no payment is taken. Real payment is through Google Play in the Android app.":(trial(pwSel.p,pwSel.b)?"Free trial once per Google account. You won't be charged if you cancel before it ends. ":"")+"Billed by Google Play. Renews automatically; cancel any time in Play Store › Subscriptions."}</p>
+   <p class="stat" style="font-size:11.5px;margin-top:8px;text-align:center">${demo?"Prices include GST. Demo in the online version – no payment is taken; real payment is through Google Play in the Android app.":(trial(pwSel.p,pwSel.b)?"Free trial once per Google account. You won't be charged if you cancel before it ends. ":"")+"Prices include GST. Billed by Google Play. Renews automatically; cancel any time in Play Store › Subscriptions."}</p>
    <div style="display:flex;justify-content:center;gap:16px;margin-top:6px">${demo?'<button class="chip" type="button" data-demo="free">Demo: back to Free</button>':'<button class="chip" type="button" data-restore="1">Restore purchase</button>'}</div></div>`;}
 function pwClick(e){const t=e.target;if(t.id==="pw"||t.closest("[data-x]")){closePaywall();return;}
   const p=t.closest("[data-pp]");if(p){pwSel.p=p.dataset.pp;if(!PLANS[pwSel.p].periods[pwSel.b])pwSel.b="monthly";drawPaywall();return;}
