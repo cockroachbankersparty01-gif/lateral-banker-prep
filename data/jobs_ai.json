@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T03:32:20Z",
+"updated": "2026-12-15T04:25:51Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -156,7 +156,7 @@
 },
 "exim-3080153": {
 "fail_hash": "44b52a7f91d7",
-"tries": 1
+"tries": 2
 },
 "sbi-3089384": {
 "dates": {
@@ -360,12 +360,43 @@
 "src": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf"
 },
 "uco-3087003": {
-"fail_hash": "82ce8cfb7477",
-"tries": 1
+"dates": {
+"notified": "2026-12-03",
+"start": "2026-12-03",
+"last": "2026-12-24",
+"fee_last": "2026-12-24"
+},
+"posts": [
+{
+"name": "Chief Risk Officer (CRO)",
+"scale": "",
+"n": 1
+}
+],
+"dept": "Human Resources Management Department",
+"advt": "HO/HRM/RECR/2026-27/COM-03",
+"summary": "1 post · Chief Risk Officer · Graduate with FRM/PRM or CRO exp + 5 yrs exp · Apply by 24 Dec 2026",
+"education": "Graduation degree with FRM (GARP) / PRM (PRMIA) or 2 years' exp as CRO in a regulated lender requiring Board-approved CRO. Desirable: CFA, CA, or CMA.",
+"experience": "5 years' experience in corporate credit and risk management at AGM level or above in PSBs or regulated lending entities (min. 1 yr corporate credit and 1 yr risk management).",
+"age": "40–57 years (as on 2026-12-01)",
+"posting": "Head Office or as per the requirement of Bank",
+"fee": "Rs. 500/- for SC/ST/PWBD; Rs. 1000/- for all others",
+"pay": "Based on qualification, suitability, and market benchmarks (not a limiting factor)",
+"selection": "Shortlisting and Personal Interview and/or other selection method",
+"type": "contract (3 years)",
+"apply": "Apply online at https://uco.bank.in under Career -> Recruitment Opportunities from 03-12-2026 to 24-12-2026. Upload scanned photograph, signature, identity/address proof, birth proof, educational certificates, and experience documents.",
+"checks": {
+"dates": true,
+"total": true,
+"dropped": []
+},
+"hash": "82ce8cfb7477",
+"at": "2026-12-15",
+"src": "https://www.uco.bank.in/documents/20120/1431577/Advertisement+Chief+Risk+Officer+%28CRO%29+dated+03.12.2026.pdf/f7dfd1d5-3746-5d5b-7462-e11b37d18047?t=1796225452827"
 },
 "rbi-3086126": {
 "fail_hash": "700fd94c5180",
-"tries": 1
+"tries": 2
 },
 "ubi-3086104": {
 "dates": {
@@ -403,11 +434,11 @@
 },
 "ibps-crp-rrbs-xiv-scale-1-2-3": {
 "fail_hash": "bcfc3a95d0ad",
-"tries": 1
+"tries": 2
 },
 "boi-so-2026-27-02": {
 "fail_hash": "08fa72efc889",
-"tries": 1
+"tries": 2
 },
 "pnb-lbo-final-2026-06": {
 "dates": {
@@ -558,6 +589,131 @@
 "hash": "707acf31d28a",
 "at": "2026-12-15",
 "src": "https://sbi.bank.in/documents/77530/57941334/HN+FIRE+SBI+-+CRPD-SCO-2026-27_29+-+Hindi.pdf/a2c40cd3-10f7-bd2b-c63b-60dfa80be788?t=1795419039741"
+},
+"bob-3078340": {
+"dates": {
+"notified": "2026-11-24",
+"last": "2026-12-07",
+"fee_last": "2026-12-07"
+},
+"dept": "Wealth Management Services (WMS) Department",
+"advt": "BOB/HRM/REC/ADVT/2026/20",
+"summary": "Professionals on Contractual Basis · Last date extended to 07 Dec 2026",
+"type": "contract",
+"apply": "Fill online application and make fee payment online on or before 07.12.2026 (23:59 hours).",
+"checks": {
+"dates": true,
+"total": false,
+"dropped": []
+},
+"hash": "64caf586bdf3",
+"at": "2026-12-15",
+"src": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/shareholders-corner2/2026/26-11/Online-Application-Payment-of-Fees-24-01.pdf"
+},
+"exim-3080961": {
+"fail_hash": "ca7ce3fd5179",
+"tries": 1
+},
+"nhb-3081171": {
+"fail_hash": "2feb1d988985",
+"tries": 1
+},
+"pfrda-grade-a-2026-03": {
+"posts": [
+{
+"name": "Officer Grade A (Assistant Manager)",
+"scale": "Grade A",
+"n": null
+}
+],
+"summary": "Recruitment of Grade A (Assistant Manager) 2026",
+"checks": {
+"dates": false,
+"total": false,
+"dropped": [
+"advt"
+]
+},
+"hash": "668f1728c595",
+"at": "2026-12-15",
+"src": "https://www.pfrda.org.in"
+},
+"rbi-grade-b-py2026": {
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "166531bbaaf6",
+"at": "2026-12-15",
+"src": "https://opportunities.rbi.org.in"
+},
+"sidbi-grade-ab-2026-27-08": {
+"posts": [
+{
+"name": "Officers in Grade 'A' – General and Specialist Stream",
+"scale": "Grade A",
+"n": null
+},
+{
+"name": "Officers in Grade 'B' – General and Specialist Stream",
+"scale": "Grade B",
+"n": null
+}
+],
+"summary": "Recruitment of Officers in Grade 'A' and Grade 'B' (General and Specialist Stream) 2026-27",
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "292924a8967e",
+"at": "2026-12-15",
+"src": "https://www.sidbi.in"
+},
+"ibps-crp-rrbs-xv-scale-2-3": {
+"fail_hash": "051b01a24ec4",
+"tries": 1
+},
+"ibps-crp-spl-xvi": {
+"fail_hash": "04d520ba2d70",
+"tries": 1
+},
+"indianbank-so-2026": {
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "ea4116566d19",
+"at": "2026-12-15",
+"src": "https://www.indianbank.in"
+},
+"pnb-lbo-hrp-2026-27": {
+"dates": {
+"notified": "2026-07-20",
+"start": "2026-07-20",
+"last": "2026-08-16",
+"exam": "2026-09-06"
+},
+"posts": [
+{
+"name": "Local Bank Officer (LBO)",
+"scale": "",
+"n": null
+}
+],
+"summary": "Recruitment of Local Bank Officers (LBO) under HRP 2026-27 · Online test on 06 Sep 2026 · Apply by 16 Aug 2026",
+"selection": "Online written examination, Local Language Proficiency Test (LLPT) and Interview",
+"apply": "Candidates must apply online through the bank's recruitment link on the IBPS portal between 20 July 2026 and 16 August 2026.",
+"checks": {
+"dates": true,
+"total": false,
+"dropped": []
+},
+"hash": "960b74185b06",
+"at": "2026-12-15",
+"src": "https://pnb.bank.in/Recruitments.aspx"
 }
 }
 }
