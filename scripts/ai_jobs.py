@@ -136,7 +136,10 @@ def clean(ai, text, job):
         v = ai.get(k)
         if not isinstance(v, str) or not v.strip() or v.strip().lower() in ("null", "none", "not stated", "n/a"):
             continue
-        v = " ".join(v.split())[:300]
+        v = " ".join(v.split())
+        if len(v) > 420:                   # cut at a sentence or word end, never mid-word
+            cut = v[:420]
+            v = (cut[:cut.rfind(". ") + 1] if cut.rfind(". ") > 200 else cut[:cut.rfind(" ")].rstrip(",;") + "…")
         if k == "summary":            # summary may restate dates as '07 Dec': check numbers loosely against dates+numbers
             if not all(n in nums or any(n in d for d in ds) for n in re.findall(r"\d{2,}", v.replace(",", ""))):
                 dropped.append(k)
