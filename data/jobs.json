@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:52:56Z",
+ "updated": "2026-12-15T03:13:09Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -55,6 +55,20 @@
    "stage": "Admit card out (18.11.2026) – online exam on 27.11.2026",
    "stageType": "in-process",
    "vacancies": "205"
+  },
+  {
+   "id": "bom-3090465",
+   "addedAt": "2026-12-15T03:12:54Z",
+   "bank": "Bank of Maharashtra",
+   "post": "Generalist Officer",
+   "scale": "Officer",
+   "notified": "2026-12-15",
+   "lastDate": "2026-12-31",
+   "dateFrom": "notice",
+   "link": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+   "src": "https://www.freejobalert.com/articles/bank-of-maharashtra-generalist-officer-recruitment-2026-3090465",
+   "note": "Official notification linked above. Apply / details: https://www.bankofmaharashtra.bank.in",
+   "vacancies": "500"
   },
   {
    "id": "exim-3080153",
