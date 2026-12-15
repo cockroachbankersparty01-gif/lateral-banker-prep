@@ -18,7 +18,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,13 +31,18 @@ jobs:
         run: python scripts/official.py data/jobs.json || echo "Official-page check failed; keeping job-site data"
       - name: Leads from sarkariresult.com.cm, verified on the official sites
         run: python scripts/sarkari.py data/jobs.json || echo "Lead check failed; keeping data"
+      - name: Full job cards by Gemini (once a day, morning run only)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '20 2 * * *'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u scripts/ai_jobs.py || echo "AI cards skipped today; plain cards still shown"
       - name: Check the file is valid
         run: python -c "import json; json.load(open('data/jobs.json')); print('ok')"
       - name: Save changes
         run: |
           git config user.name "job-data-bot"
           git config user.email "job-data-bot@users.noreply.github.com"
-          git add data/jobs.json
+          git add data/jobs.json data/jobs_ai.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Automatic jobs data update $(TZ=Asia/Kolkata date +%F)"
           git pull --rebase -q || true
