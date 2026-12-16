@@ -123,7 +123,7 @@ def ask(prompt):
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                               headers={"x-goog-api-key": KEY, "Content-Type": "application/json"},
                               json={"contents": [{"parts": [{"text": prompt}]}],
-                                    "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}, timeout=180)
+                                    "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}, timeout=240)
             if r.status_code == 200:
                 c = (r.json().get("candidates") or [{}])[0]
                 return "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []))
@@ -137,7 +137,7 @@ def ask(prompt):
 
 PROMPT = """You prepare a monthly current-affairs capsule for Indian bank officer and promotion exams.
 For each RBI release below decide if a banking exam could ask about it (policy, regulation, directions, new schemes,
-committees, reports with headline numbers, penalties, licences, appointments). Routine market operations are not relevant.
+committees, reports with headline numbers, penalties, licence cancellations, banks added to or removed from the Second Schedule,\nappointments, MPC decisions). Keep every monetary penalty. Routine market operations and working papers are not relevant.
 For relevant ones write, in your OWN words, using ONLY facts in that release:
 - "h": headline, max 18 words, the key fact
 - "desc": 2-3 short sentences: what changed, for whom, key numbers/dates, why it matters
@@ -158,10 +158,15 @@ def write_items(rels):
     for k in range(0, len(rels), 12):
         batch = rels[k:k + 12]
         block = "\n\n".join(f"[{i}] {r['d']} | {r['t']}\n{r['text'][:2200]}" for i, r in enumerate(batch))
-        try:
-            res = json.loads(re.search(r"\[.*\]", ask(PROMPT.format(sections=", ".join(SECTIONS), block=block)), re.S).group(0))
-        except Exception as e:
-            print("  batch failed:", str(e)[:160], flush=True)
+        res = None
+        for attempt in range(3):            # a slow or busy model: wait and try again before giving up
+            try:
+                res = json.loads(re.search(r"\[.*\]", ask(PROMPT.format(sections=", ".join(SECTIONS), block=block)), re.S).group(0))
+                break
+            except Exception as e:
+                print(f"  batch try {attempt + 1} failed:", str(e)[:160], flush=True)
+                time.sleep(60)
+        if res is None:
             res = [{"i": i, "keep": True, "sec": "RBI regulation", "h": "", "desc": ""} for i in range(len(batch))]
         for x in res:
             try:
