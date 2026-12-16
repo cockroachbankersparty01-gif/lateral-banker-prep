@@ -1,0 +1,37 @@
+name: Monthly banking capsule (Gemini, from RBI releases)
+on:
+  schedule:
+    - cron: "40 16 * * *"      # every day 22:10 IST: add new RBI items to this month's capsule
+  workflow_dispatch:
+    inputs:
+      months:
+        description: "Months to (re)build, e.g. 2026-10 2026-11"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+jobs:
+  capsule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests beautifulsoup4
+      - name: Build capsules
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -u scripts/capsule.py ${{ github.event.inputs.months }}
+      - name: Save
+        run: |
+          git config user.name "capsule-bot"
+          git config user.email "capsule-bot@users.noreply.github.com"
+          git add data/capsules
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Monthly capsule update"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
