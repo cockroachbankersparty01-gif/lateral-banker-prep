@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T04:07:44Z",
+"updated": "2026-12-16T04:16:35Z",
 "capsules": [
 {
 "m": "2026-12",
@@ -13,14 +13,14 @@
 "title": "November 2026",
 "final": true,
 "upto": "2026-11-30",
-"count": 18
+"count": 36
 },
 {
 "m": "2026-10",
 "title": "October 2026",
 "final": true,
 "upto": "2026-10-29",
-"count": 28
+"count": 26
 }
 ]
 }

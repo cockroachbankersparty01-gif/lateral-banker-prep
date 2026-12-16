@@ -3,8 +3,8 @@
 "title": "November 2026",
 "final": true,
 "upto": "2026-11-30",
-"updated": "2026-12-16T03:50:31Z",
-"count": 18,
+"updated": "2026-12-16T04:16:35Z",
+"count": 36,
 "sections": [
 {
 "h": "RBI regulation",
@@ -12,26 +12,44 @@
 {
 "d": "2026-11-05",
 "sec": "RBI regulation",
-"h": "RBI releases draft directions to consolidate Priority Sector Lending guidelines across regulated entities",
-"desc": "The RBI has published draft directions to consolidate Priority Sector Lending (PSL) guidelines separately for commercial banks, SFBs, LABs, RRBs, and UCBs. Instructions not incorporated into these consolidated frameworks will be repealed upon formal notification. Stakeholders and the public have been invited to submit their feedback by November 26, 2026.",
+"h": "RBI places draft directions on consolidated Priority Sector Lending guidelines",
+"desc": "The RBI reviewed extant Priority Sector Lending guidelines and released draft Directions for commercial banks, small finance banks, local area banks, RRBs, and UCBs for public comments. Stakeholders can submit feedback until November 26, 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63925",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-17",
+"sec": "RBI regulation",
+"h": "RBI extends directions on Nagar Sahakari Bank Ltd., Etawah",
+"desc": "The RBI has extended the period of operation of directions issued to Nagar Sahakari Bank Ltd., Etawah, for a further three months from November 18, 2026, to February 18, 2027, under the Banking Regulation Act, 1949.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63988",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-11-23",
 "sec": "RBI regulation",
-"h": "RBI Issues Final Securitisation Transactions Amendment Directions Effective From April 1, 2027",
-"desc": "The Reserve Bank issued final amendment directions on securitisation transactions covering commercial banks, small finance banks, NBFCs, and All India Financial Institutions. The guidelines were finalized after incorporating feedback on draft directions issued in July 2026. The amended rules will formally come into force from April 1, 2027.",
+"h": "Reserve Bank issues Securitisation Transactions Amendment Directions, 2026",
+"desc": "The RBI issued final amendment directions for commercial banks, small finance banks, NBFCs, and all India financial institutions following stakeholder feedback on draft proposals, with guidelines taking effect from April 01, 2027.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-23",
+"sec": "RBI regulation",
+"h": "RBI proposes draft amendment directions on preventive safeguards for electronic banking transactions",
+"desc": "The RBI issued draft Amendment Directions on Responsible Business Conduct for public comments by December 14, 2026. The proposal aims to give customers greater control over digital payment channels and broadens the definition of 'negligence by a bank'.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64026",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-11-27",
 "sec": "RBI regulation",
-"h": "RBI issues directions on suspected money mule accounts to combat cyber fraud",
-"desc": "The RBI has notified final KYC amendment directions setting a uniform procedure for banks to tackle money mules and cyber-enabled financial frauds. Banks are empowered to suo moto place temporary debit holds on suspected accounts and coordinate with law enforcement agencies to remove holds. The directions will take effect from July 1, 2027, with an option for earlier voluntary implementation by banks.",
+"h": "RBI issues amendment directions on suspected money mule accounts to prevent financial frauds",
+"desc": "The RBI issued final KYC Amendment Directions introducing a Standard Operating Procedure for banks to place temporary debit holds on accounts suspected of money mule activity. The directions take effect on July 1, 2027, or earlier.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64062",
 "src": "RBI",
 "checked": true
@@ -39,8 +57,8 @@
 {
 "d": "2026-11-30",
 "sec": "RBI regulation",
-"h": "RBI issues final Guidelines for 'on tap' licensing of Urban Co-operative Banks",
-"desc": "The RBI has notified final guidelines alongside repeal guidelines governing the licensing, scheduling, and regulatory classification of Urban Co-operative Banks. The framework finalises the draft norms that were issued for stakeholder consultation on August 05, 2026. This sets the operating regulatory architecture for continuous 'on tap' licensing and structural oversight of UCBs.",
+"h": "RBI issues final guidelines for 'on tap' licensing of Urban Co-operative Banks",
+"desc": "The RBI issued final guidelines and repeal guidelines for 'on tap' licensing of Urban Co-operative Banks (UCBs) following stakeholder consultation on draft norms released in August 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64081",
 "src": "RBI",
 "checked": true
@@ -48,8 +66,8 @@
 {
 "d": "2026-11-30",
 "sec": "RBI regulation",
-"h": "FATF removes four nations from grey list; DPRK, Iran, Myanmar remain high-risk",
-"desc": "The RBI circulated the latest FATF public statement on high-risk and monitored jurisdictions adopted in October 2026. The FATF removed Bulgaria, Côte d’Ivoire, the Democratic Republic of the Congo, and Monaco from its increased monitoring list following progress in addressing AML/CFT deficiencies. DPRK, Iran, and Myanmar continue to remain in the high-risk category requiring enhanced scrutiny or countermeasures.",
+"h": "FATF updates lists of high-risk and monitored jurisdictions with RBI advisory",
+"desc": "The FATF updated its anti-money laundering compliance lists, removing Bulgaria, Côte d'Ivoire, the Democratic Republic of the Congo, and Monaco from increased monitoring. Myanmar remains under high-risk jurisdictions subject to a call for action.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64078",
 "src": "RBI",
 "checked": true
@@ -62,27 +80,32 @@
 {
 "d": "2026-11-20",
 "sec": "Forex and markets",
-"h": "RBI Issues Foreign Exchange Management Export and Import of Goods and Services Amendment Regulations",
-"desc": "The amendment regulations were notified on November 2, 2026, and came into force retrospectively from October 1, 2026. The principle-based framework aims to facilitate ease of doing business for small exporters and importers while empowering Authorised Dealers. RBI also released FAQs on its website to help stakeholders navigate the updated guidelines.",
+"h": "Reserve Bank issues Foreign Exchange Management Export and Import Amendment Regulations, 2026",
+"desc": "The RBI notified amendment regulations effective retrospectively from October 01, 2026, based on stakeholder feedback, alongside FAQs to help exporters and importers understand the new principle-based trade regulations.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64009",
-"src": "RBI",
-"checked": true
-},
-{
-"d": "2026-11-25",
-"sec": "Forex and markets",
-"h": "India’s forex reserves rise to US$ 737.78 billion by end-September 2026: RBI",
-"desc": "The RBI released its 47th Half-Yearly Report on the Management of Foreign Exchange Reserves covering April to September 2026. During this half-year period, India's foreign exchange reserves expanded from US$ 691.11 billion to US$ 737.78 billion. The RBI has been publishing these half-yearly reports since February 2004 to maintain transparency in reserve management.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64042",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-11-30",
 "sec": "Forex and markets",
-"h": "RBI notifies Call, Notice and Term Money Markets Directions, 2026",
-"desc": "The Reserve Bank of India has issued the final Directions for Call, Notice and Term Money Markets, 2026. The directions follow draft regulations published in June 2026, which originated from the Statement on Developmental and Regulatory Policies announced in April 2026. The comprehensive rules govern terms, participant eligibility, and operating parameters in short-term money markets.",
+"h": "RBI issues final directions on Call, Notice and Term Money Markets",
+"desc": "Following draft proposals and stakeholder feedback, the RBI issued the final Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64076",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Payments and digital",
+"items": [
+{
+"d": "2026-11-30",
+"sec": "Payments and digital",
+"h": "RBI publishes half-yearly Payment System Report for June 2026",
+"desc": "The Reserve Bank published the Payment System Report analysing payment transaction trends across various systems in India for the last five calendar years up to H1:2026. It highlights key developments in the digital payment ecosystem and the journey of paper-based instruments.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64069",
 "src": "RBI",
 "checked": true
 }
@@ -94,8 +117,8 @@
 {
 "d": "2026-11-04",
 "sec": "Committees and reports",
-"h": "RBI constitutes Technical Consultative Committee for Financial Markets chaired by Deputy Governor in charge of FMRD",
-"desc": "The RBI formed the Technical Consultative Committee for Financial Markets (TCCFM) to engage with market participants on money, government securities, forex, and derivatives markets. The committee is chaired by the Deputy Governor overseeing the Financial Markets Regulation Department and includes seven external market leaders. It will advise on market efficiency, liquidity, infrastructure, and emerging regulatory matters.",
+"h": "RBI constitutes Technical Consultative Committee for Financial Markets",
+"desc": "The RBI constituted the Technical Consultative Committee for Financial Markets (TCCFM) to engage with market stakeholders on operational and policy matters. Chaired by the Deputy Governor in charge of FMRD, the committee includes external members from banks, regulatory bodies, and financial institutions.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63914",
 "src": "RBI",
 "checked": true
@@ -103,9 +126,18 @@
 {
 "d": "2026-11-19",
 "sec": "Committees and reports",
-"h": "RBI Releases Second Biennial Report on Finances of Panchayati Raj Institutions",
-"desc": "The report, themed 'Local Finances and Capacity Building in Rural India', assessed 2.25 lakh Gram Panchayats over 2022-23 to 2024-25. It revealed that Panchayats remain dependent on intergovernmental transfers for about 90% of receipts, with own source revenues making up just 10%. Water supply and sanitation constituted the largest expenditure share at approximately 40% of total spending.",
+"h": "RBI releases second edition of biennial report on Finances of Panchayati Raj Institutions",
+"desc": "The report highlights that Gram Panchayat finances strengthened during 2022-23 and 2023-24, though they remain heavily dependent on intergovernmental transfers which account for about 90 percent of total receipts.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64002",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-27",
+"sec": "Committees and reports",
+"h": "31st meeting of Standing Advisory Committee on MSME credit held in Kolkata",
+"desc": "The 31st meeting of the Standing Advisory Committee to review MSME credit flow was chaired by RBI Deputy Governor Shri Swaminathan J in Kolkata. Discussions focused on cash-flow-based lending, digital channels, TReDS, and collateral-free lending limits.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64059",
 "src": "RBI",
 "checked": true
 }
@@ -115,19 +147,91 @@
 "h": "Banks and NBFCs",
 "items": [
 {
+"d": "2026-11-05",
+"sec": "Banks and NBFCs",
+"h": "RBI extends directions on The Pusad Urban Co-operative Bank",
+"desc": "The Reserve Bank of India extended the operational period of directions issued to The Pusad Urban Co-operative Bank Ltd., Maharashtra, for a further three months from November 7, 2026, to February 7, 2027. The extension is subject to review and does not imply financial certification by RBI.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63924",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-05",
+"sec": "Banks and NBFCs",
+"h": "RBI extends directions on Urban Co-operative Bank Limited, Dehradun",
+"desc": "The RBI extended regulatory directions imposed on Urban Co-operative Bank Limited, Dehradun, for another three months from November 10, 2026, to February 10, 2027. This continuation is in the public interest and subject to ongoing review.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63922",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-06",
+"sec": "Banks and NBFCs",
+"h": "RBI extends directions on Sri Guru Raghavendra Sahakara Bank Niyamitha",
+"desc": "The Reserve Bank of India extended the supervisory directions on Sri Guru Raghavendra Sahakara Bank Niyamitha, Bengaluru, for another six months from November 10, 2026, to May 10, 2027. The extension is carried out in public interest and subject to review.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63938",
+"src": "RBI",
+"checked": true
+},
+{
 "d": "2026-11-09",
 "sec": "Banks and NBFCs",
-"h": "RBI extends supersession of Abhyudaya Co-operative Bank board for one year from November 2026",
-"desc": "The RBI extended the supersession of the Board of Directors of Mumbai-based Abhyudaya Co-operative Bank Ltd. for one additional year starting November 24, 2026. Shri Satya Prakash Pathak will continue to serve as the Administrator, supported by a three-member Committee of Advisors. The bank's board was originally superseded in November 2023 over significant governance concerns.",
+"h": "RBI extends supersession of Board of Abhyudaya Co-operative Bank",
+"desc": "The RBI extended the supersession of the Board of Directors of Abhyudaya Co-operative Bank Ltd., Mumbai, for a further one year effective November 24, 2026. Shri Satya Prakash Pathak will continue as the Administrator, assisted by a three-member Committee of Advisors.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63951",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-09",
+"sec": "Banks and NBFCs",
+"h": "RBI cancels Certificate of Registration of Gandhinagar Leasing and Finance",
+"desc": "The Reserve Bank of India cancelled the Certificate of Registration of Gandhinagar Leasing and Finance Ltd. under Section 45-IA (6) of the RBI Act, 1934, effective October 29, 2026. Consequently, the company can no longer transact the business of a Non-Banking Financial Institution.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63949",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-16",
+"sec": "Banks and NBFCs",
+"h": "RBI cancels Certificate of Registration of 49 NBFCs",
+"desc": "The Reserve Bank of India has cancelled the Certificates of Registration of 49 non-banking financial companies in exercise of powers conferred under Section 45-IA (6) of the RBI Act, 1934.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63979",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-16",
+"sec": "Banks and NBFCs",
+"h": "13 NBFCs and 1 HFC surrender their Certificates of Registration to RBI",
+"desc": "Thirteen NBFCs and one Housing Finance Company have surrendered their Certificates of Registration, leading to their cancellation by the RBI due to business exit or reclassification as unregistered Type I NBFCs.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63978",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-11-23",
 "sec": "Banks and NBFCs",
-"h": "RBI retains SBI, HDFC Bank, and ICICI Bank in 2026 D-SIB list",
-"desc": "The RBI maintained the same bucketing structure for Domestic Systemically Important Banks based on data as of March 31, 2026. SBI remains placed in Bucket 4 requiring an additional CET1 surcharge of 0.80%, HDFC Bank in Bucket 2 at 0.40%, and ICICI Bank in Bucket 1 at 0.20%. These additional capital requirements apply over and above the existing capital conservation buffer.",
+"h": "RBI Governor meets MDs and CEOs of select NBFCs and HFCs in Mumbai",
+"desc": "The RBI Governor urged NBFCs and HFCs to ensure responsible and sustainable credit growth, prioritize customer service, utilize CKYCR, and strengthen cybersecurity infrastructure and risk management.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64032",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-23",
+"sec": "Banks and NBFCs",
+"h": "RBI Governor meets leadership of select Urban Cooperative Banks in Mumbai",
+"desc": "The RBI Governor emphasized strengthening governance standards, prudent lending, robust cybersecurity frameworks, and full utilization of the 'Mission SAKSHAM' training initiative during a meeting with UCB heads.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64031",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-23",
+"sec": "Banks and NBFCs",
+"h": "SBI, HDFC Bank, and ICICI Bank retain D-SIB status for 2026",
+"desc": "The RBI released the 2026 list of Domestic Systemically Important Banks (D-SIBs), retaining State Bank of India in Bucket 4 (0.80% CET1 requirement), HDFC Bank in Bucket 2 (0.40%), and ICICI Bank in Bucket 1 (0.20%). The classification is based on data collected up to March 31, 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025",
 "src": "RBI",
 "checked": true
@@ -135,8 +239,8 @@
 {
 "d": "2026-11-30",
 "sec": "Banks and NBFCs",
-"h": "Amalgamation of Emirates NBD Indian branches with RBL Bank deferred to April 2027",
-"desc": "The RBI has revised the effective date for the amalgamation of the Indian branches of Emirates NBD Bank with RBL Bank Limited. Originally scheduled to take effect on December 01, 2026, the amalgamation date has been shifted to April 01, 2027, following requests from the banks. All Indian branches of Emirates NBD Bank will operate as branches of RBL Bank from April 1, 2027.",
+"h": "Effective date of amalgamation of Emirates NBD Bank Indian branches with RBL Bank revised to April 1, 2027",
+"desc": "Upon request from the banks, the RBI revised the effective date for amalgamating Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited from December 1, 2026, to April 1, 2027.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64085",
 "src": "RBI",
 "checked": true
@@ -149,8 +253,8 @@
 {
 "d": "2026-11-13",
 "sec": "Penalties",
-"h": "One Mobikwik Systems Limited: ₹9.00 lakh penalty",
-"desc": "The penalty was imposed for allowing PPI fund transfers to non-pre-registered beneficiaries beyond prescribed limits and failing to report frauds within the stipulated timeline.",
+"h": "One Mobikwik Systems Limited, New Delhi: ₹9.00 lakh penalty",
+"desc": "The penalty was imposed for allowing fund transfer by certain PPI holders to non-pre-registered beneficiaries beyond the prescribed limit and failing to report certain frauds within the prescribed timeline.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63973",
 "src": "RBI",
 "checked": true
@@ -158,8 +262,8 @@
 {
 "d": "2026-11-20",
 "sec": "Penalties",
-"h": "Fusion Finance Limited: ₹7.50 lakh penalty",
-"desc": "The penalty was levied for failing to obtain PAN or Form 60 while opening customer accounts and failing to escalate rejected complaints to the Internal Ombudsman within the prescribed timeframe.",
+"h": "Fusion Finance Limited, New Delhi: ₹7.50 lakh penalty",
+"desc": "The penalty was imposed for failing to obtain PAN or equivalent documents/Form 60 from customers during onboarding and failing to escalate rejected complaints to the Internal Ombudsman within the prescribed time.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64015",
 "src": "RBI",
 "checked": true
@@ -170,19 +274,82 @@
 "h": "Data and surveys",
 "items": [
 {
+"d": "2026-11-03",
+"sec": "Data and surveys",
+"h": "RBI launches November 2026 round of Inflation Expectations Survey",
+"desc": "The Reserve Bank of India launched the November 2026 round of the Inflation Expectations Survey of Households across 19 cities. The survey captures subjective price assessments and inflation expectations, providing crucial inputs for monetary policy formulation.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63909",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-03",
+"sec": "Data and surveys",
+"h": "RBI launches November 2026 Urban Consumer Confidence Survey",
+"desc": "RBI has launched the November 2026 round of the Urban Consumer Confidence Survey across 19 cities. It gathers qualitative household responses on the economic situation, employment, price levels, income, and spending to serve as an input for monetary policy.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63908",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-03",
+"sec": "Data and surveys",
+"h": "RBI launches November 2026 Rural Consumer Confidence Survey",
+"desc": "The RBI initiated the November 2026 round of the Rural Consumer Confidence Survey across rural and semi-urban areas in 31 states and UTs. It collects household perceptions and expectations on economic conditions, employment, and income to feed into monetary policy.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63907",
+"src": "RBI",
+"checked": true
+},
+{
 "d": "2026-11-06",
 "sec": "Data and surveys",
-"h": "RBI releases 2025-26 Census on Foreign Liabilities and Assets of Indian Direct Investment Entities",
-"desc": "The provisional results reveal that unlisted companies accounted for 97 per cent of reporting direct investment entities and held the major share of FDI equity capital at face value. Non-financial firms represented over 90 per cent of FDI equity, while the inward FDI to ODI ratio moderated to 4.2 times from 5.5 times a year ago. Additionally, other investment liabilities with unrelated foreign entities expanded by 11.9 per cent year-on-year.",
+"h": "RBI releases provisional results of FLA census for 2025-26",
+"desc": "The RBI released provisional results of the 2025-26 annual census on foreign liabilities and assets covering cross-border investments of Indian entities. Key highlights note that around 97% of reporting entities with FDI or ODI were unlisted as of end-March 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63941",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-25",
+"sec": "Data and surveys",
+"h": "India's foreign exchange reserves increased to US$ 737.78 billion by September 2026",
+"desc": "The RBI released the 47th Half-Yearly Report on Management of Foreign Exchange Reserves. During the period from April to September 2026, India's foreign exchange reserves rose from US$ 691.11 billion to US$ 737.78 billion.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64042",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-11-30",
 "sec": "Data and surveys",
-"h": "SCB credit growth accelerates to 17.9% in September 2026: RBI BSR-1 data",
-"desc": "According to RBI’s BSR-1 data, Scheduled Commercial Banks' credit growth surged to 17.9% year-on-year in September 2026 from 10.7% a year ago. The household sector remained the dominant borrower with a 57.7% share, while lending to the private corporate sector rose 25.1%. The weighted average lending rate on total outstanding credit stood at 9.24%.",
+"h": "All-India House Price Index for Q2:2026-27",
+"desc": "",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64079",
+"src": "RBI",
+"checked": false
+},
+{
+"d": "2026-11-30",
+"sec": "Data and surveys",
+"h": "RBI releases data on performance of private corporate business sector for Q2:2026-27",
+"desc": "The RBI released financial performance data for 3,346 listed non-government non-financial companies for Q2:2026-27. Aggregate sales growth strengthened to 21.9 per cent year-on-year, driven by manufacturing and robust non-IT services.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64077",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-30",
+"sec": "Data and surveys",
+"h": "RBI releases 11th edition of Handbook of Statistics on Indian States, 2025-26",
+"desc": "The RBI released the 11th edition of its annual publication providing historical regional statistics covering socio-demographics, state domestic product, agriculture, prices, infrastructure, banking, and state finances.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64075",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-30",
+"sec": "Data and surveys",
+"h": "RBI releases BSR-1 on Credit by Scheduled Commercial Banks for September 2026",
+"desc": "Credit growth by scheduled commercial banks accelerated to 17.9 per cent year-on-year as of end-September 2026. The household sector remained the dominant borrower segment, accounting for 57.7 per cent of total bank credit, while the weighted average lending rate stood at 9.24 per cent.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64072",
 "src": "RBI",
 "checked": true
@@ -190,8 +357,8 @@
 {
 "d": "2026-11-30",
 "sec": "Data and surveys",
-"h": "SCB deposit growth rises to 16.7% in September 2026: RBI BSR-2 data",
-"desc": "Scheduled Commercial Banks recorded a 16.7% year-on-year deposit growth as of end-September 2026, up from 9.9% a year ago. During Q2:2026-27, the Rest of the World sector accounted for 64.8% of incremental deposits, followed by the household sector. Private sector banks' share in total deposits reached 37.0% compared to 35.9% a year earlier.",
+"h": "RBI releases BSR-2 on Deposits with Scheduled Commercial Banks for September 2026",
+"desc": "Deposit growth for scheduled commercial banks rose to 16.7 per cent year-on-year as of end-September 2026. Metropolitan centres drove deposit growth, contributing a 61.3 per cent share in incremental deposits during the period.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64071",
 "src": "RBI",
 "checked": true

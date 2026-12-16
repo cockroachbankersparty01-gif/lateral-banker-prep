@@ -3,27 +3,36 @@
 "title": "October 2026",
 "final": true,
 "upto": "2026-10-29",
-"updated": "2026-12-16T04:07:44Z",
-"count": 28,
+"updated": "2026-12-16T04:12:31Z",
+"count": 26,
 "sections": [
 {
 "h": "Monetary policy",
 "items": [
 {
-"d": "2026-10-21",
+"d": "2026-10-07",
 "sec": "Monetary policy",
-"h": "RBI publishes minutes of the 63rd Monetary Policy Committee meeting held in October 2026",
-"desc": "The Reserve Bank released the minutes of the 63rd MPC meeting held from October 5 to 7, 2026, under Governor Sanjay Malhotra. The publication outlines the global and domestic macroeconomic assessments, alternative risk scenarios, and individual member votes pursuant to the RBI Act, 1934.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+"h": "RBI hikes repo rate by 25 bps to 5.50 per cent",
+"desc": "The Monetary Policy Committee voted unanimously to raise the policy repo rate by 25 basis points to 5.50 percent, adjusting the SDF to 5.25 percent and MSF and Bank Rate to 5.75 percent. The policy stance was changed to calibrated tightening.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63744",
 "src": "RBI",
 "checked": true
 },
 {
-"d": "2026-10-29",
+"d": "2026-10-07",
 "sec": "Monetary policy",
-"h": "Interest rate on Government of India Floating Rate Bond 2034 set at 7.26 per cent",
-"desc": "The coupon rate for the Government of India Floating Rate Bond 2034 (FRB 2034) for the half-year period from October 30, 2026, to April 29, 2027, has been fixed at 7.26 per cent per annum based on the average yields of 182-day T-Bills plus a fixed spread.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63883",
+"h": "MPC resolves to hike repo rate to 5.50 per cent in October 2026",
+"desc": "The 63rd Monetary Policy Committee meeting voted unanimously to increase the repo rate by 25 bps to 5.50 percent amidst global economic volatility and shifting inflation outlooks. The stance was shifted to calibrated tightening.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-21",
+"sec": "Monetary policy",
+"h": "RBI publishes minutes of the 63rd Monetary Policy Committee meeting",
+"desc": "The Reserve Bank of India published the minutes of the 63rd MPC meeting held from October 5 to 7, 2026. The meeting was chaired by Governor Shri Sanjay Malhotra and reviewed global and domestic macroeconomic projections and risks.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
 "src": "RBI",
 "checked": true
 }
@@ -35,8 +44,8 @@
 {
 "d": "2026-10-01",
 "sec": "RBI regulation",
-"h": "RBI issues Amendment Directions on simplified approval process for major shareholding acquisitions",
-"desc": "The RBI issued Amendment Directions for commercial, small finance, payments, and local area banks to simplify the approval process for subsequent acquisitions of major shareholding by mutual funds, insurance companies, and pension funds. These directions come into immediate effect following a review of feedback on previously issued draft norms.",
+"h": "RBI simplifies approval for subsequent major shareholding in banks by institutional investors",
+"desc": "RBI issued amendment directions simplifying the approval process for subsequent acquisitions of major shareholding in banking companies by mutual funds, insurance companies, and pension funds. The revised directions have come into immediate effect. They apply to commercial banks, small finance banks, payments banks, and local area banks.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63711",
 "src": "RBI",
 "checked": true
@@ -44,117 +53,18 @@
 {
 "d": "2026-10-07",
 "sec": "RBI regulation",
-"h": "Exclusion of “Paytm Payments Bank Limited” from the Second Schedule to the Reserve Bank of India Act, 1934",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63751",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-07",
-"sec": "RBI regulation",
-"h": "RBI issues Amendment Directions on 'Standardised Approach for Counterparty Credit Risk (SA-CCR)’",
-"desc": "",
+"h": "RBI issues Amendment Directions on SA-CCR for commercial banks",
+"desc": "The RBI released amendment directions on the Standardised Approach for Counterparty Credit Risk (SA-CCR), clarifying exposure scopes, margin agreements, and clearing member guidance. These instructions come into effect on April 1, 2027.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63750",
 "src": "RBI",
-"checked": false
+"checked": true
 },
 {
 "d": "2026-10-07",
 "sec": "RBI regulation",
-"h": "RBI issues Directions on 'Credit Valuation Adjustment (CVA) Framework’",
-"desc": "",
+"h": "RBI issues Credit Valuation Adjustment (CVA) Framework Directions",
+"desc": "The RBI released final directions on the CVA Framework for commercial banks, incorporating simpler approach options, refined supervisory risk weights, and hedge recognitions. The guidelines become effective from April 1, 2027.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63749",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-07",
-"sec": "RBI regulation",
-"h": "RBI releases the results of Forward Looking Surveys",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63748",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-07",
-"sec": "RBI regulation",
-"h": "Governor’s Statement, October 7, 2026",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63744",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-07",
-"sec": "RBI regulation",
-"h": "Statement on Developmental and Regulatory Policies October 7, 2026",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63743",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-07",
-"sec": "RBI regulation",
-"h": "Monetary Policy Statement, 2026-27 Resolution of the Monetary Policy Committee October 5 to 7, 2026",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-08",
-"sec": "RBI regulation",
-"h": "RBI imposes monetary penalty on The Monghyr-Jamui Central Co-operative Bank Limited, Bihar",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63765",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-08",
-"sec": "RBI regulation",
-"h": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – Sri Mahatma Basaveshwar Co-operative Bank Ltd., Afzalpur",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63764",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-08",
-"sec": "RBI regulation",
-"h": "Directions under Section 35 A read with Section 56 of the Banking Regulation Act, 1949 – The Tiruvalla Urban Co-operative Bank Ltd., Tiruvalla, Pathanamthitta",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63763",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-09",
-"sec": "RBI regulation",
-"h": "RBI launches Quarterly Order Books, Inventories and Capacity Utilisation Survey: July – September 2026 (Round 75)",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63781",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-09",
-"sec": "RBI regulation",
-"h": "RBI Working Paper No. 01/2026: Data Gaps in State-Level Inflation: An Assessment for the Covid Period",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63776",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-10-22",
-"sec": "RBI regulation",
-"h": "RBI extends directions on The Suri Friends’ Union Co-operative Bank until January 2027",
-"desc": "The Reserve Bank extended regulatory directions issued under Section 35A for The Suri Friends’ Union Co-operative Bank Ltd., West Bengal, for another three months. The directions will now remain in force up to January 22, 2027, subject to review.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63845",
 "src": "RBI",
 "checked": true
 },
@@ -162,7 +72,7 @@
 "d": "2026-10-23",
 "sec": "RBI regulation",
 "h": "RBI issues second amendment directions on minimum capital requirements for operational risk",
-"desc": "The RBI issued amendment directions specifying the implementation date for the new Basel III Standardised Approach for operational risk capital requirements. These directions provide indicative mapping of Business Indicator components and incorporate additional Basel Committee clarifications.",
+"desc": "The RBI released the Commercial Banks Second Amendment Directions, 2026, specifying implementation dates and indicative mapping for the new Standardised Approach for operational risk. It aligns with the revised Basel III framework coming into effect for commercial banks on April 1, 2027.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63858",
 "src": "RBI",
 "checked": true
@@ -170,36 +80,9 @@
 {
 "d": "2026-10-23",
 "sec": "RBI regulation",
-"h": "RBI issues final guidelines on the implementation of the Leverage Ratio 2017 Standard",
-"desc": "The Reserve Bank released final amendment directions incorporating the latest leverage ratio framework issued by the Basel Committee on Banking Supervision. These instructions for commercial banks will come into effect from April 1, 2027.",
+"h": "RBI issues guidelines on implementing the Basel III Leverage Ratio 2017 Standard",
+"desc": "The RBI released the final Eleventh Amendment Directions, 2026, incorporating feedback on the leverage ratio framework. These instructions adopting the Basel Committee's Leverage Ratio 2017 Standard will come into effect from April 1, 2027.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63854",
-"src": "RBI",
-"checked": true
-},
-{
-"d": "2026-10-28",
-"sec": "RBI regulation",
-"h": "RBI extends directions on Lokapavani Mahila Sahakari Bank Niyamitha until January 2027",
-"desc": "The Reserve Bank extended the validity of regulatory directions issued to Lokapavani Mahila Sahakari Bank Niyamitha, Mandya, by three months. The directions will remain operational up to January 30, 2027, subject to review.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63878",
-"src": "RBI",
-"checked": true
-},
-{
-"d": "2026-10-28",
-"sec": "RBI regulation",
-"h": "RBI extends directions on Sonpeth Nagari Sahakari Bank Maryadit until January 2027",
-"desc": "The RBI extended the supervisory directions imposed on Sonpeth Nagari Sahakari Bank Maryadit, Parbhani, for a further period of three months. The extended directions will stay in force until January 30, 2027, subject to review.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63875",
-"src": "RBI",
-"checked": true
-},
-{
-"d": "2026-10-29",
-"sec": "RBI regulation",
-"h": "RBI extends directions on The Irinjalakuda Town Co-operative Bank until January 2027",
-"desc": "The Reserve Bank extended the operational period of regulatory directions issued to The Irinjalakuda Town Co-operative Bank Ltd., Kerala, by three months. The directive will continue to apply until January 30, 2027, subject to review.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63881",
 "src": "RBI",
 "checked": true
 }
@@ -212,7 +95,7 @@
 "d": "2026-10-10",
 "sec": "Forex and markets",
 "h": "RBI opens special dollar window for public sector oil marketing companies",
-"desc": "The Reserve Bank of India announced a special window to meet the entire daily dollar requirements of Indian Oil, HPCL, and BPCL. Under this facility, the RBI will sell US dollars to the three oil marketing companies via designated banks. The facility takes effect from October 12, 2026, and will continue until further notice.",
+"desc": "The Reserve Bank will sell USD through designated banks to meet the entire daily requirements of IOCL, HPCL, and BPCL. The facility takes effect from October 12, 2026, and will continue until further notice. The measure is designed to alleviate foreign exchange pressure and ensure orderly market conditions.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63784",
 "src": "RBI",
 "checked": true
@@ -220,9 +103,32 @@
 {
 "d": "2026-10-10",
 "sec": "Forex and markets",
-"h": "RBI tightens rules for INR foreign exchange derivatives and introduces risk reserve",
-"desc": "The RBI barred rebooking of cancelled INR forex derivative contracts and reduced the threshold for transactions without underlying exposure from USD 100 million to USD 5 million. Authorised Dealers must also maintain a 20 per cent cash Foreign Exchange Risk Reserve with the RBI for INR derivative contracts exceeding USD 2 million notional value. The measures aim to ensure orderly market functioning and curb speculative trading.",
+"h": "RBI tightens forex derivative rules and introduces Foreign Exchange Risk Reserve",
+"desc": "The threshold for undertaking forex derivatives without establishing underlying exposure has been sharply reduced from USD 100 million to USD 5 million. Authorised Dealers must also maintain a 20 per cent cash Foreign Exchange Risk Reserve on INR contracts exceeding USD 2 million notional value. Furthermore, the rebooking of cancelled INR derivative contracts has been prohibited.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63783",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-29",
+"sec": "Forex and markets",
+"h": "Interest rate on Government of India Floating Rate Bond 2034 set at 7.26 percent",
+"desc": "The interest rate on the Government of India Floating Rate Bond 2034 (FRB 2034) for the half-year period from October 30, 2026, to April 29, 2027, has been fixed at 7.26 percent per annum based on recent T-Bill auctions and a fixed spread.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63883",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Payments and digital",
+"items": [
+{
+"d": "2026-10-07",
+"sec": "Payments and digital",
+"h": "RBI introduces interoperability among NBFC-Account Aggregators",
+"desc": "The RBI enabled interoperability among NBFC-Account Aggregators and facilitated inclusion of bank deposit data in SEBI-regulated Consolidated Account Statements by December 31, 2026, to improve customer convenience.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63743",
 "src": "RBI",
 "checked": true
 }
@@ -234,8 +140,8 @@
 {
 "d": "2026-10-27",
 "sec": "Committees and reports",
-"h": "RBI holds 36th Conference of State Finance Secretaries focusing on fiscal sustainability",
-"desc": "The Reserve Bank hosted the 36th Conference of State Finance Secretaries in Mumbai, focusing on quality of expenditure, debt management, and cash management. During the event, a compendium on cash and debt management for state governments was released.",
+"h": "RBI holds 36th Conference of State Finance Secretaries in Mumbai",
+"desc": "The 36th Conference of State Finance Secretaries focused on expenditure quality, debt management, and fiscal sustainability. The Governor urged states to adopt the Unified Lending Interface and Programmable CBDC for direct benefit transfers.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63873",
 "src": "RBI",
 "checked": true
@@ -248,8 +154,8 @@
 {
 "d": "2026-10-25",
 "sec": "Government and schemes",
-"h": "Prime Minister inaugurates RBI's Data Centre and Cybersecurity Training Institute in Bhubaneswar",
-"desc": "The Prime Minister inaugurated the RBI's new Data Centre and Cybersecurity Training Institute in Bhubaneswar, Odisha. The facility will house mission-critical systems like RTGS and NEFT, while building expertise in cybersecurity, AI, and emerging technologies.",
+"h": "Prime Minister inaugurates RBI Data Centre and Cybersecurity Training Institute",
+"desc": "The Prime Minister inaugurated the RBI's new Data Centre and Cybersecurity Training Institute in Bhubaneswar, Odisha. The facility will house mission-critical systems like RTGS and NEFT and build advanced technological expertise.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63862",
 "src": "RBI",
 "checked": true
@@ -260,10 +166,37 @@
 "h": "Banks and NBFCs",
 "items": [
 {
+"d": "2026-10-07",
+"sec": "Banks and NBFCs",
+"h": "Paytm Payments Bank excluded from Second Schedule of RBI Act",
+"desc": "Paytm Payments Bank Limited has been officially excluded from the Second Schedule to the Reserve Bank of India Act, 1934, vide a notification dated July 31, 2026.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63751",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-08",
+"sec": "Banks and NBFCs",
+"h": "RBI places business restrictions on Sri Mahatma Basaveshwar Co-operative Bank",
+"desc": "Due to liquidity and supervisory concerns, the RBI issued directions prohibiting Sri Mahatma Basaveshwar Co-operative Bank from granting loans, accepting fresh deposits, or making disbursements without prior approval, effective October 8, 2026.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63764",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-08",
+"sec": "Banks and NBFCs",
+"h": "RBI imposes directions on The Tiruvalla Urban Co-operative Bank",
+"desc": "The RBI placed business restrictions on The Tiruvalla Urban Co-operative Bank, restricting fresh loans, investments, and deposit withdrawals due to its financial position, effective from the close of business on October 8, 2026.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63763",
+"src": "RBI",
+"checked": true
+},
+{
 "d": "2026-10-16",
 "sec": "Banks and NBFCs",
 "h": "RBI approves amalgamation of Emirates NBD Bank Indian branches with RBL Bank",
-"desc": "The Reserve Bank of India has sanctioned the Scheme of Amalgamation under Section 44A(4) of the Banking Regulation Act, 1949. All Indian branches of Emirates NBD Bank P.J.S.C. will function as branches of RBL Bank Limited starting December 1, 2026. The move completes the integration of the UAE lender's Indian branch presence into RBL Bank.",
+"desc": "The scheme of amalgamation was sanctioned under Section 44A of the Banking Regulation Act, 1949. All Indian branches of Emirates NBD Bank P.J.S.C. will operate as RBL Bank Limited branches effective December 1, 2026. The move facilitates the integration of the foreign lender's Indian branch presence into RBL Bank.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63820",
 "src": "RBI",
 "checked": true
@@ -271,9 +204,59 @@
 {
 "d": "2026-10-21",
 "sec": "Banks and NBFCs",
-"h": "RBI places Puducherry Co-operative Urban Bank under Section 35A directions",
-"desc": "The RBI has imposed operational restrictions on Puducherry Co-operative Urban Bank, capping depositor withdrawals at ₹5,000. Under Section 35A of the Banking Regulation Act, 1949, the bank is barred from issuing loans, accepting fresh deposits, or incurring new liabilities without prior RBI approval. The curbs follow persistent supervisory concerns regarding the bank's liquidity position.",
+"h": "RBI imposes operational restrictions and ₹5,000 withdrawal cap on Puducherry Co-operative Urban Bank",
+"desc": "The RBI issued directions under Section 35A of the Banking Regulation Act, 1949, effective from the close of business on October 21, 2026. The bank is barred from issuing loans, accepting fresh deposits, or making investments without prior RBI approval. Depositor withdrawals have been capped at a maximum of ₹5,000 across accounts.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63840",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-22",
+"sec": "Banks and NBFCs",
+"h": "RBI extends directions on The Suri Friends’ Union Co-operative Bank, West Bengal",
+"desc": "The RBI has extended the validity of directions issued to The Suri Friends’ Union Co-operative Bank Ltd., Suri, West Bengal, for a further period of three months from October 22, 2026, to January 22, 2027. These directions are issued under Section 35A read with Section 56 of the Banking Regulation Act, 1949.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63845",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-28",
+"sec": "Banks and NBFCs",
+"h": "RBI extends directions on Lokapavani Mahila Sahakari Bank Niyamitha, Mandya",
+"desc": "The RBI extended the operational directions imposed on Lokapavani Mahila Sahakari Bank Niyamitha, Mandya, for another three months from October 30, 2026, to January 30, 2027, under Section 35A of the Banking Regulation Act, 1949.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63878",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-28",
+"sec": "Banks and NBFCs",
+"h": "RBI extends directions on Sonpeth Nagari Sahakari Bank Maryadit, Parbhani",
+"desc": "The RBI extended the directions issued to Sonpeth Nagari Sahakari Bank Maryadit, Parbhani, for three months from October 30, 2026, to January 30, 2027, under Section 35A read with Section 56 of the Banking Regulation Act, 1949.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63875",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-10-29",
+"sec": "Banks and NBFCs",
+"h": "RBI extends directions on The Irinjalakuda Town Co-operative Bank, Kerala",
+"desc": "The RBI extended the validity of regulatory directions issued to The Irinjalakuda Town Co-operative Bank Ltd., Kerala, for a further three months from October 30, 2026, to January 30, 2027, under the Banking Regulation Act, 1949.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63881",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Penalties",
+"items": [
+{
+"d": "2026-10-08",
+"sec": "Penalties",
+"h": "The Monghyr-Jamui Central Co-operative Bank Limited, Bihar: ₹5 lakh penalty",
+"desc": "The RBI imposed a penalty of ₹5 lakh on the bank for failing to upload customer KYC records onto the Central KYC Records Registry within the prescribed timeline.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63765",
 "src": "RBI",
 "checked": true
 }
@@ -285,9 +268,23 @@
 {
 "d": "2026-10-02",
 "sec": "Appointments",
-"h": "RBI appoints Shri Sudhakar Malli as new Executive Director",
-"desc": "Shri Sudhakar Malli has been appointed as Executive Director of the RBI effective October 1, 2026. He will oversee the Department of Supervision (Supervisory Assessment), leveraging his extensive central banking experience across banking, NBFC, and cooperative bank supervision.",
+"h": "RBI appoints Sudhakar Malli as Executive Director",
+"desc": "The Reserve Bank of India appointed Sudhakar Malli as Executive Director with effect from October 1, 2026. In his new role, he will look after the Department of Supervision (Supervisory Assessment). Prior to this promotion, he served as Chief General Manager-in-Charge of the Department of Supervision.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63719",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Data and surveys",
+"items": [
+{
+"d": "2026-10-07",
+"sec": "Data and surveys",
+"h": "RBI releases results of various Forward Looking Surveys",
+"desc": "The RBI published the September 2026 results for urban and rural consumer confidence surveys, inflation expectations of households, professional forecasts, and manufacturing and bank lending surveys.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63748",
 "src": "RBI",
 "checked": true
 }
