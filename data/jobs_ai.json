@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T04:25:51Z",
+"updated": "2026-12-16T03:22:41Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -156,7 +156,7 @@
 },
 "exim-3080153": {
 "fail_hash": "44b52a7f91d7",
-"tries": 2
+"tries": 3
 },
 "sbi-3089384": {
 "dates": {
@@ -396,7 +396,7 @@
 },
 "rbi-3086126": {
 "fail_hash": "700fd94c5180",
-"tries": 2
+"tries": 3
 },
 "ubi-3086104": {
 "dates": {
@@ -434,11 +434,11 @@
 },
 "ibps-crp-rrbs-xiv-scale-1-2-3": {
 "fail_hash": "bcfc3a95d0ad",
-"tries": 2
+"tries": 3
 },
 "boi-so-2026-27-02": {
 "fail_hash": "08fa72efc889",
-"tries": 2
+"tries": 3
 },
 "pnb-lbo-final-2026-06": {
 "dates": {
@@ -612,11 +612,11 @@
 },
 "exim-3080961": {
 "fail_hash": "ca7ce3fd5179",
-"tries": 1
+"tries": 2
 },
 "nhb-3081171": {
 "fail_hash": "2feb1d988985",
-"tries": 1
+"tries": 2
 },
 "pfrda-grade-a-2026-03": {
 "posts": [
@@ -673,11 +673,11 @@
 },
 "ibps-crp-rrbs-xv-scale-2-3": {
 "fail_hash": "051b01a24ec4",
-"tries": 1
+"tries": 2
 },
 "ibps-crp-spl-xvi": {
 "fail_hash": "04d520ba2d70",
-"tries": 1
+"tries": 2
 },
 "indianbank-so-2026": {
 "checks": {
@@ -714,6 +714,123 @@
 "hash": "960b74185b06",
 "at": "2026-12-15",
 "src": "https://pnb.bank.in/Recruitments.aspx"
+},
+"ubi-ubrp-2026-27": {
+"dates": {
+"exam": "2026-09-06"
+},
+"posts": [
+{
+"name": "Officers with Domain expertise, General Banking Officers & Specialist Officers",
+"scale": "Scale II & III",
+"n": 45
+}
+],
+"advt": "UBRP 2026-27",
+"summary": "45 posts · Scale II & III (Officers with Domain expertise, General Banking Officers & Specialist Officers) · Selection via Online Exam & Interview",
+"selection": "Online Written Examination / Descriptive Online Assessment, Document Verification, and Personal Interview",
+"apply": "Apply online through the Bank's recruitment portal link. Shortlisted candidates must upload requisite documents via the designated upload link.",
+"checks": {
+"dates": true,
+"total": false,
+"dropped": []
+},
+"hash": "871ee93bfc07",
+"at": "2026-12-16",
+"src": "https://www.unionbankofindia.bank.in/english/aboutus-careers.aspx"
+},
+"indianbank-ai-cybersecurity-issd-2026-11": {
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "e934966250f4",
+"at": "2026-12-16",
+"src": "https://indianbank.bank.in/en/career"
+},
+"indianbank-it-consultant-2026-11": {
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "b211f48f55e6",
+"at": "2026-12-16",
+"src": "https://indianbank.bank.in/en/career"
+},
+"sbi-crpd-sco-2026-27-26-2026-11": {
+"posts": [
+{
+"name": "Chief Manager (Product & Research - Forex & Rupee Derivatives)",
+"scale": "",
+"n": null
+},
+{
+"name": "Manager (Product & Research Analyst)",
+"scale": "",
+"n": null
+}
+],
+"advt": "CRPD/SCO/2026-27/26",
+"summary": "Recruitment of Chief Manager and Manager on regular basis; interview schedule announced.",
+"selection": "Interview",
+"type": "regular",
+"apply": "Apply online through the State Bank of India careers portal.",
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "75fc6e1f57d7",
+"at": "2026-12-16",
+"src": "https://sbi.bank.in/web/careers/current-openings"
+},
+"sbi-crpd-sco-2026-27-36-2026-11": {
+"dates": {
+"start": "2026-11-19",
+"last": "2026-12-03"
+},
+"posts": [
+{
+"name": "GM & Head CSTRA (Cybersecurity & Tech Risk Assurance)",
+"scale": "General Manager",
+"n": null
+}
+],
+"dept": "Cybersecurity & Tech Risk Assurance",
+"advt": "CRPD/SCO/2026-27/36",
+"summary": "Recruitment of GM & Head CSTRA on fixed term employment basis · Apply online by 03 Dec 2026",
+"type": "fixed term employment",
+"apply": "Apply online between 19.11.2026 and 03.12.2026 via SBI Careers portal. Biodata and CTC Negotiation Form formats are provided.",
+"checks": {
+"dates": true,
+"total": false,
+"dropped": []
+},
+"hash": "f08b2118a370",
+"at": "2026-12-16",
+"src": "https://sbi.bank.in/web/careers/current-openings"
+},
+"bob-so-2026-11": {
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "b34edfa69fc1",
+"at": "2026-12-16",
+"src": "https://www.bankofbaroda.bank.in"
+},
+"indianbank-ai-specialist-2026-11": {
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "908d86c2743f",
+"at": "2026-12-16",
+"src": "https://www.indianbank.in"
 }
 }
 }
