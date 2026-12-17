@@ -1,0 +1,73 @@
+name: Instagram posts
+
+# Five posts a day for working professionals (all times IST).
+# Mon-Sat: 7:15 jobs, 8:45 RBI update, 1:15 quiz, 6:30 last date, 9:30 answer
+# Sunday:  8:30 RBI update, 10:30 weekly jobs carousel, 1:30 quiz, 5:30 last date, 9:00 answer
+on:
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "jobs, rbi, quiz, lastdate, answer or weekly"
+        default: jobs
+      dry:
+        description: "Dry run (check the token, make the image, post nothing)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-posts
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick the slot
+        id: slot
+        run: |
+          case "${{ github.event.schedule }}" in
+            "45 1 * * 1-6") s=jobs ;;
+            "15 3 * * 1-6"|"0 3 * * 0") s=rbi ;;
+            "0 5 * * 0") s=weekly ;;
+            "45 7 * * 1-6"|"0 8 * * 0") s=quiz ;;
+            "0 13 * * 1-6"|"0 12 * * 0") s=lastdate ;;
+            "0 16 * * 1-6"|"30 15 * * 0") s=answer ;;
+            *) s="${{ inputs.slot }}" ;;
+          esac
+          echo "slot=$s" >> "$GITHUB_OUTPUT"
+          echo "Slot: $s"
+      - name: Install renderer
+        run: |
+          pip install -q playwright
+          sudo apt-get install -y -q fonts-noto-core >/dev/null 2>&1 || true
+      - name: Make the image
+        run: python scripts/insta_post.py render ${{ steps.slot.outputs.slot }}
+      - name: Upload the image so Instagram can fetch it
+        id: push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add insta/out
+          git commit -q -m "Instagram image ${{ steps.slot.outputs.slot }} $(date -u +%F)" || true
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Post to Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python scripts/insta_post.py publish ${{ steps.push.outputs.sha }} ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
+      - name: Save what was posted
+        if: success()
+        run: |
+          git add insta/state.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Instagram post log"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
