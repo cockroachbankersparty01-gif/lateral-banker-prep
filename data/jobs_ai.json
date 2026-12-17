@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T03:22:41Z",
+"updated": "2026-12-17T03:18:12Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -40,7 +40,6 @@
 "psb-3086094": {
 "dates": {
 "start": "2026-12-01",
-"last": "2026-12-15",
 "fee_last": "2026-12-15"
 },
 "posts": [
@@ -135,23 +134,25 @@
 "n": 1
 }
 ],
-"dept": "HRD Dept.",
-"summary": "171 posts · Scale MMGS II, MMGS III & SMGS IV · Graduate/BE/Tech/MCA/MBA/CA/CS/Law + experience · Apply by 15.12.2026",
-"education": "Post-specific Degree (B.E./B.Tech/MCA/M.Sc/Graduation/Law/MBA/CA/CMA/CFA/CS) with minimum 60% marks (55% for SC/ST/OBC/PwBD) and relevant certifications.",
-"experience": "2 to 8 years relevant post-qualification work experience depending on post.",
-"age": "MMGS-II: 25–35 years; MMGS-III: 26–38 years; SMGS-IV: 30–45 years (as on 01.12.2026)",
-"relaxation": "SC/ST: 5 years, OBC (Non-creamy layer): 3 years, PwBD: 10 years, Ex-Servicemen: 5 years, Persons affected by 1984 riots: 5 years.",
+"dept": "H.O. HRD Dept.",
+"summary": "171 Specialist Officer posts (Scale II, III & IV) · Degree/BE/B.Tech/MCA/CA/CMA/MBA · Apply online by 15.12.2026",
+"education": "Relevant Bachelor's/Master's Degree, B.E./B.Tech, MCA, MBA/PGDM, CA, CMA, CFA, CS, or LL.B/LL.M with min 60% aggregate (55% for SC/ST/OBC/PwBD) and post-specific certifications.",
+"experience": "2–3 years for MMGS II, 5 years for MMGS III, and 7–8 years for SMGS IV in the relevant discipline/sector.",
+"age": "As on 01.12.2026: MMGS II: 25-35 years; MMGS III: 26-38 years; SMGS IV: 30-45 years",
+"relaxation": "SC/ST: 5 years, OBC (Non-creamy layer): 3 years, PwBD: 10 years, Ex-Servicemen: 5 years, Persons affected by 1984 riots: 5 years",
 "pay": "MMGS II: Rs. 64820-93960; MMGS III: Rs. 85920-105280; SMGS IV: Rs. 102300-120940",
-"selection": "Written Test, Short-listing, and Personal Interview.",
+"selection": "Written Test (English Language, General Awareness, Professional Knowledge) and Personal Interview.",
 "type": "regular",
-"apply": "Apply online via the Bank's website (https://punjabandsind.bank.in/). Submit all required details and documentation online before the deadline.",
+"apply": "Candidates must apply online via the Bank's website. Application editing/modification and online payment must be completed by 15.12.2026.",
 "checks": {
-"dates": true,
+"dates": false,
 "total": true,
-"dropped": []
+"dropped": [
+"last≠list"
+]
 },
-"hash": "e443c969fcf2",
-"at": "2026-12-15",
+"hash": "90bc250a8fcb",
+"at": "2026-12-17",
 "src": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf"
 },
 "exim-3080153": {
@@ -612,11 +613,11 @@
 },
 "exim-3080961": {
 "fail_hash": "ca7ce3fd5179",
-"tries": 2
+"tries": 3
 },
 "nhb-3081171": {
 "fail_hash": "2feb1d988985",
-"tries": 2
+"tries": 3
 },
 "pfrda-grade-a-2026-03": {
 "posts": [
@@ -673,11 +674,11 @@
 },
 "ibps-crp-rrbs-xv-scale-2-3": {
 "fail_hash": "051b01a24ec4",
-"tries": 2
+"tries": 3
 },
 "ibps-crp-spl-xvi": {
 "fail_hash": "04d520ba2d70",
-"tries": 2
+"tries": 3
 },
 "indianbank-so-2026": {
 "checks": {
@@ -831,6 +832,49 @@
 "hash": "908d86c2743f",
 "at": "2026-12-16",
 "src": "https://www.indianbank.in"
+},
+"sbi-crpd-sco-2026-27-31": {
+"dates": {
+"start": "2026-11-20",
+"last": "2026-12-10"
+},
+"advt": "CRPD/SCO/2026-27/31",
+"summary": "Specialist Cadre Officer · Regular · Apply online by 10 Dec 2026",
+"type": "regular",
+"apply": "Apply online through the Bank's careers portal from 20.11.2026 to 10.12.2026.",
+"checks": {
+"dates": true,
+"total": false,
+"dropped": []
+},
+"hash": "414c4e9e55e3",
+"at": "2026-12-17",
+"src": "https://sbi.bank.in/web/careers/current-openings"
+},
+"sbi-sco-risk-specialist-2026-11": {
+"dates": {
+"start": "2026-11-02",
+"last": "2026-11-23"
+},
+"posts": [
+{
+"name": "Risk Specialist",
+"scale": "",
+"n": null
+}
+],
+"advt": "CRPD/SCO/2026-27/27",
+"summary": "Specialist Cadre Officer (Risk Specialist) on regular basis · Apply online by 23 Nov 2026",
+"type": "regular",
+"apply": "Apply online via the bank's careers portal between 02.11.2026 and 23.11.2026.",
+"checks": {
+"dates": true,
+"total": false,
+"dropped": []
+},
+"hash": "a2cf9c3926a4",
+"at": "2026-12-17",
+"src": "https://sbi.bank.in/web/careers/current-openings"
 }
 }
 }
