@@ -1,6 +1,6 @@
 # Privacy Policy – Lateral Banker Prep
 
-*Effective date: 13 December 2026*
+*Effective date: 17 December 2026*
 
 Lateral Banker Prep ("the app", "we") helps candidates prepare for bank officer, lateral-entry and promotion exams. This policy explains what information the app uses and why. We do not ask you to create an account and we do not sell your personal information.
 
@@ -21,9 +21,9 @@ Free users see ads served by Google AdMob. To show and measure ads, Google may c
 
 Subscriptions are bought and managed through Google Play. Google processes your payment; we never see your card, UPI or bank details. The app only receives confirmation of which plan is active. You can cancel at any time in the Play Store › Payments & subscriptions.
 
-## 5. Ask Mentor (AI answers)
+## 5. Ask Mentor
 
-If you use Ask Mentor, the question you type is sent to our server and to Google's Gemini AI service to produce an answer, together with general exam context. Do not include personal or account details in your questions. Questions are not used to identify you and are not stored by us after the answer is returned.
+Ask Mentor opens a Google Search page inside the app for the question you type. That search goes directly to Google and is covered by [Google's Privacy Policy](https://policies.google.com/privacy). We do not receive or store your questions.
 
 ## 6. Notifications
 
@@ -39,7 +39,7 @@ The app is meant for adults preparing for banking exams and is not directed at c
 
 ## 9. Data security and deletion
 
-Data in transit uses encrypted connections (HTTPS). Because we do not hold personal data on our servers, there is nothing for us to delete; uninstalling the app removes everything stored on your phone. To control Google's ad data, use the ad settings described in section 3.
+Data in transit uses encrypted connections (HTTPS). The app has no user accounts, and we do not keep personal data on our servers, so there is no account to delete. To delete everything the app stores on your phone, clear the app's storage or uninstall it. Step-by-step instructions are on our [data deletion page](https://github.com/cockroachbankersparty01-gif/lateral-banker-prep/blob/main/DELETE-DATA.md). To control Google's ad data, use the ad settings described in section 3.
 
 ## 10. Changes and contact
 
