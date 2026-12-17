@@ -4,6 +4,17 @@ name: Instagram posts
 # Mon-Sat: 7:15 jobs, 8:45 RBI update, 1:15 quiz, 6:30 last date, 9:30 answer
 # Sunday:  8:30 RBI update, 10:30 weekly jobs carousel, 1:30 quiz, 5:30 last date, 9:00 answer
 on:
+  schedule:
+    - cron: "45 1 * * 1-6"   # 07:15 IST jobs
+    - cron: "15 3 * * 1-6"   # 08:45 IST RBI update
+    - cron: "45 7 * * 1-6"   # 13:15 IST quiz
+    - cron: "0 13 * * 1-6"   # 18:30 IST last date
+    - cron: "0 16 * * 1-6"   # 21:30 IST answer
+    - cron: "0 3 * * 0"      # Sun 08:30 IST RBI update
+    - cron: "0 5 * * 0"      # Sun 10:30 IST weekly carousel
+    - cron: "0 8 * * 0"      # Sun 13:30 IST quiz
+    - cron: "0 12 * * 0"     # Sun 17:30 IST last date
+    - cron: "30 15 * * 0"    # Sun 21:00 IST answer
   workflow_dispatch:
     inputs:
       slot:
