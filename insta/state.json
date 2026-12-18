@@ -31,6 +31,12 @@
    "slot": "quiz",
    "id": "18202087666394547",
    "link": "https://www.instagram.com/p/DhFVBCgFkBC/"
+  },
+  {
+   "at": "2026-12-18T15:41+05:30",
+   "slot": "reel",
+   "id": "18025686593730372",
+   "link": "https://www.instagram.com/reel/DhFggQuMDud/"
   }
  ],
  "rbi_done": [
@@ -42,5 +48,10 @@
  "quiz": {
   "date": "2026-12-18",
   "id": "ai-2448384a6a7a"
+ },
+ "bold_done": {
+  "reel": [
+   "bom-3090465"
+  ]
  }
 }
