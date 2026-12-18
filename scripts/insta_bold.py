@@ -74,7 +74,7 @@ def short_lines(j):
         return base
     if os.environ.get("GEMINI_API_KEY"):
         try:
-            from ai_jobs import ask
+            ask = gemini
             prompt = ("Shorten these facts from an Indian bank recruitment notice for an Instagram graphic. Use ONLY the facts given; "
                       "never add anything. Return JSON only with these keys (strict max lengths):\n"
                       '{"post":"post name, max 24 chars","badge":"scale or grade, max 16 chars, or empty",'
@@ -91,6 +91,27 @@ def short_lines(j):
         except Exception as e:
             print("Gemini shortening failed:", e)
     return None  # without clean short lines we don't post; it is tried again at the next slot
+
+
+def gemini(prompt):
+    import requests, time
+    models = os.environ.get("GEMINI_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",")
+    last = ""
+    for attempt in range(3):
+        for model in models:
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"},
+                                  json={"contents": [{"parts": [{"text": prompt}]}],
+                                        "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}, timeout=60)
+                if r.status_code == 200:
+                    c = (r.json().get("candidates") or [{}])[0]
+                    return "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []))
+                last = f"{model} HTTP {r.status_code}"
+            except Exception as e:
+                last = f"{model}: {e}"
+        time.sleep(20)
+    raise RuntimeError(last)
 
 
 def fit(text, width, mx, k=0.47):
