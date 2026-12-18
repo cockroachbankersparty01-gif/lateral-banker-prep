@@ -384,8 +384,8 @@ def call(method, path, **params):
         raise SystemExit(f"Instagram API error on {path}: {err.get('message')} (code {err.get('code')})")
 
 
-def wait_ready(cid):
-    for _ in range(30):
+def wait_ready(cid, tries=30):
+    for _ in range(tries):
         s = call("GET", cid, fields="status_code").get("status_code")
         if s == "FINISHED":
             return
@@ -406,7 +406,10 @@ def publish(sha, dry=False):
     if dry:
         print("Dry run: token works, nothing posted.", *urls, sep="\n")
         return
-    if len(urls) == 1:
+    if len(urls) == 1 and urls[0].endswith(".mp4"):
+        cid = call("POST", f"{ig}/media", media_type="REELS", video_url=urls[0], caption=plan["caption"], share_to_feed="true")["id"]
+        wait_ready(cid, 90)
+    elif len(urls) == 1:
         cid = call("POST", f"{ig}/media", image_url=urls[0], caption=plan["caption"])["id"]
     else:
         kids = [call("POST", f"{ig}/media", image_url=u, is_carousel_item="true")["id"] for u in urls]
