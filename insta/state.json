@@ -43,6 +43,12 @@
    "slot": "reel",
    "id": "17993089509107830",
    "link": "https://www.instagram.com/reel/DhGGFJNTFGh/"
+  },
+  {
+   "at": "2026-12-18T21:14+05:30",
+   "slot": "reel",
+   "id": "17933726463182935",
+   "link": "https://www.instagram.com/reel/DhGGnAazlKC/"
   }
  ],
  "rbi_done": [
@@ -58,7 +64,8 @@
  "bold_done": {
   "reel": [
    "bom-3090465",
-   "psb-3086094"
+   "psb-3086094",
+   "exim-3080153"
   ]
  }
 }
