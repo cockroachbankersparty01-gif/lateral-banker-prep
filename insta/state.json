@@ -25,9 +25,22 @@
    "slot": "rbi",
    "id": "18133070653860063",
    "link": "https://www.instagram.com/p/DhE1TP7j6tX/"
+  },
+  {
+   "at": "2026-12-18T14:00+05:30",
+   "slot": "quiz",
+   "id": "18202087666394547",
+   "link": "https://www.instagram.com/p/DhFVBCgFkBC/"
   }
  ],
  "rbi_done": [
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201"
- ]
+ ],
+ "q_done": [
+  "ai-2448384a6a7a"
+ ],
+ "quiz": {
+  "date": "2026-12-18",
+  "id": "ai-2448384a6a7a"
+ }
 }
