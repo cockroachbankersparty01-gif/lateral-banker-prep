@@ -263,6 +263,8 @@ def s_answer(day, st, label):
     qz = st.get("quiz") or {}
     qs = {q["id"]: q for q in load(ROOT / "data/questions.json", {}).get("questions", [])}
     q = qs.get(qz.get("id")) if qz.get("date") == day.isoformat() else None
+    if q and qz.get("answered"):
+        return None  # tonight's answer is already out
     if not q:
         return s_fact(day, st, label)
     st["quiz"]["answered"] = True
@@ -350,7 +352,11 @@ def render(slot):
     label, fn = SLOTS[slot]
     if day.weekday() == 6 and slot in SUN:
         label = SUN[slot]
-    pages, cap = fn(day, st, label)
+    res = fn(day, st, label)
+    if not res:
+        print("Already posted for this slot today. Nothing to post.")
+        return
+    pages, cap = res
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.jpg"):  # keep two weeks of images
         if old.stat().st_mtime < time.time() - 14 * 86400:
