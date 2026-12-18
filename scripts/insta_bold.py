@@ -31,9 +31,10 @@ def pick(day, st, kind, job_id=None):
             added = (j.get("addedAt") or "")[:10]
             recent = max(seen, added)
             return recent >= (day - dt.timedelta(days=5)).isoformat()
-        jobs = [j for j in jobs if j["card"] and new(j) and j["id"] not in done
-                and (dt.date.fromisoformat(j["last"]) - day).days >= 2]
-        jobs.sort(key=lambda j: (j.get("addedAt") or ""), reverse=True)
+        live = [j for j in jobs if j["card"] and j["id"] not in done and (dt.date.fromisoformat(j["last"]) - day).days >= 2]
+        fresh = sorted([j for j in live if new(j)], key=lambda j: (j.get("addedAt") or ""), reverse=True)
+        # no new vacancy today: cover an older live vacancy that never got one, closing soonest first
+        jobs = fresh or sorted(live, key=lambda j: j["last"])
     return jobs[0] if jobs else None
 
 
