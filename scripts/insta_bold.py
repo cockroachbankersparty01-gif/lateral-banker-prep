@@ -80,8 +80,10 @@ def short_lines(j):
                       '{"post":"post name, max 24 chars","badge":"scale or grade, max 16 chars, or empty",'
                       '"qual":"qualification, max 30 chars","exp":"experience needed, max 30 chars, or empty",'
                       '"age":"age limit like 22 to 35 years, max 20 chars, or empty","select":"selection process, max 30 chars",'
-                      '"posting":"place of posting, max 18 chars"}\nFACTS:\n' + src[:6000])
+                      '"posting":"place of posting, max 18 chars"}\nReturn ONE object. If there are several posts, cover them together (e.g. post "Manager to Chief Manager", age "25 to 45 years").\nFACTS:\n' + src[:6000])
             ai = json.loads(re.sub(r"^```(json)?|```$", "", ask(prompt).strip()))
+            if isinstance(ai, list):
+                ai = ai[0] if ai and isinstance(ai[0], dict) else {}
             lim = {"post": 24, "badge": 16, "qual": 30, "exp": 30, "age": 20, "select": 30, "posting": 18}
             for k, n in lim.items():
                 v = re.sub(r"\s+", " ", str(ai.get(k) or "")).strip()
