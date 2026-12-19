@@ -5,7 +5,10 @@
   "ubi-3086104": 1,
   "rbi-3086126": 1,
   "uco-3087003": 1,
-  "bob-3088536": 1
+  "bob-3088536": 1,
+  "bom-3090465": 1,
+  "pnb-so-hrp-2026-27": 1,
+  "sbi-3089384": 1
  },
  "log": [
   {
@@ -91,6 +94,12 @@
    "slot": "answer",
    "id": "18174242197463591",
    "link": "https://www.instagram.com/p/DhGK_GXDk3A/"
+  },
+  {
+   "at": "2026-12-19T07:51+05:30",
+   "slot": "jobs",
+   "id": "18121384922118265",
+   "link": "https://www.instagram.com/p/DhHPlWnj-FZ/"
   }
  ],
  "rbi_done": [
