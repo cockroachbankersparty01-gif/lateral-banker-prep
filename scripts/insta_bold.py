@@ -230,37 +230,33 @@ async def shoot_reel(h, folder, fps=30, secs=15):  # also used for the 3 s endin
         pg = await b.new_page(viewport={"width": 1080, "height": 1920})
         await pg.goto(page.as_uri())
         await pg.wait_for_timeout(600)
-        for i in range(fps * secs):
+        for i in range(int(round(fps * secs))):
             await pg.evaluate(f"setT({i / fps})")
             await pg.screenshot(path=f"{folder}/{i:04d}.jpg", type="jpeg", quality=88)
         await b.close()
 
 
 def outro_html(day):
-    jobs = sorted(ip.open_jobs(day), key=lambda j: j["last"])
-    cards = "".join(
-        f"<div class='card job' style='animation-delay:{1.2 + 0.25 * i:.2f}s'><h3>{E(j['bank'])}</h3>"
-        f"<p><span class='tag'>Open</span>{E(cut(j["post"], 24))} · <span class='ld'>last date {E(dt.date.fromisoformat(j['last']).strftime('%-d %b'))}</span></p></div>"
-        for i, j in enumerate(jobs[:3]))
+    """The app's own opening animation (logo, name, three features, then "Welcome to"), in Inter, plus a follow line."""
     c = ip.cfg()
     cta, sub = (("Download free on Google Play", "Link in bio") if c["app_live"]
                 else ("Follow @lateral_banker_prep", "Bank jobs · RBI updates · Daily quiz"))
-    n = len(jobs)
-    numline = f"{n} openings live now · checked against official notices" if n else "New openings every day"
     h = (Path(__file__).resolve().parent / "insta_outro.html").read_text()
-    return (h.replace("FONTURL", FONT).replace("JOBS", cards).replace("NUMLINE", E(numline))
-             .replace("CTATEXT", E(cta)).replace("SUBTEXT", E(sub)))
+    return (h.replace("FONTDIR", (ROOT / "insta/assets/fonts").as_uri()).replace("CTATEXT", E(cta)).replace("SUBTEXT", E(sub)))
+
+
+OUTRO_SECS = 4.6
 
 
 def make_outro(day, folder):
-    """3-second ending: the app on a phone loading today's live job openings, then the follow / download line."""
+    """Ending: the app's opening animation, then the follow / download line."""
     sub = Path(folder) / "outro"
     sub.mkdir(exist_ok=True)
-    asyncio.run(shoot_reel(outro_html(day), sub, secs=3))
+    asyncio.run(shoot_reel(outro_html(day), sub, secs=OUTRO_SECS))
     out = Path(folder) / "outro.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", f"{sub}/%04d.jpg",
                     "-i", str(ROOT / "insta/assets/outro-sting.m4a"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-t", "3", str(out)], check=True)
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-t", str(OUTRO_SECS), str(out)], check=True)
     return out
 
 
