@@ -23,15 +23,36 @@ API = "https://graph.facebook.com/v23.0"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 E = html.escape
 
-TAGS = {
-    "jobs": "#bankjobs #bankrecruitment #lateralentry #bankingjobs #bankofficer #specialistofficer #governmentjobs",
-    "rbi": "#rbi #rbiupdate #bankingnews #currentaffairs #jaiib #caiib #bankpromotion",
-    "quiz": "#bankingquiz #jaiib #caiib #bankpromotion #bankexam #bankingawareness #rbi",
-    "answer": "#bankingquiz #jaiib #caiib #bankpromotion #bankexam #bankingawareness",
-    "lastdate": "#bankjobs #lastdate #bankrecruitment #lateralentry #bankingjobs",
-    "weekly": "#bankjobs #weeklyroundup #bankrecruitment #lateralentry #bankingjobs #bankofficer",
-    "fact": "#bankingawareness #currentaffairs #jaiib #caiib #bankpromotion #rbi",
+TAGS = {  # big + niche tags that bank aspirants and bankers actually follow
+    "jobs": "#bankjobs #bankjobs2027 #bankrecruitment #lateralentry #specialistofficer #sbiso #ibpsso #bankofficer #banknaukri #sarkarinaukri #bankingjobs",
+    "rbi": "#rbi #rbiupdate #rbinews #bankingawareness #currentaffairs #jaiib #caiib #bankpromotion #bankers #indianbanking",
+    "quiz": "#bankingquiz #jaiib #caiib #jaiibexam #caiibexam #bankpromotion #sbipromotion #bankingawareness #bankexam #bankers",
+    "answer": "#bankingquiz #jaiib #caiib #bankpromotion #sbipromotion #bankingawareness #bankexam #bankers",
+    "lastdate": "#bankjobs #lastdate #bankrecruitment #lateralentry #specialistofficer #banknaukri #bankingjobs",
+    "weekly": "#bankjobs #bankjobs2027 #weeklyroundup #bankrecruitment #lateralentry #specialistofficer #banknaukri",
+    "fact": "#bankingawareness #currentaffairs #jaiib #caiib #bankpromotion #rbi #bankers #indianbanking",
 }
+
+HING = {  # one short Hinglish line in every caption
+    "jobs": "Bankers ke liye nayi vacancies 👆 Apne colleague ko zaroor bhejo.",
+    "rbi": "RBI ka aaj ka update 👆 Promotion aur JAIIB/CAIIB ke liye save kar lo.",
+    "quiz": "Aaj ka sawal 🧠 Comment mein apna answer likho, phir Reel mein reveal dekho!",
+    "answer": "Kitne logon ka answer sahi tha? Comment mein batao 👇",
+    "lastdate": "Last date paas hai ⏰ Abhi apply karo, baad mein mat chhodna.",
+    "weekly": "Is hafte ki saari bank vacancies ek jagah 👆 Save karo aur share karo.",
+    "fact": "Revision ke liye save kar lo 📌 Exam mein kaam aayega.",
+    "poster": "Nayi bank vacancy 🚨 Eligibility check karo aur banker dost ko bhejo.",
+    "reel": "Nayi bank vacancy 🚨 Eligibility check karo aur banker dost ko bhejo.",
+}
+
+
+def hing(cap, key):
+    line = HING.get(key)
+    if not line or line in cap:
+        return cap
+    head, sep, rest = cap.partition("\n\n")
+    return head + "\n\n" + line + (sep + rest if sep else "")
+
 
 
 def load(p, d):
@@ -263,6 +284,8 @@ def s_answer(day, st, label):
     qz = st.get("quiz") or {}
     qs = {q["id"]: q for q in load(ROOT / "data/questions.json", {}).get("questions", [])}
     q = qs.get(qz.get("id")) if qz.get("date") == day.isoformat() else None
+    if q and qz.get("reel"):
+        return s_fact(day, st, label)  # the quiz Reel already revealed the answer
     if q and qz.get("answered"):
         return None  # tonight's answer is already out
     if not q:
@@ -363,6 +386,7 @@ def render(slot):
             old.unlink()
     files = [OUT / f"{day.isoformat()}-{slot}{'-' + str(i + 1) if len(pages) > 1 else ''}.jpg" for i in range(len(pages))]
     asyncio.run(shoot(pages, files))
+    cap = hing(cap, "fact" if cap.startswith("Revision fact") else slot)
     PLAN.write_text(json.dumps({"slot": slot, "date": day.isoformat(), "caption": cap[:2150],
                                 "files": [str(f.relative_to(ROOT)) for f in files], "state": st}, ensure_ascii=False, indent=1))
     print(cap)
@@ -412,7 +436,10 @@ def publish(sha, dry=False):
     if dry:
         print("Dry run: token works, nothing posted.", *urls, sep="\n")
         return
-    if len(urls) == 1 and urls[0].endswith(".mp4"):
+    if plan.get("story"):
+        cid = call("POST", f"{ig}/media", media_type="STORIES", image_url=urls[0])["id"]
+        wait_ready(cid)
+    elif len(urls) == 1 and urls[0].endswith(".mp4"):
         cid = call("POST", f"{ig}/media", media_type="REELS", video_url=urls[0], caption=plan["caption"], share_to_feed="true")["id"]
         wait_ready(cid, 90)
     elif len(urls) == 1:
@@ -424,7 +451,7 @@ def publish(sha, dry=False):
         cid = call("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=plan["caption"])["id"]
     wait_ready(cid)
     mid = call("POST", f"{ig}/media_publish", creation_id=cid)["id"]
-    link = call("GET", mid, fields="permalink").get("permalink", "")
+    link = "" if plan.get("story") else call("GET", mid, fields="permalink").get("permalink", "")
     print("Published:", link)
     st = plan["state"]
     st.setdefault("log", []).append({"at": dt.datetime.now(IST).isoformat(timespec="minutes"),

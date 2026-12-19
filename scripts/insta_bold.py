@@ -274,7 +274,7 @@ def render(kind, job_id=None):
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
                             "-b:a", "192k", "-t", "15", "-movflags", "+faststart", str(f)], check=True)
     st["bold_done"][kind] = (st["bold_done"][kind] + [j["id"]])[-200:]
-    cap = caption(j, L, kind)
+    cap = ip.hing(caption(j, L, kind), kind)
     PLAN.write_text(json.dumps({"slot": kind, "date": day.isoformat(), "caption": cap[:2150],
                                 "files": [str(f.relative_to(ROOT))], "state": st}, ensure_ascii=False, indent=1))
     print(cap)
