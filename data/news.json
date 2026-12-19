@@ -1,6 +1,135 @@
 {
-"updated": "2026-12-19T09:10:06Z",
+"updated": "2026-12-19T15:03:20Z",
 "items": [
+{
+"t": "RBI governor flags need to reach people outside formal financial system",
+"u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlpCVDdaMVhIU3h1cHJCVmN2dWRRaDRGUW5ITXpBeHpVZ2VQRk9tWnBuc2VsbzhhbldHQ0FpOE1ZeVF3ZmhweERMMTNPa09pQW9QOVlFWnRyUzRJcHo1b2RmN0dCR25wTm5NaE1LckxEYWtQWkVYcDlfbDN1NDk5aEV2bXFpQXdMV2ZMNXQ4MjhZZWJCb0R1WEp2TWtBZjZzakQ5WS1OMFNFMjZCZ0ZFbGVmU0pCS3V2dE5jYTYyWnZfNThaWWhPU01WVjZieDZrLXo5Y9IB2gFBVV95cUxNLVpEZEZvVGVPOTNOaE8yZU56eTUzMXZ5U2g3XzF1MDBjb1FyYnNDZnBiWXI5T19OclVLRjAtc0xaVTRieWxjNVoyRWJaQktnUTNYcDVnLV9ibnhlUWhpczdpZzcyUER4cVVpTFg5RzQzcnQ3RjFJNWUtZjBUdzBhN1djUFlMdzhXZWFnSFVza2YxMjBxZ3MxMTVNVk1VZFpZcHotVkdGOEtXa0F3S3lhQV82bkpQcGVLWDVRS3JKV2lMdzV2N3p4R29iaGk4YjBEUmpCTENEbDFFZw?oc=5",
+"src": "Business Standard",
+"d": 1797690171000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "SBI’s ₹10,000 crore infrastructure bonds get AAA ratings from ICRA and CARE",
+"u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVVU3WC0waXlxbHVZN3dYRi1ONnJ0cXR5dzZQOWI4VlBYZmNoSFBkdTU5VnpKbGtvZ0VyYWRNWnFoLTI3T21FcjRaeHk1YWsyQUxzZHlmTFVsbi1OUWYydVVWNzR2aUZ4dzhvbXA2YnVTM0YtVzJRdXlZZmhZMWFfSURGSEFjM3ZaNkNpWHFWRXZPbEd1eW9jbFgyMktJam9VOWp2ajhjbTcwamJjamJnNGtBU053cm5rQkdDWXhfZi1YU1RiTEVRRE9OUUtuOG1ISjdaWlhyUlZoUQ?oc=5",
+"src": "BusinessLine",
+"d": 1797689238000,
+"cat": "Economy & others",
+"fs": 1797692592288
+},
+{
+"t": "RBI Governor Sanjay Malhotra pushes banks to bring more people into formal financial system",
+"u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQLUx5ekMxbGtlU0FNQUo0bVZJbWltTWRjOG52UzgxWEhOVlIwRUJJRUxzemZIOGx2cTdxdXdLZmN4WDBzZ2dmTDRST1J4Z2Z4Tkd4RkxqUmZhS0IteF9FM0l4eElheEhyVWV5bFJONm9MTnA2dTBNbHZ3SnNJYWU1TTRHOUdIUXJJczVkeHg1LUVFNzBKcDFBeEZDNjRoZHNXZFVNcXliUE12YzBybmlhRVlnMjRNNGozUGkzU0RTTEhCdXo5OEx1OHBHWkgzWm12amE4WXd2OHZpNkk4MUVkSWxmbEE3Y0FXWjFrY0xsY1lUVzU5b1lVUGRmaG1RajUzQnhLVDNhQ3B5d9IBjwJBVV95cUxPaWRHR0lBS0c5TG4yamkxUldKREEtUm42dExmLTVGMGdlM2xmVUQ2Nnp4ZjFWLU1BeFA3ckpoVF9KTHN3SnFTd2lYRTVSVDB6SmgxNlZiWEsxekhYMEdGc21tdElYc004RUw1a0ZGVnVvWXZYSEhSQnNPc05CSWZzMzRJT1VLNkh2YzVvQ2I1X2NENk5tMlI3cGNBSkJqU0JNN0d3OV94VVZCdjlVWVNFU1A4b3pZN0RLR1dFSGN6SGhFU1hXRXNrdFVQSjRlV3hUNGJNS2djWV85cjhSTEI4Y2JRZ0xyVkhVVWo4aXk1OVZYSml5TFZZMlVYczBVa2xRZncyMFcyd0xRX2JlVm9Z?oc=5",
+"src": "The Economic Times",
+"d": 1797688703000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "Finance Ministry sets 20% export credit growth target for public sector banks by March 2027",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQ0NBbUpBb1pPUUJieGFNZ25mX3V5NlNuUkFKNXI4UlhMdkhhVkNjVFZ2N0pkRDUxMl84LUVHSGlZQ1JkUk1fVmtVbU1DVUR5LWdqSXMwQXUtWG1xQjJNeUI0cjV6NTdJQXJtTnhyNF9qWjk5emZXakVwUllsVmJSUFBDR3JrN0VzRU12Qzh6b1hkbGp0Y2g4cjhyMVNaVURuRlI4Vk1IS25wcVFMV05JMUVJNWZSY3Bpc2VpSU9rY0t3TUx1eFRCYXNiT1FlUDA3LURTaHY5bWszRWxoU1VrZEZ3dW9EcXdTQ1dRS0ZNUGpYYkNFTDNFMEVrclhjdVVzNWhGXzdOOG3SAY4CQVVfeXFMTzZ3MVZ6eG1fekFPMlVpOVJ6QWdyQXpwNEtOZzRxZ0loLVFKWkZBRG5hZmtMakt6d3R1RzlkeWxRVUdhVUlCN281U3BDcG9laDAzM2I5QnlSU3RNU3dGS29lVmpJUi1xMVJzRzZkcERIX092d3VnX25YbUhvdXZFck04X0EwdlpTVllRWEVWYnF3UU1zSWZ0Q2FwXzJQX1ptbEZwXzRSaWpoWjBSeVdPeExxMDYzazVDNWVJWVI0YzEyY1FyakhxRXRKZ1d3MF8xRjlualAyOTJZWXo3ay1sOXZYaFl4VkJQSnNKUjV3N0ZOem0yQ1dpNjQ4d3pkUTJCdVowRG1KV3k4RkRiODZ3?oc=5",
+"src": "The Economic Times",
+"d": 1797686079000,
+"cat": "Govt & schemes",
+"fs": 1797692592288
+},
+{
+"t": "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population",
+"u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRmE1XzI5aV9HZ2RUNHBSdFhzTk0zaXUwakE0RWhUWmFuTVZ1OXAwUm9tLTEwLUVGWUFiY29pdTd2X0ZlZ3ZxUHpkenFQMXJVS0lrYXd1UjZFRWNKa2JQaGdqTkpfZFUtd1Y5M21lcUtJUVlCR2hvTHQ5SENjckZ1NTc2a0tLRTBFQU5qb3ktb0VwUnVfc1h4WHpIVmVIUWJ5dUZnZ1NsRV9JSDZ5S09OTk05RGhJWW1zeHpjTGFsdlI3VGdNR3BpREhuMzJCMGhBZ1JfbGhHS2RYbDF5NExnUHgtTURXQzjSAewBQVVfeXFMUHhsYkdYSURqR21JQWM5WWNKRWZSZ2hrT2RHcVhZNVdfTlRmZzdLNmFSVjRsYkNxTWQtS3VubHBuUnBlM0VjVlRudFUyblZSNDQyS19XUkNMaWNHcUhQc1lqN2hXVzhqVWw2OUZYMWljOXNDR3llUkQyYl9Jd1pEb1pDSEMzdmZIdjBjTGpRZXJfc0Y2cGVHcTMwUDk0M3p6OVpXWkFjODZmM1V2cUlfYXRvTGlabjhiZzQzV29IU05SQWNZa2kwOTJPR09QamhCOUdYaFhTRmNSb0NiUWptX1VUM2JPd3NOcXdocFQ?oc=5",
+"src": "Moneycontrol.com",
+"d": 1797683998000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "IRDAI slaps Rs 3-crore penalty on Bajaj General Insurance for regulatory violations",
+"u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUJIT1phc25qN1FidGg5Z1d3NEFtakNydkdPTWxST1RSZUpjYlhfcnROSGRvUkJ2RWpWWFY5RFhMOWNxMDhVXzk4Z0pmX19MSTA5QUppM1ExYnpyWUxGUU9pSlktTUpnVGVGcklWOFgyNmp6SUhmWGd1bHd6ZE5ZaERQeWMyV3lyOEE4MjlfV216emhSWEg5TF9uMmNLQVBaanlFdEJxam96SWNaNFAzUnFHLWxLRGt0TGt4bHBzRTYtVFJDMk5jcTRB?oc=5",
+"src": "The Indian Express",
+"d": 1797683892000,
+"cat": "Penalties & licences",
+"fs": 1797692592288
+},
+{
+"t": "171<sup>st</sup> Special SLBC Meeting for the State of Rajasthan",
+"u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+"src": "RBI press release",
+"d": 1797681300000,
+"cat": "RBI",
+"off": 1,
+"fs": 1797692592288
+},
+{
+"t": "RBI repo rate may peak below 6.5% if energy prices fall, says ICICI Bank",
+"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMFo5aUNzeWlHcDA4MHFKMi0zbVdldDliTlVzblB2UUIzMllURXluZHZqWGhNMWMxWS1zMkd4eGw0MzYwTW53bXJjem1KQ0pGYy05SjBuTXF5M25fMjJXSTRNZkRJaC0xZDJwejNaOHN2TFcwbDgwaEFZZnRIYjhSVEZHdnBTY3JDVmtESDB1amhrclQ1VzVMYlBEZ1Q4UTVmaEYxd244U2JJT3JNcGtmX1U5RUlvSUVqQTJVSXpiZVFfb0lQNGZmVFQzV3djSS00Tnc?oc=5",
+"src": "BusinessLine",
+"d": 1797676435000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "No RBI rate action likely before Budget 2027-28: Report",
+"u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2ppRTQ4a1VXRTFaanFISlQ5UjBvYXU0d2dpb002V0JUNUR5aHcxMDlpem40dm13ck8yY1MyZHlBWnlhVTd0Sm9RTVFITkI1MWVyVm16UnM2OWxvbVhVeEVuWVdZdG1Ubk1Zb2h2UXYyQXdFdmFpeG5hTmQyZEhRZ0xobjM0eFdZb0VJRUd1andkT1V5RVBCbGtxRFEtR1U5RF9ZU1FVNWJHbUhXbERzVnZQUloyaWpRUU0zd0dab3NxenVJZk42blVOTnhPZFV6MHdyeU1RQkp1ckNuUG1xTGJjcElYcXRBTDZjUmdfM1p0RFQ0aldxWElnWTBpM2ZKOHJIVk5IdDDSAY4CQVVfeXFMTzdORXllYmhPMTF4SUpzZU0zRzNsLXhGYk1kX21YSU0tV3RLMktvTXlQbThFS09uVDFYLTlvdVp3bi03V3ZjYUZmMDJLZzV4NWdfcHdWZE9PMTl2N20tbUxjVjdNZUVpVnVkMnRyejdJYWlyQkNIZ1g0bVAzaXFlZUt3MGowN1NGdDBOZkdhc3JlVE9MNjBmLXZKODY0OW9rQm8tdzBES1hmendlMzZTSGttY01hNWdySTVBZWRjaWlqNml1OTBFWkFiY29kUGhDbmhBeGtoR3ZGejM2Y1Rtc1FpZDNJbWFUU3REdVBmQmItUjFxQm5IQW5veTNjUzZiMGdwdFdrOEs4NTZlVlVR?oc=5",
+"src": "The Times of India",
+"d": 1797675600000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank",
+"u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSW80bjlid0hFWjk5QkZWcXpWZTd4S3hYUHJuQ1d1LVY1aTUxdEFISzV6YkNTRlBlZktmUjNneXhPM24yY1NKeEd2aWlQdWx4cGExaTRJYi1tWFhkcTFndWtCZFFCOVhxNkQtbXdlY3BmTGRnSm5OSkdUa0VLbTBwNTgwUHNNeFhud0stRnpvM25OanE4MDBlWTYwRDR4UXYycGNTLWNMS1piSFpZeEVaTWlnVWNJX3RVZjl1T2pTdi1FUW42S0lRdmMzVHA0aG15b2dGWXU0THZsSExrSkJKNGx0aw?oc=5",
+"src": "ANI News",
+"d": 1797674520000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "Latest FD rates after RBI rate hike: Earn up to 8.25% interest | Public, private banks, SFB fixed deposit rates compared",
+"u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRlVEUXRpSElOejFzOW43WTZoX09LME1tZ3pISVhZam9qS1kyM0syWktlSUJKWTNEbW43QUN4NmVZWVQwT0ttNGFNOW1LeUR3QUR6c09qcTZZOGlpZmhxOXpWVGxtRzRfWnBnM3FQaWowdFVOY0ZEX2dXcEtjSnBUemtYWTZibV9sSkgtQW55Ry1ZaTltYVlfOGJ5SnltQ2RtR3FEcDV0MjZBVldJZkJ4U05GdjFBZC04WXZpUV9fcUgzT3l4Z3lfM3RtUDc4QkE4MHplYzhGSm5XeWhsUEEwM1Z1OEFubDBxTkFLNlROLWE1YU90TTBmeFpVTTIxT1h1YmhoTmJNb0VyX2tYd2w40gGUAkFVX3lxTE5HNk9QWkRnakNOV200RVl4b0pzaW9ueWxGMDQtdHFkbFRDN3NyUkdsSDBsZTZtejE3aVR3ZXRGWVdmeDRnQ05QeUQwVS1GQ0g3QVNmZFk1STd5dHhZdE80U2d1S3pKdE1xV2MzcVRYeG5VczhNdjREcGFrSW5sdzBLTUo3WmZvUlg0Z1NEQzJ2MWpaQ1dXZEhqcGRQT2VLZG1uOEJISFVpcVpMaGZBSFBQT1B2QmlTUDF6SWxJMFlZSTMycEdZUWVieHNBREFhWE42WFRQUUl5TEs3UWRWemc3Q3BPSzh4SmotVnZaR19tQXd3OHVJckQxZVZVVG82dkJCcnhVYWJyb2xUTnAxZU1XbmEyag?oc=5",
+"src": "Livemint",
+"d": 1797674509000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSWh2c2E1U3N5ZXpfc3VIUVhyNkxZRC0za1RXSGw3YnBIZWpwbTllTndac3NWN0FiQ1g4X2lUc2RhVG56RGZHR0owaksxLVZlaF9GYkw1ejl6YUtlVXN4ak5PSUlyd3pmN0RGZUNmYWJzblFxZllSX3AzcUU5SDc4SUhWUW5jV29JLV9UbnJwODYzY0tFRUhjZ19sNUp2c1BnZ211WXZtU0tmenNVbXF4WTlkdVAtNkpwZXFKM29VeUlEb2lUUlVwTGVTeVRTSW9adFRiY2Jtdmk3UjBCLUdrcWdsVG1yYU9HSndZUzQ3eXdfZjdlaEpxOGJtVW3SAYMCQVVfeXFMUHFBcUE5ZWdUbFpzY2pCRjVfQjhPUm1iaGRTVWU2MG5TWFFOYXhFVFdSa0djTGxyTkx1TmUyNE0wN1Jwb3dnXzBOSTZHWW5MMmJ1N0llSkN4LUx6TjdWYXlEZ243UnBxeHhUNk1TRzZFcFQ3X2pfY0FFdDQzbFBoQ3B4UGJmUkpaOW9jVTNTb3d0Vy1id1VGZ2tmWHktcXFzbnBYV05UZ3doX1QxYk1nd0swVWZETVp6ZkJQQ1QwLW9nd1RvMkJNSi1ZZmVrT1h3dHp4Tjg1QTItTGttdEJCYkwyUVJiY2hwQWVtR25PdEU2R2FuQ25TYVNGdjRFZ181M19fNA?oc=5",
+"src": "The Hindu",
+"d": 1797673803000,
+"cat": "RBI",
+"fs": 1797692592288
+},
+{
+"t": "The Strongest El Nino In 76 Years Is Coming. Why SBI Research Is Warning Of Rs 1.2 Lakh Crore Hit",
+"u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXJ2bkN6ak83S09OYTVpNGUxcjNueTdXenZfdXpTaE9qdnljNm5MeWNXSE53UFlIcGlvX1pfNDQ0SkpWOGZubURDTmxUbUdqMG4tTmxQVzhNNU05Tmp2MldoQ1BvOWFDVUwtYThTcjVnRjlhWlhITC1sbkJUZ1kwUk9Ebnk0S0tHeFE1eFFHQ0VwTUsxYzNBR2diU1RtTWUtSE9GdHhqMEhZSUhTQXcwNGJCbDV2VEstWGs2am5TcDhMVDNRc1ZUUzgzdXdmRjhRaXZLbjJlMNIB3wFBVV95cUxQMTBROUFkOVg0NGRZejV3RE5yLTRCNWpmMTgtSTh3ek1QMk0tV09BMEJoMnI2MjcyUm1IeFpOaXUtV1R4ZG43b25CZy1tNWJmVXJuSXEyc294elZXMlJQbWRaX2NWYkJmSEt2S0k2VTh3R05HWExEQzVRcDBWNnBLNWZQcDNmS0tmME1mNnkwUzRDNzhTVDJoN3U5WVg2eXY5cHZoSEkzWkFTNk9XYzFJRllqRWdWSkdXc0JfMUJMcVhvS3pxcnBfUTl4SXVHM2QxVHVPNTF3SjlOMVp2c1M4?oc=5",
+"src": "NDTV Profit",
+"d": 1797673651000,
+"cat": "Economy & others",
+"fs": 1797692592288
+},
+{
+"t": "SBI Hyderabad Circle clinches All India inter-circle basketball title with 60-48 win over Delhi",
+"u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZEg1TWNrVHFiTGxDRnY2a0VIaUNZcjFRbkItcG8yNUJ4UlUyblVMdllaQ2dueDZDaVdZa3NLLTRpU3JwU3JzZVZLWVhkaXBaZnVtLVZ6UWVxbHRzbUVFQlZxSDhzT2JfR1dPM012OHN1bFR1Rjl6bEItWVM1YWUzbEhwcnhvN2JlWGJDVlFWSlJfSU1JQlpSUnpJS3ZrX290Z1JhMFpnX19ZX1hvUmFBRnVCU05CUWxMcVRQMThJYw?oc=5",
+"src": "Telangana Today",
+"d": 1797673029000,
+"cat": "Economy & others",
+"fs": 1797692592288
+},
+{
+"t": "Saurabh Mukherjea-led Marcellus Mutual Fund files draft document with Sebi for its first fund, a flexi cap",
+"u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPdFVQVXhNd2xGSkFPRzhXRFhfejg5czVLRlJnTy1qdVN1UjFpdldTVG93dlV3d0gxSmpoc21qRFI4YWNOdDVMQjdTTkd6Mlo1Z185dHctaFJhQWtuaGVIRGpoUlhVenF0aW8yMVNzMHJnQzNUdGZjOVFXa1E0MnUtWFZFTTJuVG9VQmdvVzhrVG0wZW0wcUt2ZHZicVZzYXdKVFdMbnNIWWYzZmNGa3I0T25BZld3Qml1QzF3cHhYaVZ1WlJTWDVKWDh3ZXlyYS15NTVRVzdzUEIxSm5FbWp1OHFMOE4wRHp1czgtVUFmVkJGM2lkWkJVWk5nenFQWlVkYS1wWVBB0gGLAkFVX3lxTFBLR2N0WUJKcGxUOVJqVlgtMlZocHRLSU40R0d3bmY1X3ZmN2h3NWRteElmYWl0TkNmRU5kdk4zeUhkZjJJdUZYdGhHVUFKd0FYem1zLVozM3ZJT0Y2bFI2Q2FFY1B2NmpReWNvZ1d3cTRubk5WOWtydjJZNkU5RV9hMVB4TW9GMVd3anAyZWp6NkY4aDhDUHM2ckN1WV9HUy1pWXotU2twLWlfeWNFYk9OdGtNX0lLVUlFMXNMTFN2ZmhqemFhczUwRVk3WmJSeUdjT2NKSDJKQVVrNlpWNWN3c24wbUZVR2pxZTlaRktHaDFCVnZhNXFpUHBxTk1qRUhzNk1ya2tzNlctSQ?oc=5",
+"src": "The Economic Times",
+"d": 1797671562000,
+"cat": "Regulators & DFIs",
+"fs": 1797692592288
+},
+{
+"t": "Buy, Sell Or Hold: Tata Motors, LIC, SBI, Cipla, Swiggy, NTPC—Ask Profit",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQanpFTUFLbHVyTG5GQ1pHQnVKZ3Zqb191OUF4dS1YWVYwREZ0ZHlBWTJRNjZ3WXZYbU13WGVWRHV0ZUhna1U0WWRYdWpFQjVyTm1XY2RsV0ZkTkh2eEZ0dU96am9GazlySUQ1VER0MmlfeXNHM0NfNUFvWVcxWmM3aVljdC1JSENFaHhmSWNNWXFCQmw5bXR2Qjc4a1lXMnhGOENvVV9nUzVkdEnSAbMBQVVfeXFMTXZlTVpBTDRYUko0dVZqcGFua2hwX0VmY1hlZHhKMkNtazRGRVh3Q251UWlZQWZMdVBqWk52QzlBRUJJdXZvdEVYZTFsUjBnSGVGcHZmMGZzYlJ5NU5Rb05BQlZHRUJYZnNPU0dhWFFneTRhMGhQcW5QYWlCTlJoT2ZmQ2l3UFdyUGc3UUpKU2N1TnhqaGZDN0JVYVB6MUI1d0dYVDFKSzlPMy00SXhkR3dkX0U?oc=5",
+"src": "NDTV Profit",
+"d": 1797670452000,
+"cat": "Economy & others",
+"fs": 1797692592288
+},
 {
 "t": "SBI warns customers against fake reward points messages carrying malicious APK links: What you should know",
 "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOazVqdTUwVHMzRHZhUnVrMnk1cks2TUJsU2ZEX1dLQjJPSjNpeU5TejNwZEh1V1kwU3VsTC16VjRpak02OHl1WU84dWs1NnNiNENJWE5WZmlFUTZXcXlSYmVuSmJVRTVIRDZ2bnl2dDF1OVJEWXJZVGZXOFgwOVNMaVhpSDJlSFdCNkUtTmNBUzcwRlhteDdhbXZOUzlhRFhlcEFvSkJHRkR1Q2VZM0pYNm94SmI1RW1wdmZNNWNiWURJVHdvbFNkWU5zaktCWlRRZ0Y3T01RU1JaalNXU19VTmQ4UkprbjFNV2RBVjJHUEZhc1VmdThOVm9WTmVnQkQwLWdR0gGIAkFVX3lxTE9DSHhKX1VvWWJqMjY0YVVOSEVvbjdIOGY1bFZYV3QtcUh4RzhXUFNVOHZPOFFISGN1STZJUDUwUzlBS0U5d3dBRVNwOGE0b3RQLWFiQ2JfUzlEN1BTR2FSVUF2X0xFY1lFaDlVNzRjX0VSM1E5bzJqQXdTWFNtaVlXa2JHc0dXUDVfVHlfZWVYY0hkTFRNSXZLWFYzd1BJYW9ZQmQySEttUEdvMGZndlBqYlpTdlM0UURnRThrSTdHektyNC05Y1pmYnQzbTZFT1plU1p3ek14OHlKWVVqeEZDWC1GMFVZSl9ackJCLW1rSHpQNVdaNF9sUXVTQmhTdjJ3TzFqVDN2cQ?oc=5",
@@ -8,6 +137,14 @@
 "d": 1797668823000,
 "cat": "Economy & others",
 "fs": 1797671397422
+},
+{
+"t": "SBI Pays These Interest Rates On Fixed Deposits",
+"u": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxQVnl5WjZYVjZKQ2xkMC01UHM2aThCTFpmanM0MGZkNVR1U3VQNjQtaV8yek42RXZLdWpiWldwQ2k3Vzc5dVZWLVp4R2R5Q0JLWTVKMzZUWm9TRGRaQV9hbmNneGNPQWgybGFabGJoRVNxMGcydzlwVHNLdnhUYmwyZWgyMkVUTHZidmpnQldFeUE3NWdveWpXVlpiYUZONm5fdG0tRWF5UFlTaERRVmVJV1I3bHlxQ05zbzlwWV9LUWdwcXdSQVpuUS1wQk1EaVpWVjcwVXdSUlpsTTNUenNKWHp2OGJ5VHhtTUNfRXZmOTI0SEZnaXN1Y05MMXhuSXZGUUxrS1ZVMl9IeUlKcHByWmllTDUxNm1JVktldFV6RjVySlJkdW9Qd3RKOThJandIZV9qNHhSbTlhRUk5STRIVVhELWxyZDMtaDVydmcwZkczQ0pYRUI1VFEyRkxMclRCVElpUUFsVHhuQUg0RV93MmN4ZTdrbkp0VDVpNTRWVUFBbFUxVDFzUkxkcXhuSGVUQmk4d2xPU3BINWROTVptZXZfVXhxZ0F5NlZ4UGdRaVd4eGhhLUNtWGl6em5FTklfeVZYcl9Gcm4xdmhBNURDUlRTSjJqRVpjNkRDU2U4b2lJWVpoVzVZc08xMnU5Y21iSGYtYUxSSG9NUUo3eXpmV3NsUFZVYnhRQzZ4MjZoWVZsbWxWc19sWXZqNUJ1T19VUXBtRnVta2pDS2VaZVF0V3ZNTmNCQ3lubDNIdnZ2WnlOeFYxZVZMNlZRT0xWYjhWTUp0MlNSbThpM0tIYkFDdmpHemNoa2JFVlpQVHEzQ0JNMnFyWjY2NHkxcFNGRkhidVc1dnZzOEF0ZDA?oc=5",
+"src": "NDTV Profit",
+"d": 1797668485000,
+"cat": "Economy & others",
+"fs": 1797692592288
 },
 {
 "t": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
@@ -160,6 +297,14 @@
 "d": 1797628119000,
 "cat": "RBI",
 "fs": 1797644060948
+},
+{
+"t": "SBI Research Expects RBI Rate Pause Until Budget 2027",
+"u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFp6blp1TldzQjJWQnNxaFpKMHpLV2RPMDNIZDZtbGF4SXppNnpoZWdjYUVlVFRVQzlJQnpKZHpaMVNXb1hVUHhNSm5BOVdnWjhFck9fcG54TnViYkJ3UEpGYWNTZ3lqRS1PZE5JVDFUUlhvWWk4QzdLMUc4bFdZcFRpemh5c21ZczlNblV5NWZxbnhOSVkxX3ZmdTlrLW1hUGhJckJEcHltS1A4b2Fn?oc=5",
+"src": "BW Businessworld",
+"d": 1797625805000,
+"cat": "RBI",
+"fs": 1797692592288
 },
 {
 "t": "Budget 2012: Finance Minister allocates Rs 10,000 crore to NABARD",
@@ -6273,151 +6418,6 @@
 "d": 1796897400000,
 "cat": "RBI",
 "off": 1,
-"fs": 1796898409770
-},
-{
-"t": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnhIOEJPeTNHTHFoZ2FqYmROVC01ZE5lMnBMRV8xQzZCX2JzU2VjZ3hvMkxVRjNzQ3hNX3YxNDItNkprTGRIeHl0WUJCS3htVGlnaEVYc3p1Szc3QjZNRUVRb3k3QUpIdDRUWjdYOHZVMkNkUGdoa0VTT1p0YTdPSVNYd2NjWkxXYlFUaTREQXBjUEZiaUZGOU9YSWNFOHVHaEpfaVJPNUMxSXM?oc=5",
-"src": "Reuters",
-"d": 1796897111000,
-"cat": "RBI",
-"fs": 1796955663674
-},
-{
-"t": "RBI’s USD-INR Swap Facility Sparks Unprecedented Forex Inflows, Banks Raise USD 73 Billion in 11 weeks",
-"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTzY0NlVINGVMV1hHLWFCOU5WdHFfVHYwa0NTZU9zdkxvT292LS1wV2RLZWZDanQ4alhWbmFkYmVzblJLUThxbzRKMHdDNUY3eW5rLUI5eDJmYW9fNXZHTnNuV3I5eDJTZ1FOZVU5bGE4SDFsZTRyVnI0bVVvNzZNbVBNSGdLdHkySDBYNXAxNTYwZksxZUl4bGVEWnFWYVhhR0ozUHhXc1J5UjNKa3l2QjhxZDVoM0hiUjI1eksycU5BYV94?oc=5",
-"src": "DD News",
-"d": 1796896851000,
-"cat": "RBI",
-"fs": 1796955663674
-},
-{
-"t": "IMF Lifts India’s Growth Forecast to 7%, US-Russia Diesel Deal Rattles Europe, and Japan Tops India’s FDI Charts",
-"u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNaC0xNlo1Sk1nOEJtUW50eTFUNy0yeXVIYTRrSXRudFAyNjRfNnNaRVl2QloxczlhbXhreThfLTg3elRFdjNfeWZLYTJ6U2N6eUVGMlVnc3JGMzJkSHJNd3k5dUYwang4eUNNU3U2UFRNWjgyYlYyVUxMV2swOWRPMGc1Wi0ydVZDb3o4anVFUWZSZFZ4eFBUTDgtZC1JWXZobmpBMi1rVGd6VGJmbUJhOVRMWnZUR1dRQ0JiX1hUbUQwUHFfSVI1djVVLThiVE4wSnNKYkRfdDliR3ZfWmhoX01Yc3hJcGlTSWpCS0pCRTdoWGo2ZUUwbGl5VENLcGp5QXRoaVB5Z0xuMENfV2w1dzI4NVctWWFhNEZIY29Ob3FJdTVHVks4WU52MV9UOXlRNmNsMDBjMFBTNVJH?oc=5",
-"src": "DD News",
-"d": 1796896792000,
-"cat": "Reports & data",
-"fs": 1797042117151
-},
-{
-"t": "7 banks hike FD rates: General investors get up to 7.50%, seniors 7.75%",
-"u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWE1mQVJuVmVtWk4takdLZ0RPU3U2cDJqdDluX2lqcUthOTdINlcxOWx4eVJVNjVqTnI0THZxUFlqS0Jsalc0Zk5Rd1ZUNmVtcXpqaDZYZWhtMU9UQ2tGNm1paHFNNE1GbmRFWF9rWkJfeXZGVUZQSmRJdEF5c2ZFZENlVTRWcEMtNVJnY1BEX1JQWlFydi0wdktOX25fYUNWMHBYS3JUdnN4SlRRc3BaYVh5bFY1aWU4cTduRktZZXZzSk9HSXhPdml3S0xodjhzVzJHZFhKWHhCWlh0djNz0gHkAUFVX3lxTFBCNFlrWENmRHRSRXNBblpoZ25OMmNQMkl1QWhiX0JxUGpxdjRmaHFpQ1ZudVlWQUtGSFpiNDJRc3dsa1pYdzJ0UE9YdGhTVE1Kd3RFQUZlS1duYlJKYlBqNkF0YVNIenlvYVBhZU9tb3JteFVCckhMZHVhejI2ck0xUVk4aFlsUlBtOHk5ZG8wZ0tPOExXSGhoNE15UmU4SmFKcWJ3U1NXR0xSM3YxU0ZncG94cm9OeUpjRlZZdEF4c01CNDRSNEpJd1NfZVRGOEJSN3dOX2JRUTV2dDAxNDNTYnBZMw?oc=5",
-"src": "Business Standard",
-"d": 1796896481000,
-"cat": "Economy & others",
-"fs": 1796898409770
-},
-{
-"t": "RBI Signals Calibrated Tightening as World Bank Lifts India’s Growth Outlook to 7.1%",
-"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHpRY3prcExzQzFldFlDZkl0azJheVFJcHlDQ1JCdTJidzVPZE51NnlVaU1ab2UzVmlYb3N1MHdOVkxXcTdTeWVOd1ZEYnFicjNoRm9HTzZkVjdieEhmdnVZc3Vuak4tMHh4VkVJd3Vhd080NllrTkRQU3Y0eGtRdXFFTFUzTHhBTU5ORFVKSEFkUHJaNjFYNDFtZlZtYWR0eEhNdFpHS2RJNXVx?oc=5",
-"src": "DD News",
-"d": 1796896339000,
-"cat": "RBI",
-"fs": 1796984144388
-},
-{
-"t": "UPI: From a digital payment platform to an engine of India’s digital transformation",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnlJRC1yZ0FadmVOUFN5TFpydjhBX0RyYkpXRmVTSml4N0xBd0hSNDZaSFNJOFBseGFGVUY2ZTJmOGtKWHFoaDIxbENrQVllQUd3aEs3U01MSk9KZ1hhOU1UQXAzNE5zTUhzSFl6SE80UUt2M1dZV2R6WVBXaXRUajRGYWpta0NHUVFzR2JCQnByU05ESThDY0FlWExnREphcm9EeEd3Yks0Rms?oc=5",
-"src": "DD News",
-"d": 1796896201000,
-"cat": "Digital & payments",
-"fs": 1796955663674
-},
-{
-"t": "BRICS WBA chair highlights UPI-modelled digital public infrastructure paper, calls India’s presidency “phenomenal”",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTFZBeTg4MHQySG9TbUZpWE5hbU0zTHplTm40cFNGNU9DcmFhaUozM0JCRXpEb09hTV85Z1Y2a2hHdWJmMXRFM3ZhZUlJU2dCRGF2NlhiUy1jVGU3clN6Nk55TDhhNGk2ZnF4WDQ5cmFHN21aUmU5ZWJlSFBPYUtBWWRMalhmeVJZaHQ0d2NzQ1RyRnREOTJpdzd3Qm9KeFIyUW1jTVJVbVdpckNVZEx1eXlDZklGaklkMzREeEVvSkhsRHJpMGdVQWJPWGZOR005Z0E?oc=5",
-"src": "DD News",
-"d": 1796895944000,
-"cat": "Digital & payments",
-"fs": 1797069347066
-},
-{
-"t": "Global industry bodies back Sebi's plan to scrap FPI disclosure framework",
-"u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYWdJVEgyalcwMjdqM2pCQVFWZHNYN0tFZjdyLXRyaUdIcThLLTBybjdlYkQzTW8xR2hBQTVfY3ZjSm1WRE1Wa1NfejhBajFXOEdLRm03T1pOOXBSUVRBbVM4blRuc2c1V1hOaTlnblhuYWl5ZkQ0d1VoUjRPR0pqS01USE80X29hSHhfYjB0d1NEcmhlOG1IRFBXRHJVV0lJWWUxZ3hhVWp3YU90aVYtd1NuVFY4THlsOE9WdHBVbVo5LXFTbkRJZGxCaVpqU0hKS1ZuWC1XalhhbjVpSU9kdtIB5gFBVV95cUxPZ0R5cl9MNHdEYWZya0I5ellTcHJnSDBnQ2taNEptaUR2R09UQVpkWFlvY0htZkVocl9WT096WWtTRnJqTFc1dzJPQjRRNndlOHpVWk4zZHpaODRUcnNuMm1xMmt5eHpra0FZOHVwZ0lTcjY4dHdYcHlNTmlOSENrOUh3YXRqekp3RlVuZk5oOEhsaks2MVdYWFRqV2VKYmFJMG1wNW5kWUJkQWw1Y0VOVjJNVE1hZGFVT1pKR1BmdVJmdXZRTm1ueGlWeXd5UExmR09oR3dpMzVGWWhhY29BMVdtaU90UQ?oc=5",
-"src": "Business Standard",
-"d": 1796895641000,
-"cat": "Regulators & DFIs",
-"fs": 1796898409770
-},
-{
-"t": "Alteration in the name of “JSC VTB Bank” to “VTB Bank (Public Joint-Stock Company)” in the Second Schedule to the Reserve Bank of India Act, 1934",
-"u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64169",
-"src": "RBI press release",
-"d": 1796895600000,
-"cat": "RBI",
-"off": 1,
-"fs": 1796898409770
-},
-{
-"t": "No Bank SMS For Payments Below Rs 500: What Changes From 2027",
-"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGl3Q2RxeExqU0czVHFqa3MtVm9ucGxTZHBlUVkweGdUVFgxWC1jSDZRUFNkNVhTM0dqMlVfenMtZ0xIV2pWWjh5bnhoMmJST2szUEdyczNmWFRLaGhxQTFvYXdhVjdFR2l6UnJwTkFXWVQ0cUZwT0pJS3gtbE1kN2hlSE5EYlRPY09KRWQ0UzRnUzJrM3RiZ3lNNk5WTUNMZE5XWmpsd2g1eldOMVpoMml30gG6AUFVX3lxTE9TbG1UdjVuZVFoYTlBNVo0V2o4cF83YlYyd2V3TGlwSTlCeDBVOEp4QzAtelZ1VVN0WnNxQ21sMWFBQk5Vb3ZHODhvemdOV0dtQ2hmWVdPNGlFdGRKNmpBS1MtRmVIUkl3RHI5QnlzTVNXV2laejgzaktNckhZNEV1Tll5ZExOb05aRTQ4R01iODBkRWJtcWZmS0ZSdVJkeVBYVmdhd1FGOXdwcE5lQ3cxV3NvVC1JSTBDUQ?oc=5",
-"src": "NDTV",
-"d": 1796894967000,
-"cat": "Digital & payments",
-"fs": 1796984144388
-},
-{
-"t": "IndusInd Bank probe: SAT rejects Arun Khurana’s demand for 1.7 TB email dump from SEBI",
-"u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbV9jcmhXZUlGUHZ3S0ZEMkRVV2JWMFkzVDVKS0UyWkZVdVUtN2RDd1pEMzZyZnJWcFAzS2tvVGpuVjA2OFZtUlZfdE94T3FKTGJzQTd0aHRVeWJzYk5nRG9aMDNpSHl4aVZ4dmFaZjFoQjh1RzJZS19TTmRUMXNnS2xvT0F2VDNZbmhYcUpaRUtaSkI3d0N2MHI2Qkh3akFMMHFmdzZzRUFicWowY2tZRWc3UjVjTXNFem1OMG4wMXdLanlrdUtDWU5aZkxjdDRwRktGdF9MU2Jmcm1RUDBlWm1MYV_SAeoBQVVfeXFMUFFtMFZyalNNdjlWekFrMTRINWQydkRVMlNHSGM0dFdQNFBiemkxOFVBV2djazZEWnEyY2FKUnRjSkhaNnRLRFozTnpsU2o0ekdPcUxrLUoyX2FYX19zV19lLVBUaml3LUNuVXpEQXNIdllYODh4RGlhcDV5Z19ZOGZpNENMS1h3VlRUalQxbUhoQVVucm5vV19LcWY4Q1lOYXczYjB2MHpZbGdxeGVKX1QzWnV0V1pFTWtJS0x1Z1hpMHcxT3dKRnVTS29DLUE1UlhiNTJMODBuVU5ZTnpMMTZ5ZnVIOGZDaG1B?oc=5",
-"src": "Moneycontrol.com",
-"d": 1796893052000,
-"cat": "Regulators & DFIs",
-"fs": 1796898409770
-},
-{
-"t": "RBI reforms may boost bond market liquidity, but smaller NBFCs face competition: Industry leaders",
-"u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQazFJa3k4YkQ2Z2NQNzdCcnBNMUJYY1kybUZDZ2tTYkhXQU1CeFI1eWY5LUtlQ0NwN01xdzZEZTR3dFpvRTN4a1VVV3JXbHlQN1Rpb2dQajczUWxtTU1sSGZwYkNET3o0SzIwWThDMHdfVlhQSlBaOUNFRmNkU2FNTnpFc1FqWmswZTUwTkFxWUF2cHAzV2x0RldVWGxlOVBhNFBYSGlTUnVYbjZvVTNuV1dqR2lTRUE5TFgxQkE3bGvSAcYBQVVfeXFMUF9FSlhYeVg3c0h1VXFTT3dSdHFsQ1VfSG12SGNZTHNEV1gxRXo2UFhaWWFTNkhMLXRMa1FUdGxQdWM5UkZHTjNGUTJMWU5QRzBQbVpnS3Zfdl9EaFVCdDJSQTBLeHBoUUlaQU5yaXhldVJmYXo5dHpRLTZsdmtsQ3NBMkY2MVl2OVZhU1QzWmFfZ2pfMDB4SlJNczdsMlhKQWFLeEZqZGtSZUlqZUlDZnlSYTR4Mi12c2t6WE9NbFlxVmlOYWx3?oc=5",
-"src": "CNBC TV18",
-"d": 1796892638000,
-"cat": "RBI",
-"fs": 1796898409770
-},
-{
-"t": "SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers",
-"u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVFVGel9zNl96c01JQVc4a2ZvdHFwNmljSFMwbUJpdjcwcFh1TTFpMWtGY1BqUDRoYnVzaGo3NE1kRTB3VW5wS2xoaURVejZic0hiVi1DN3dlU0tHSExiUXQ5MXpuc0ZVYnRsMm9nd2dwTFd1RV9KeFYwQWtmUFdNdm43aFY3MzJhUmlLeU9PVVB1a3RqN0VzZGhUZFYwVFRZRDhfOWlVaUZNRGUwSDJtd1RhVUhwOVc2b2J3LWRSLTg4c09lSzhFR3JWakFwT2EzanV3N3ZXT01XTmlaZ2x2TDdHNDZKVV9USGN1VWc2VDZzeVo2S09tV0Z30gH_AUFVX3lxTE5nVDRGSmZQSGlvQ29OelZxdG9mTURkOTcwLWlrQk1BZjFzLXE2SWhsY2hNazhsQUZHM1pxdVotTlB5dkNyOHNxa0tCeE1UOE5FR2pOZkFZdlVaVE9DNER0WUVMaTBsaXNWb3pGUDlpZFkzUWRKNHVFQ3dwcEU2U1AyNHdOcV9kYTg3bmFsMV9YTWROQ3R6X185Qm5uQTlPcGtnRjFJby0yTGtmdXp3dnpadERiSHlOZnJsZmZtMHVESEF2M1JEbkNyOTdDaVQyRkVoMXowNnpWd3BIRmIwZ3UwZXlkYmdRV1NwNGdENC1JTWdkckxuZW9rRndCdVJ3QQ?oc=5",
-"src": "India Today",
-"d": 1796892460000,
-"cat": "Economy & others",
-"fs": 1796898409770
-},
-{
-"t": "SBI to levy up to ₹1,200 annual fee on select RuPay debit cards; check who is affected",
-"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUpZNkhvWkFCbTUwOFd0YnQwUnV1WUY3SVJNNWcxQ282RGo2ZU56Q1dMbkVUbUxuYTB6MmIzZG1aeEpLYVNwYWVtLVpKTEp4VmtTaWpmd2U5ck5wZWUwU2N4X0Q5Nm5FckFEbHAwOTVJYjBGM3RIZHBLVFpYYW0tV1MwZXZTXzBES3dUYzFvLU1FdDYzRDBhS2xPcWVkeFdmd3VrdjE0aHVtMEZBU3VuelJkRUdYYzY5TEdNZERB0gHDAUFVX3lxTE1Pc05sdXN1c01kTFlnVXJlNFdNNXBMRjJDb2Z1dHk1Ul80Vmd5MldEQ2hrNm5XdHU2RkVacEw4VlBWR3Q2WXF0YmdMQmN3WUdIOTF1SFBqMFJCcU9JMUNIcFczMEQ5LVk1V2RsSEtXdGlUZjFRT00zUTJ3WDB3NHR6TGVIOVgzZnlRRndfZUNhd1Jjb2ljMDlYR0hnMWtaZGotSjRFNi1QUi05SkUxcEdDM2lYcGlRcFkzM1dhYkFzME1hdw?oc=5",
-"src": "CNBC TV18",
-"d": 1796892451000,
-"cat": "Digital & payments",
-"fs": 1796898409770
-},
-{
-"t": "UPI payments making you overspend? 5 ways to track expenses and control impulsive purchases",
-"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMVRTMTRvcXJxZ1MtU0FmaWgxWjJ5TXBuVGZJYms5SnJ3MkpCbFFtR0ozd1BCMFRTdHg3eHhub09abW5iOWFEYkRrYS1UR29FX2FpNG43c25uQXpibnpoYnlsQjQ1WkFmS0ppVm55Ry1wMzJaMy05c29wdzdrN2tTY0E3bWhwWkVPWmVrM1NxbHdSb1BBZHJWT1FDZHJfcEJicHlRV3VnaXpEdDJhQ3lYZlI5NG9JQmswb3RYZFpTTG9MNkxBRWphWThMaFUwUk5BVnNIajA1TnI4MDNwMDJpZTYtLUVNRVBrdnBzcVlB0gHzAUFVX3lxTE56TmxiU1VObjJPa2FqVWVXMlllV2toUkdsWktrdWs2azcyVFFDNkdsamNtWVBwckVOOHVFdHdENEtwT3B1NmJLNjhHWXk3cWI4OGZITVBEOFBVSGVqOFB5cExPYUszbVRjQVp3WnRLWEl6YXNtQXNYWWlQWFoxN0pOWFBtZkowQmw3ajFvTzJ1VVg5UVEwdFJRWWt4T1MyVlFSU3VlT2JqZkNkX2RqemlLMjhTRkVXRjZXby1qUUVDcEtXUU5jVGl0UFoxMTRpT0xvVUZuZDQyUEJLclBmTS1hcnZpOW42WkMwdDhlcHZNemlTbw?oc=5",
-"src": "The Economic Times",
-"d": 1796892148000,
-"cat": "Digital & payments",
-"fs": 1796898409770
-},
-{
-"t": "RBI panel urges banks, fintechs to go quantum-safe by 2029, but survey shows 56% have not begun shift",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRTVIczZodzhFQmpSOHFQNE9zMWZaN3JNa04wbVRFMElTNTJjTnQ3VkR1c1l3YWtEZUNZUnduc1VWX2xzcDN2Q0ppVWt0QndRcTVQR2toTG9GdVdwV1NuRnBnTXJKOTBfTWFmN0c0TGQ2QkRESllKODdTSDlka0swQmRPWnh0cU9fdEtrU2dBV3FxRng5ck1SVzlTTDBQdDJHT0F5WEZoRnBkSmFsNXRFcFlHeG44TTU5amRybTdRbi1uVlNsNjdDNE9DUjPSAdIBQVVfeXFMUDUyTWFOZEQ0SGVsOHY5cWJlLUxBSnVXMGY0ZUg4ejB2blhwclcwNHdOZUNIMTRBWkk1Q3FnZDhsOEhKSERkTm0yaWN0ZmdkTHBZalNMYTQzRERlaVpKYmJ5amRoeS1ZeWg2S1Y5SHFhMWIwM05PQ2pHc0VRalJCXzItLUlrNHJtc2Y1UUZnYi1vdUJtdlU2d3FreVAxajBid1V6ZWwxbUxJWGZLczZLQkE0QTNxX2ZJNFo2M0xQWXVTNmdIUVE5RlVsSW9PU2FOaktB?oc=5",
-"src": "ThePrint",
-"d": 1796890601000,
-"cat": "RBI",
-"fs": 1796898409770
-},
-{
-"t": "SBI denies the hack after archived pages show compromised website",
-"u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHdkM295MU0tNTJ6amFOTUNCTGZRT1haQkowbWlwQUNKV3JQWGpfVXBzMllrNGp5WTl3OTdrTzdNZE5OQmJ4NmY4YWloY3BralZaVHZZd2txdndlRlNWZlc5UV9ZY25XWWd6cjlQeHEyeEVNcDRsdDNlc3dCZFFxNVpTMWpFM0xnSWc?oc=5",
-"src": "MediaNama",
-"d": 1796890493000,
-"cat": "Economy & others",
-"fs": 1796898409770
-},
-{
-"t": "ADB–NaBFID facility seeks to unlock institutional capital for India's infrastructure",
-"u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOekM0TGxKc2xGSGxjNGNxQUdCV3p3ZThEUmFxdW5LZEFFLW4zczZEN29zQXYtNXRQTkQzSVlWLTE4ZkxsWjdhMm9FN1UyM0lnLXJXUFZFZWhCQ3RfTXU2VFEwUk92YWpmc0FSZnFKU0ZmTzU3UUZKWkRkU3V6NUZ4ZUt6V3Y1ZVdudDdTclBTWUZ6NUVPak0tZUxOTEl3dmhoQUpkRVpicWxZclMyWENfSmFnbUlTUWNGZ0YyU2h0QmxFZy1waDVzNFkzYTdJQ2dQQUYyQ2ZxandFOHpCR0Joc1hxd3ZxQnZja2tRTdIB8wFBVV95cUxPNm9kWkFWZGtTRDIwcHlRcGxkcThtZjN1R1dWN19lSGJkaTB0N2lfdVVyUXZ1MDVwbnExVnFqSS1VS0dacGhCS2VoUnJTV1FwVXlDbGZQdGU1d1A1V0VnS2s2LTNLTzN2OUFyN2VLb2NldEtZWGJuYktJckVhM1NJOUtCX0F6WmtNd2E2T3BLUWtTRGlBMVpqQ1NsZHdHN0N5NXBPemJ1c0dxNVFybHdpRlp3azkyOXR0dkxRU0ZFNzJkMUhNdVItZXNaRHBLS2pTQU10dnlRWkRpb05Bc2hMZ3pPUFVOb3dFOUVzbHhzeTA1bEE?oc=5",
-"src": "BusinessLine",
-"d": 1796889721000,
-"cat": "Economy & others",
 "fs": 1796898409770
 }
 ]
