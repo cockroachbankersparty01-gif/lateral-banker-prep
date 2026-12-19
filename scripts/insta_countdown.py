@@ -91,7 +91,7 @@ def render():
         launch = None
     days = (launch - day).days if launch else -1
     st = ip.load(STATE, {})
-    if days < 0 or (days == 0 and st.get("countdown_done") == day.isoformat()):
+    if days < 0 or st.get("countdown_done") == day.isoformat():  # one countdown Reel a day
         print("No countdown today; posting the normal evening post.")
         ip.render("answer")
         return
