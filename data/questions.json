@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-14T21:25:16Z",
-"count": 180,
+"updated": "2026-12-19T22:18:25Z",
+"count": 319,
 "questions": [
 {
 "id": "ai-2448384a6a7a",
@@ -3519,6 +3519,2738 @@
 ],
 "lv": "Moderate",
 "added": "2026-12-14"
+},
+{
+"id": "ai-318c0ec3deb5",
+"q": "When an Indian commercial bank maintains an account denominated in US Dollars with a correspondent bank in New York, what is this account termed from the perspective of the Indian bank?",
+"o": [
+"Nostro Account",
+"Vostro Account",
+"Loro Account",
+"Escrow Account"
+],
+"a": 0,
+"e": "From the perspective of the domestic bank, a foreign currency account held with a correspondent bank abroad is termed a 'Nostro Account' (Latin for 'our account with you'). In contrast, a foreign bank's Rupee account with an Indian bank is a Vostro account ('your account with us').",
+"src": "FEDAI Core Principles / RBI Master Direction - Deposits and Accounts",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-78efb7b8dfee",
+"q": "In the Indian foreign exchange market, currency rates are expressed as a variable amount of Indian Rupees per fixed unit of foreign currency (e.g., 1 USD = INR 83.50). Which quotation method does this represent?",
+"o": [
+"Direct Quotation",
+"Indirect Quotation",
+"Cross Rate Quotation",
+"Compound Quotation"
+],
+"a": 0,
+"e": "A Direct Quotation expresses a fixed unit of foreign currency in terms of a variable amount of domestic currency. India switched from indirect quotation to direct quotation for foreign exchange transactions with effect from August 2, 1993.",
+"src": "FEDAI Guidelines & Market Practices / RBI Guidelines",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-c33fd2018c74",
+"q": "Under the provisions of Section 10(4)(ii) of the Income Tax Act, 1961, read with FEMA regulations, how is the interest income earned on a Non-Resident External (NRE) account treated for tax purposes in India?",
+"o": [
+"It is completely exempt from income tax in India",
+"It is taxable at a flat rate of 30% plus applicable cess",
+"It is taxable at normal domestic income tax slab rates",
+"It is subject to mandatory 20% Tax Deducted at Source (TDS)"
+],
+"a": 0,
+"e": "Interest earned on funds held in an NRE account is completely exempt from income tax in India under Section 10(4)(ii) of the Income Tax Act, 1961, for individuals resident outside India as defined under FEMA. Furthermore, balances in NRE accounts are free from wealth tax.",
+"src": "Income Tax Act, 1961 (Section 10(4)(ii)) / RBI Master Direction - Deposits and Accounts",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-52b675667ab0",
+"q": "A Pre-shipment Export Credit (Packing Credit) sanctioned by a commercial bank to an exporter is primarily required to be liquidated through which of the following sources?",
+"o": [
+"Out of the proceeds of export bills negotiated, purchased, or discounted, or foreign inward remittances",
+"Through fresh rupee term loans sanctioned by financial institutions",
+"From proceeds of domestic market sales credited into the current account",
+"By funds drawn from the exporter's personal non-resident accounts"
+],
+"a": 0,
+"e": "Under RBI Master Circular on Rupee and Foreign Currency Export Credit, packing credit must be liquidated out of the proceeds of export bills negotiated, purchased, or discounted, or through export inward remittances. If liquidated out of domestic sales, commercial interest rates apply without concessional export credit benefits.",
+"src": "RBI Master Circular - Rupee and Foreign Currency Export Credit & Customer Service to Exporters",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-40ddddd955c9",
+"q": "Under Incoterms 2020 rules published by the International Chamber of Commerce (ICC), which trade term places the maximum obligation, cost, and risk on the seller?",
+"o": [
+"DDP (Delivered Duty Paid)",
+"DAP (Delivered at Place)",
+"DPU (Delivered at Place Unloaded)",
+"FCA (Free Carrier)"
+],
+"a": 0,
+"e": "Under DDP (Delivered Duty Paid), the seller bears all risks and costs up to the named destination, including clearing the goods for import, paying import duties, taxes, and handling customs formalities. It represents the maximum obligation of the seller among all 11 Incoterms 2020 rules.",
+"src": "ICC Incoterms 2020 Rules",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-6f018dccb654",
+"q": "In trade finance, how does a 'Green Clause' Letter of Credit differ functionally from a 'Red Clause' Letter of Credit?",
+"o": [
+"It provides pre-shipment advance for warehousing and storage costs in addition to manufacture and procurement",
+"It is exclusively restricted to the import and export of organic and environmentally certified commodities",
+"It permits drawings only after the presentation of a green customs clearance manifest",
+"It allows post-shipment financing without any requirement for ocean transport documents"
+],
+"a": 0,
+"e": "A Green Clause LC is an extension of a Red Clause LC; while a Red Clause LC allows pre-shipment advances for purchasing raw materials and manufacturing, a Green Clause LC additionally provides advances against warehouse receipts for storing goods prior to shipment. The advance is granted against proof of warehousing at the port of shipment.",
+"src": "ICC UCP 600 / Trade Finance Principles (FEDAI/IIBF)",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-4591161cec0f",
+"q": "Under the ICC Uniform Rules for Collections (URC 522), a collection where financial documents are accompanied by commercial documents (such as invoices and transport documents) is classified as a:",
+"o": [
+"Documentary Collection",
+"Clean Collection",
+"Standby Collection",
+"Revocable Collection"
+],
+"a": 0,
+"e": "Article 2(b) of URC 522 defines a 'Documentary Collection' as a collection of financial documents accompanied by commercial documents, or commercial documents not accompanied by financial documents. A 'Clean Collection' involves financial documents not accompanied by commercial documents.",
+"src": "ICC Uniform Rules for Collections (URC 522), Article 2",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-84dd70633717",
+"q": "Under RBI Master Directions, an Indian citizen who returns to India to take up permanent residence can open a Resident Foreign Currency (RFC) account, provided they were resident outside India for a continuous period of not less than:",
+"o": [
+"One year",
+"Two years",
+"182 days",
+"Five years"
+],
+"a": 0,
+"e": "Under FEMA (Foreign Currency Accounts by a Person Resident in India) Regulations, an RFC account can be opened by an individual resident in India who was previously non-resident for a continuous period of not less than one year. Funds in RFC accounts are fully repatriable and can be maintained in any freely convertible foreign currency.",
+"src": "RBI Master Direction - Deposits and Accounts / FEMA 10(R)",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-35620c47a26a",
+"q": "An agreement between an Authorized Dealer bank and a customer to exchange a specified amount of foreign currency at a predetermined exchange rate on an agreed future date is known as a:",
+"o": [
+"Forward Contract",
+"Spot Contract",
+"Currency Option",
+"Financial Futures Contract"
+],
+"a": 0,
+"e": "A Forward Contract is a customized over-the-counter financial contract whereby two parties agree to purchase or sell a specified currency amount at an agreed-upon exchange rate on a specified future date beyond the spot date. It is the primary tool used by importers and exporters to hedge currency risk.",
+"src": "RBI Master Direction - Risk Management and Inter-Bank Dealings",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-93525dde1b71",
+"q": "According to Article 27 of UCP 600, what defines a 'Clean Transport Document' in trade finance documentary operations?",
+"o": [
+"A transport document bearing no clause or notation expressly declaring a defective condition of the goods or packaging",
+"A document that is physically untorn and contains no handwritten corrections or alterations",
+"A transport document stamped and cleared by customs with zero environmental contamination remarks",
+"A bill of lading that explicitly carries the printed word 'Clean' across its front page"
+],
+"a": 0,
+"e": "Article 27 of UCP 600 states that a clean transport document is one bearing no clause or notation expressly declaring a defective condition of the goods or packaging. A bank will only accept a clean transport document unless the LC expressly authorizes an unclean/claused document; the word 'clean' need not appear on the document.",
+"src": "ICC Uniform Customs and Practice for Documentary Credits (UCP 600), Article 27",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d845e9902f7e",
+"q": "Under Article 38(d) of UCP 600, unless otherwise specifically agreed in the Letter of Credit, a transferable credit can be transferred:",
+"o": [
+"Only once to a second beneficiary",
+"Up to a maximum of three successive beneficiaries",
+"Any number of times provided the total credit value is not exceeded",
+"Exclusively to parties domiciled in the same country as the first beneficiary"
+],
+"a": 0,
+"e": "Article 38(d) of UCP 600 clearly specifies that a credit may not be transferred at the request of a second beneficiary to any subsequent beneficiary; that is, it can be transferred only once. However, a transfer to multiple second beneficiaries (fractions) is permissible provided partial shipments are allowed.",
+"src": "ICC Uniform Customs and Practice for Documentary Credits (UCP 600), Article 38(d)",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-b3fcd3710960",
+"q": "Under FEDAI Rules governing forward foreign exchange contracts, in an option forward contract where the customer has the choice of delivery dates, the maximum permissible option period cannot exceed:",
+"o": [
+"One month",
+"Two months",
+"Three months",
+"Fifteen days"
+],
+"a": 0,
+"e": "According to FEDAI Rule 2, in all forward option contracts, the option period of delivery chosen by the customer shall not exceed one month. Delivery cannot extend beyond the specified calendar month or a 30-day window stipulated in the contract.",
+"src": "FEDAI Rules for Foreign Exchange Transactions (Rule 2)",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-aa4de4c91a1b",
+"q": "Under Section 13(1) of FEMA, 1999, if any person contravenes any provision of the Act, rule, regulation, or direction where the amount involved is quantifiable, what is the maximum monetary penalty?",
+"o": [
+"Up to three times the sum involved in the contravention",
+"Up to five times the sum involved in the contravention",
+"Up to double the sum involved along with mandatory asset confiscation",
+"A flat penalty of Rs. 10 lakh or the amount involved, whichever is higher"
+],
+"a": 0,
+"e": "Under Section 13(1) of FEMA, 1999, if any person contravenes any provision of the Act, they are liable to a penalty up to thrice the sum involved where the amount is quantifiable. Where the amount is not quantifiable, the penalty may extend up to two lakh rupees, with an additional daily penalty up to five thousand rupees for continuing contraventions.",
+"src": "Foreign Exchange Management Act, 1999, Section 13(1)",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-2572ce925790",
+"q": "What is the primary operational role of the Export Data Processing and Monitoring System (EDPMS) launched by the Reserve Bank of India?",
+"o": [
+"End-to-end electronic monitoring of export transactions from shipping bill generation to final realization of proceeds",
+"Direct processing and automated clearance of export duty drawback payments to commercial banks",
+"Issuance of digital Certificates of Origin and import-export code (IEC) numbers",
+"Facilitating central clearing and settlement of interbank cross-border currency derivatives"
+],
+"a": 0,
+"e": "EDPMS was launched by the RBI to monitor export transactions on an end-to-end basis. Shipping bills received from Customs are integrated with foreign inward remittance realization certificates reported by AD banks to track unrealized export proceeds across India.",
+"src": "RBI Master Direction - Export of Goods and Services",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-53e6813a2780",
+"q": "Under Incoterms 2020 rules for sea transport, under the term FOB (Free on Board), at what precise point does the risk of loss or damage to goods transfer from the seller to the buyer?",
+"o": [
+"When the goods are placed on board the vessel nominated by the buyer at the named port of shipment",
+"When the goods pass the ship's rail at the loading port during crane lifting",
+"When the goods are delivered and unloaded inside the container freight station (CFS)",
+"When the carrier issues a signed mate's receipt at the port of origin"
+],
+"a": 0,
+"e": "Under FOB Incoterms 2020, risk passes from seller to buyer when the goods are physically placed 'on board' the vessel nominated by the buyer. The historical concept of 'passing the ship's rail' was discarded starting from Incoterms 2010 onwards.",
+"src": "ICC Incoterms 2020 Rules - FOB",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-2a1fdd26a686",
+"q": "A Standby Letter of Credit (SBLC), often issued subject to ISP98 or UCP 600, differs fundamentally from a standard Commercial Letter of Credit because an SBLC:",
+"o": [
+"Functions primarily as a secondary payment guarantee intended to be drawn upon applicant's default or non-performance",
+"Cannot be issued by commercial banks without prior express approval from the Reserve Bank of India",
+"Requires presentation of original ocean bills of lading to prove completion of trade",
+"Is legally revocable at the discretion of the applicant at any time prior to claim settlement"
+],
+"a": 0,
+"e": "A commercial LC is a primary payment mechanism used to facilitate trade where payment is expected in the normal course of business upon presentation of complying documents. In contrast, an SBLC is a secondary payment mechanism or financial safety net, drawn upon only if the applicant defaults or fails to perform their underlying contractual obligations.",
+"src": "International Standby Practices 1998 (ISP98) / ICC UCP 600",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-b8682611a124",
+"q": "Under the RBI Master Directions on Import of Goods and Services, when an advance remittance is made for the import of goods (other than capital goods), physical import into India must occur within what maximum timeline from the date of remittance?",
+"o": [
+"Six months from the date of remittance",
+"Three months from the date of remittance",
+"One year from the date of remittance",
+"Nine months from the date of remittance"
+],
+"a": 0,
+"e": "Under RBI Master Direction - Import of Goods and Services, an AD Category-I bank permitting advance remittance for imports must ensure that the physical import of non-capital goods is completed within six months from the date of remittance (up to three years in the case of capital goods).",
+"src": "RBI Master Direction - Import of Goods and Services",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-700da782343e",
+"q": "Under Schedule II of the Foreign Exchange Management (Current Account Transactions) Rules, 2000, prior approval of which Government of India Ministry is required for remittance of prize money or sponsorship of sports activities abroad by an entity other than a National or State level sports body?",
+"o": [
+"Ministry of Youth Affairs and Sports",
+"Ministry of Finance",
+"Ministry of Commerce and Industry",
+"Ministry of External Affairs"
+],
+"a": 0,
+"e": "Under Schedule II of the Foreign Exchange Management (Current Account Transactions) Rules, 2000, remittance of prize money/sponsorship of sports activity abroad by a person other than International/National/State level sports bodies requires prior approval of the Ministry of Youth Affairs and Sports.",
+"src": "FEMA (Current Account Transactions) Rules, 2000, Schedule II",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-4e2f73e262ea",
+"q": "In foreign exchange market jargon, when the forward rate of a foreign currency against the domestic currency is higher than its spot rate, the foreign currency is quoted at a:",
+"o": [
+"Premium",
+"Discount",
+"Parity",
+"Spread"
+],
+"a": 0,
+"e": "When a foreign currency is more expensive in the forward market than in the spot market (i.e., Forward Rate > Spot Rate in direct quotation), the foreign currency is said to be trading at a 'Premium'. If it is cheaper forward than spot, it is at a 'Discount'.",
+"src": "FEDAI Rules and Guidelines on Foreign Exchange",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-8bf3c86081c0",
+"q": "An account maintained in Indian Rupees by a foreign bank with an Authorized Dealer Category-I bank in India to settle cross-border financial and commercial transactions is designated as a:",
+"o": [
+"Vostro Account",
+"Nostro Account",
+"Loro Account",
+"Escrow Account"
+],
+"a": 0,
+"e": "A Rupee account opened and maintained in India by a foreign bank with an Indian Authorized Dealer Category-I bank is known as a Vostro Account ('your account with us'). It is the mirror mechanism through which cross-border trade in INR or foreign bank correspondent services are settled.",
+"src": "RBI Master Direction - Deposits and Accounts",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-6d0c510fdd18",
+"q": "Under RBI Master Directions on Merchanting Trade Transactions (MTT), what is the mandatory regulatory timeline within which the entire trade cycle (from initial outlay/advance to final inward receipt) must be completed?",
+"o": [
+"Within 9 months, and outlay of foreign exchange cannot exceed 4 months",
+"Within 12 months, and outlay of foreign exchange cannot exceed 6 months",
+"Within 6 months, and outlay of foreign exchange cannot exceed 3 months",
+"Within 15 months, and outlay of foreign exchange cannot exceed 9 months"
+],
+"a": 0,
+"e": "As per RBI Master Direction on Merchanting Trade Transactions, the entire MTT cycle (both import and export legs) must be completed within 9 months, and the outlay of foreign exchange (if any) shall not exceed 4 months. Moreover, the goods must not enter the Domestic Tariff Area (DTA) of India.",
+"src": "RBI Master Direction - Merchanting Trade Transactions (MTT)",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-ec8f2723de77",
+"q": "Under the extant RBI Master Direction on External Commercial Borrowings (ECB), what is the general Minimum Average Maturity Period (MAMP) for foreign currency denominated ECBs raised up to USD 50 million under the automatic route?",
+"o": [
+"3 years",
+"5 years",
+"1 year",
+"7 years"
+],
+"a": 0,
+"e": "Under the RBI ECB framework, the general Minimum Average Maturity Period (MAMP) for foreign currency denominated ECBs is 3 years. Special categories (such as manufacturing companies raising up to USD 50 million, or funds raised for working capital/general corporate purposes) have specific prescribed MAMPs ranging from 1 to 10 years.",
+"src": "RBI Master Direction - External Commercial Borrowings, Trade Credits and Structured Obligations",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d7685b2ed025",
+"q": "In treasury risk operations of Authorized Dealer banks, the Net Open Position Limit (NOPL) approved by the Reserve Bank of India is designed to restrict exposure to which risk?",
+"o": [
+"Foreign exchange risk arising from mismatched spot, forward, and structural foreign currency asset-liability positions",
+"Credit counterparty default risk in domestic call money interbank borrowings",
+"Price volatility risk specifically restricted to domestic sovereign G-Sec holdings",
+"Liquidity risk arising strictly from retail non-resident savings deposit withdrawals"
+],
+"a": 0,
+"e": "The Net Open Position Limit (NOPL) measures and caps a bank's overnight and daylight exposure to currency movements across all currencies. It integrates spot positions, forward positions, and structural currency mismatches to limit overall exchange rate risk, as approved by the RBI for each Authorized Dealer.",
+"src": "RBI Master Direction - Risk Management and Inter-Bank Dealings",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-61e00ac815d1",
+"q": "Under RBI Master Directions on Export of Goods and Services, which of the following is an explicit prerequisite for an AD Category-I bank to permit third-party payments for export realization?",
+"o": [
+"There must be a tripartite agreement or documentary declaration in the transport document/invoice, and payment must emanate from a FATF-compliant country",
+"The value of each export consignment must be strictly less than USD 50,000 per shipment",
+"The exporter must have maintained a flawless track record with no export write-offs for at least seven consecutive years",
+"The third-party payer must be incorporated within the same geographic jurisdiction as the ultimate overseas buyer"
+],
+"a": 0,
+"e": "Under RBI regulations, third-party payments for export of goods are permitted subject to conditions: a firm tripartite agreement or declaration in the invoice/shipping bill exists, payments originate through banking channels from a Financial Action Task Force (FATF) compliant country, and the AD bank is satisfied with the bona fides of the transaction.",
+"src": "RBI Master Direction - Export of Goods and Services",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-1989d44aefeb",
+"q": "Under FEDAI Rule 5 governing import bills, if an import bill drawn under a Letter of Credit is not retired or paid by the drawee applicant upon the due date, what is the default rule for crystallization of the foreign exchange liability into Rupees?",
+"o": [
+"The bank crystallizes the foreign currency liability into Rupee liability on the 10th day after the due date at the prevailing TT Selling rate",
+"The bank must crystallize the bill immediately on the due date at the spot buying rate",
+"The bank holds the liability in foreign currency for 30 days before converting it at the Bill Buying rate",
+"The bank transfers the bill to an escrow suspense account without converting the currency until actual recovery"
+],
+"a": 0,
+"e": "Under FEDAI Rule 5.3, Authorized Dealers are permitted to formulate their own internal policy for crystallizing foreign currency liabilities into Rupee liabilities; however, in the absence of an internal policy, the standard rule dictates that the foreign currency liability shall be crystallized on the 10th day after the due date at the prevailing TT Selling rate.",
+"src": "FEDAI Rules for Foreign Exchange Transactions (Rule 5)",
+"t": "FEMA, forex and trade finance basics",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-a00e69ffbcad",
+"q": "Under extant Reserve Bank of India (RBI) guidelines, what is the minimum transaction amount stipulated for customer outward remittances initiated through the Real Time Gross Settlement (RTGS) system?",
+"o": [
+"₹1,00,000",
+"₹2,00,000",
+"₹5,00,000",
+"There is no minimum floor limit"
+],
+"a": 1,
+"e": "Under RBI Master Directions on RTGS, the RTGS system is primarily meant for large-value transactions. The minimum threshold for customer transactions is ₹2,00,000, with no upper ceiling, whereas there is no minimum transaction limit for inter-bank RTGS transactions.",
+"src": "RBI Master Direction on Real Time Gross Settlement (RTGS) System",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-a28ff5b20154",
+"q": "The National Electronic Funds Transfer (NEFT) system operates on a batch settlement basis. How many half-hourly settlement batches run in the NEFT system across a full 24-hour cycle?",
+"o": [
+"24 batches",
+"44 batches",
+"48 batches",
+"96 batches"
+],
+"a": 2,
+"e": "With effect from December 16, 2019, NEFT operates round-the-clock (24x7x365) on a half-hourly settlement basis. This translates into exactly 48 batches every day, with the first batch settling at 00:30 hours and the last at 24:00 hours.",
+"src": "RBI Circular DPSS.CO.NUPSD.No.1459/04.07.001/2019-20",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-359755436fdb",
+"q": "What is the maximum per-transaction limit for Immediate Payment Service (IMPS) outward remittances via account-and-IFSC or mobile number-and-MMID?",
+"o": [
+"₹1,00,000",
+"₹2,00,000",
+"₹5,00,000",
+"₹10,00,000"
+],
+"a": 2,
+"e": "The Reserve Bank of India enhanced the per-transaction limit for IMPS from ₹2 lakh to ₹5 lakh in October 2021 to enhance customer convenience and facilitate digital payments. NPCI implemented this enhancement across member banks accordingly.",
+"src": "RBI Statement on Developmental and Regulatory Policies, October 08, 2021 / NPCI Circular",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-1357b64fbaf3",
+"q": "The National Payments Corporation of India (NPCI) was incorporated under which statutory provision as a 'Not-for-Profit' company?",
+"o": [
+"Section 8 of the Companies Act, 2013 (formerly Section 25 of Companies Act, 1956)",
+"Section 3 of the Banking Regulation Act, 1949",
+"Section 4 of the Payment and Settlement Systems Act, 2007",
+"Section 7 of the Reserve Bank of India Act, 1934"
+],
+"a": 0,
+"e": "NPCI was set up by the RBI and Indian Banks' Association (IBA) under the provisions of the Payment and Settlement Systems Act, 2007, and was incorporated as a 'Not for Profit' entity under Section 25 of the Companies Act, 1956 (now Section 8 of the Companies Act, 2013).",
+"src": "NPCI Corporate Profile / Payment and Settlement Systems in India, RBI",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-eb7b1d5cb81f",
+"q": "In the IMPS ecosystem, the Mobile Money Identifier (MMID) is a numeric code of what length, and how is it structured?",
+"o": [
+"6 digits (3 digits Bank Identifier + 3 digits Customer Account Identifier)",
+"7 digits (4 digits Bank Identifier + 3 digits Customer Account Identifier)",
+"8 digits (4 digits Bank Identifier + 4 digits Customer Account Identifier)",
+"10 digits (Unique pseudo-random numeric string)"
+],
+"a": 1,
+"e": "MMID is a 7-digit code issued by banks to their mobile banking registered customers. The first 4 digits uniquely identify the participant bank, while the remaining 3 digits represent the customer account identifier mapping.",
+"src": "NPCI IMPS Procedural Guidelines",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-977b6870788c",
+"q": "Under RBI directives, what is the regulatory restriction regarding charges levied by member banks on individual savings account holders for outward NEFT transactions?",
+"o": [
+"Banks can charge up to ₹2.50 plus GST per transaction below ₹10,000",
+"Banks cannot levy any charges for online-initiated NEFT transactions on savings bank accounts",
+"Charges are fully deregulated and can be fixed by individual bank boards",
+"Banks can only charge for transactions initiated after 19:00 hours"
+],
+"a": 1,
+"e": "In order to promote digital transactions, RBI mandated that with effect from January 1, 2020, member banks shall not levy any charges from their savings bank account holders for outward NEFT transactions initiated through online/digital modes (internet banking and mobile banking).",
+"src": "RBI Master Direction on NEFT / RBI Circular DPSS.CO.PD No.1017/02.10.003/2019-20",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-013d244e95cc",
+"q": "What is the exact character length of a Unique Transaction Reference (UTR) number generated in the RTGS system?",
+"o": [
+"12 characters",
+"16 characters",
+"20 characters",
+"22 characters"
+],
+"a": 3,
+"e": "An RTGS UTR is a 22-character alphanumeric code comprising a 4-character bank code, 1-character message type ('R' for RTGS), 1-character sender type, a 2-character year, 3-character Julian date, and an 11-character sequence number. By contrast, NEFT UTRs are 16 characters long.",
+"src": "RBI RTGS System System-Specific Guidelines",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-361b1af7a940",
+"q": "Under NPCI guidelines for 'UPI Lite', what are the maximum limits for an individual transaction and the cumulative balance retained in the on-device wallet at any point in time?",
+"o": [
+"₹200 per transaction and ₹1,000 wallet balance",
+"₹500 per transaction and ₹2,000 wallet balance",
+"₹1,000 per transaction and ₹5,000 wallet balance",
+"₹500 per transaction and ₹5,000 wallet balance"
+],
+"a": 1,
+"e": "UPI Lite allows low-value payments without utilizing core banking systems or UPI PIN. The upper limit of an individual UPI Lite transaction is ₹500, and the maximum aggregate wallet balance that can be stored on the device at any time is ₹2,000.",
+"src": "RBI Statement on Developmental and Regulatory Policies / NPCI Operating Guidelines on UPI Lite",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-e6df8694ca42",
+"q": "Which statutory enactment designates the Reserve Bank of India as the designated authority for the regulation and supervision of payment systems in India?",
+"o": [
+"Banking Regulation Act, 1949",
+"Payment and Settlement Systems Act, 2007",
+"Information Technology Act, 2000",
+"Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002"
+],
+"a": 1,
+"e": "Section 3 of the Payment and Settlement Systems Act, 2007 designates the Reserve Bank of India as the apex authority for the regulation and supervision of all payment systems in the country.",
+"src": "Section 3, Payment and Settlement Systems Act, 2007",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-5ca13861644c",
+"q": "Under the Indo-Nepal Remittance Facility Scheme operated through NEFT, what is the maximum permissible remittance limit per transaction for a walk-in customer who does not hold an account with the originating bank?",
+"o": [
+"₹25,000 subject to a cap of 6 remittances per year",
+"₹50,000 subject to a cap of 12 remittances per year",
+"₹1,00,000 subject to a cap of 12 remittances per year",
+"₹2,00,000 subject to a cap of 24 remittances per year"
+],
+"a": 1,
+"e": "Under the Indo-Nepal Remittance Facility Scheme, for non-account holders (walk-in customers), the per-transaction ceiling remains ₹50,000 subject to a maximum of 12 remittances in a year, whereas for account holders, the per-transaction cap was enhanced to ₹2,00,000 without any annual volume restriction.",
+"src": "RBI Circular DPSS.CO.OD.No.441/06.08.005/2021-22 dated August 05, 2021",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-df4befa3fb77",
+"q": "Under the RBI circular on Harmonisation of Turn Around Time (TAT) and customer compensation for failed transactions, what is the mandated resolution timeline and compensation for a failed customer-initiated UPI transaction where the remitter's account is debited but the beneficiary account is not credited?",
+"o": [
+"Resolution: T+1; Compensation: ₹50 per day of delay beyond T+1",
+"Resolution: T+1; Compensation: ₹100 per day of delay beyond T+1",
+"Resolution: T+3; Compensation: ₹100 per day of delay beyond T+3",
+"Resolution: T+2; Compensation: ₹200 per day of delay beyond T+2"
+],
+"a": 1,
+"e": "Under RBI Circular DPSS.CO.PD No.629/02.01.014/2019-20, in auto-reversal of UPI transactions where money is debited from the customer's account but credit is not given to the beneficiary, the reversal must be completed by T+1 day. Failure to reverse beyond T+1 attracts penalty of ₹100 per day to the remitter.",
+"src": "RBI Circular DPSS.CO.PD No.629/02.01.014/2019-20 dated September 20, 2019",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-4e618c36cb93",
+"q": "Under the RBI TAT Harmonisation framework, in an IMPS transaction where the remitter's account is debited but benefit is not passed to the beneficiary due to a technical decline, what is the auto-reversal timeline mandated for the originating bank?",
+"o": [
+"Real-time or within 2 hours",
+"T + 1 day",
+"T + 3 calendar days",
+"T + 5 business days"
+],
+"a": 1,
+"e": "Per the RBI TAT Framework, for an IMPS failed transaction where the remitter's account is debited but the beneficiary is not credited, auto-reversal must occur by T+1 day. If the delay extends beyond T+1, compensation at ₹100 per day must be paid to the customer automatically.",
+"src": "RBI Circular DPSS.CO.PD No.629/02.01.014/2019-20",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-c4977a7aa71c",
+"q": "From which transaction threshold has RBI made the 20-digit Legal Entity Identifier (LEI) mandatory for non-individual entities undertaking payment transactions via RTGS and NEFT?",
+"o": [
+"₹5 crore and above",
+"₹10 crore and above",
+"₹50 crore and above",
+"₹100 crore and above"
+],
+"a": 2,
+"e": "Effective April 1, 2021, the RBI made it mandatory for all non-individual entities initiating payment transactions of ₹50 crore and above through NEFT or RTGS to include the 20-digit Legal Entity Identifier (LEI) for both remitter and beneficiary.",
+"src": "RBI Circular DPSS.CO.OD No.901/06.24.001/2020-21 dated January 05, 2021",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-8e21db88e5ad",
+"q": "While the standard per-transaction limit for UPI is ₹1,00,000, NPCI and RBI have enhanced this limit to ₹5,00,000 for which of the following specific transaction categories?",
+"o": [
+"Peer-to-Peer (P2P) fund transfers between immediate family members",
+"Payments to Hospitals, Educational Institutions, IPOs, RBI Retail Direct, and Tax Payments",
+"Purchase of gold and precious jewellery from BIS-registered jewelers",
+"Utility bill payments via Bharat Bill Payment System (BBPS)"
+],
+"a": 1,
+"e": "The per-transaction ceiling for UPI was raised to ₹5 lakh for capital market investments (IPOs), RBI Retail Direct Scheme, payments to Hospitals and Educational institutions, and subsequently for payments to the Government for Direct and Indirect Taxes.",
+"src": "RBI Statement on Developmental and Regulatory Policies / NPCI UPI Circulars",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-68787c1c0a3a",
+"q": "Under Section 23 of the Payment and Settlement Systems Act, 2007, what is the statutory status of netting and settlement in the event of insolvency or liquidation of a participant bank?",
+"o": [
+"Settlement is voidable at the option of the liquidator or official receiver",
+"Netting and settlement are final, irrevocable, and binding on all parties, including insolvency administrators",
+"The RBI must file a petition before the High Court within 30 days to validate settlements",
+"All settlement batches completed in the prior 48 hours must be unwound"
+],
+"a": 1,
+"e": "Section 23 of the PSS Act, 2007 provides statutory backing to settlement finality and netting. It expressly declares that settlement and netting are final and irrevocable, and cannot be stayed, reversed, or reopened even upon insolvency, winding-up, or liquidation of a participant.",
+"src": "Section 23, Payment and Settlement Systems Act, 2007",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-76b03e58eedc",
+"q": "Under RBI guidelines on processing of e-mandates for recurring transactions, what is the maximum per-transaction threshold up to which Additional Factor of Authentication (AFA) is waived for general recurring merchant payments?",
+"o": [
+"₹2,000",
+"₹5,000",
+"₹15,000",
+"₹25,000"
+],
+"a": 2,
+"e": "The RBI raised the threshold limit for processing recurring transactions without AFA from ₹5,000 to ₹15,000 in June 2022 for general recurring e-mandates on credit cards, debit cards, and UPI (though higher limits up to ₹1,00,000 apply to mutual funds, insurance, and credit card payments).",
+"src": "RBI Circular CO.DPSS.POLC.No.S-518/02-14-003/2022-23 dated June 16, 2022",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-cd0123b1069d",
+"q": "Under RBI directives on the Positive Pay System (PPS) for Cheque Truncation System (CTS), banks are required to enable PPS for cheques of ₹50,000 and above, and may at their discretion make it mandatory for cheques of what minimum value?",
+"o": [
+"₹1,00,000 and above",
+"₹2,00,000 and above",
+"₹5,00,000 and above",
+"₹10,00,000 and above"
+],
+"a": 2,
+"e": "Under RBI Circular DPSS.CO.RPPD.No.309/04.07.005/2020-21, banks must enable the Positive Pay facility for all account holders issuing cheques for ₹50,000 and above. While optional for the customer at this level, banks may consider making it mandatory for cheques of ₹5,00,000 and above.",
+"src": "RBI Circular DPSS.CO.RPPD.No.309/04.07.005/2020-21 dated September 25, 2020",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-4731a7389311",
+"q": "Which of the following describes the operational architecture of 'UPI 123PAY' launched by RBI and NPCI for feature phone users?",
+"o": [
+"It requires a high-speed GPRS connection and an encrypted SIM toolkit application",
+"It operates via four distinct technologies: IVR numbers, Missed-call pay, App-based embedded functionality, and Proximity Sound-based payments",
+"It functions exclusively through USSD codes (*99#) and cannot process merchant payments",
+"It requires an NFC chip embedded in feature phone hardware and biometric registration"
+],
+"a": 1,
+"e": "UPI 123PAY was developed for feature phones without internet connectivity and operates across four technological solutions: Interactive Voice Response (IVR) numbers, missed-call-based transactions, OEM-embedded feature phone apps, and proximity sound-based data transmission.",
+"src": "RBI Press Release dated March 08, 2022 / NPCI UPI 123PAY Guidelines",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d812dddb295e",
+"q": "Pursuant to the RBI directive on Interoperable Quick Response (QR) codes, which of the following instructions was issued to all Payment System Operators (PSOs)?",
+"o": [
+"PSOs must introduce their own proprietary closed-loop QR codes by 2023",
+"Existing proprietary QR codes were required to migrate to interoperable QR codes (UPI QR and Bharat QR), and no new proprietary QR codes can be launched",
+"Bharat QR was discontinued and merged completely into UPI 2.0 architecture",
+"QR codes can only be deployed for transactions up to ₹2,000"
+],
+"a": 1,
+"e": "Under RBI Circular DPSS.CO.PD No.497/02.14.003/2020-21, RBI mandated that PSOs shall not issue any new proprietary QR codes and must migrate existing proprietary QR codes to interoperable QR codes (UPI QR and Bharat QR) to ensure multi-rail interoperability.",
+"src": "RBI Circular DPSS.CO.PD No.497/02.14.003/2020-21 dated October 22, 2020",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-89e393046c71",
+"q": "Under the Master Direction on NEFT, if a beneficiary bank cannot credit the beneficiary's account within 2 hours of batch settlement (B+2), it must return the funds to the originating bank. If it fails to return or credit the amount within this timeline, what penal compensation must the bank pay?",
+"o": [
+"Bank Rate + 1% for the period of delay",
+"Repo Rate + 2% for the period of delay",
+"A fixed penalty of ₹500 per day",
+"MCLR + 3% compounded daily"
+],
+"a": 1,
+"e": "Under RBI Master Direction on NEFT, if the beneficiary bank is unable to credit or return the remittance within the stipulated timeline (B+2 hours), it is liable to pay penal interest to the beneficiary/originating customer at the prevailing Repo Rate plus 2% from the due date of credit till the date of actual credit or return.",
+"src": "RBI Master Direction on NEFT System, RBI/2019-20/127",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-6cd6cc0a3d47",
+"q": "Under ISO 20022 financial messaging standards implemented in RTGS and NEFT systems, which specific XML message type corresponds to a Single Customer Credit Transfer?",
+"o": [
+"pacs.004",
+"pacs.008",
+"pacs.009",
+"camt.053"
+],
+"a": 1,
+"e": "Under the ISO 20022 message architecture adopted by RBI for RTGS and NEFT, 'pacs.008' represents the Financial Institutional Customer Credit Transfer message. 'pacs.009' is used for Financial Institution (interbank) Credit Transfers, 'pacs.004' for Payment Returns, and 'camt.053' for Bank-to-Customer Statement.",
+"src": "RBI Technical Specifications for ISO 20022 Migration in CPS",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-22c9482eb207",
+"q": "Under which specific section of the Payment and Settlement Systems Act, 2007 does the Reserve Bank of India derive powers to issue binding directions to payment system providers and participants in the public interest?",
+"o": [
+"Section 10",
+"Section 14",
+"Section 18",
+"Section 30"
+],
+"a": 2,
+"e": "Section 18 of the Payment and Settlement Systems Act, 2007 empowers the RBI to lay down policies and issue directions in the public interest or in the interest of orderly conduct of payment systems to any payment system provider, system participant, or any person related thereto.",
+"src": "Section 18, Payment and Settlement Systems Act, 2007",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d5a86f241882",
+"q": "Under the RBI framework allowing direct access to Centralised Payment Systems (CPS - NEFT and RTGS) to non-bank Payment System Operators (PSOs), which of the following conditions is TRUE?",
+"o": [
+"Non-bank PSOs must maintain Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR) with RBI like scheduled banks",
+"Non-bank PSOs are allocated a specific Indian Financial System Code (IFSC) and maintain a current account with RBI, but are not eligible for intra-day liquidity (IDL) facility",
+"Non-bank PSOs can participate in inter-bank call money markets to fund intraday deficits",
+"Direct membership is restricted strictly to White Label ATM Operators only"
+],
+"a": 1,
+"e": "Under RBI Circular DPSS.CO.OD.No.S284/06.24.001/2021-22, authorized non-bank PSOs (PPI issuers, card networks, WLA operators) can take direct CPS access. They obtain a separate IFSC and open a settlement current account with RBI, but they are not eligible for the Intra-Day Liquidity (IDL) facility available to banks.",
+"src": "RBI Circular DPSS.CO.OD.No.S284/06.24.001/2021-22 dated July 28, 2021",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-96ad9ee8ee99",
+"q": "Under the RBI 'Framework for Facilitating Small Value Digital Payments in Offline Mode', what is the maximum ceiling for an individual offline payment transaction and the upper limit of offline transactions across an instrument before balance replenishing?",
+"o": [
+"₹200 per transaction and ₹1,000 overall limit",
+"₹500 per transaction and ₹2,000 overall limit",
+"₹500 per transaction and ₹5,000 overall limit",
+"₹1,000 per transaction and ₹2,000 overall limit"
+],
+"a": 1,
+"e": "Under the RBI framework on offline payments, the limit for an individual transaction conducted without internet or telecom connectivity is ₹500 (enhanced from ₹200), and the total limit of offline transactions on a payment instrument at any point in time is ₹2,000 until replenished in online mode.",
+"src": "RBI Circular CO.DPSS.POLC.No.S-526/02-14-003/2023-24 dated August 24, 2023",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-1109c0d2fedc",
+"q": "The Reserve Bank of India constructs the composite Digital Payments Index (RBI-DPI) to measure the extent of digitisation of payments. Which of the following parameters carries the highest weightage (45%) in the index calculation?",
+"o": [
+"Payment Enablers",
+"Payment Infrastructure – Supply-side factors",
+"Payment Performance",
+"Consumer Centricity"
+],
+"a": 2,
+"e": "The RBI-DPI comprises five parameters: Payment Enablers (weight 25%), Payment Infrastructure – Demand-side factors (10%), Payment Infrastructure – Supply-side factors (15%), Payment Performance (45%), and Consumer Centricity (5%). Thus, 'Payment Performance' carries the highest weightage at 45%.",
+"src": "RBI Press Release on Digital Payments Index (RBI-DPI)",
+"t": "Digital payments",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-0cca22410f5a",
+"q": "Under Section 5(b) of the Banking Regulation Act, 1949, how is 'banking' legally defined?",
+"o": [
+"Accepting deposits of money from the public for investment or lending, repayable on demand or otherwise, and withdrawable by cheque, draft, order or otherwise",
+"Carrying on the commercial business of lending money against tangible security with or without accepting public deposits",
+"Providing custodial, clearing, payment and settlement services exclusively to registered corporate entities",
+"Underwriting shares, debentures, and issuing letters of credit on behalf of commercial enterprises"
+],
+"a": 0,
+"e": "Section 5(b) of the Banking Regulation Act, 1949 defines 'banking' as the accepting, for the purpose of lending or investment, of deposits of money from the public, repayable on demand or otherwise, and withdrawable by cheque, draft, order or otherwise.",
+"src": "Banking Regulation Act, 1949, Section 5(b)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-804d8a38fa8b",
+"q": "Which section of the Banking Regulation Act, 1949 explicitly prohibits banking companies from engaging directly or indirectly in the trading of goods?",
+"o": [
+"Section 6",
+"Section 8",
+"Section 9",
+"Section 11"
+],
+"a": 1,
+"e": "Section 8 of the Banking Regulation Act, 1949 prohibits a banking company from buying, selling, or bartering goods, directly or indirectly, except in connection with the realization of securities held by it or in connection with bills of exchange.",
+"src": "Banking Regulation Act, 1949, Section 8",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-7b9df062bb0f",
+"q": "Under Section 9 of the Banking Regulation Act, 1949, what is the maximum period within which a bank must dispose of non-banking assets acquired in satisfaction of claims, unless extended by the RBI?",
+"o": [
+"3 years",
+"5 years",
+"7 years",
+"10 years"
+],
+"a": 2,
+"e": "Under Section 9 of the Banking Regulation Act, 1949, no banking company shall hold any immovable property, howsoever acquired, except such as is required for its own use, for any period exceeding seven years from the acquisition thereof. RBI can extend this period up to a further five years.",
+"src": "Banking Regulation Act, 1949, Section 9",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-9ff1b3836eb3",
+"q": "According to Section 17(1) of the Banking Regulation Act, 1949, what minimum percentage of a banking company's disclosed profits must be transferred to its Reserve Fund each year before declaring dividend?",
+"o": [
+"10%",
+"15%",
+"20%",
+"25%"
+],
+"a": 2,
+"e": "Section 17(1) of the Banking Regulation Act, 1949 requires every banking company incorporated in India to create a reserve fund and transfer out of the balance of profit of each year, before any dividend is declared, a sum equivalent to not less than 20% of such profit (though RBI guidelines require 25%, the statutory minimum in Section 17(1) is 20%).",
+"src": "Banking Regulation Act, 1949, Section 17(1)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-4a9394e865ed",
+"q": "Under Section 10 of the RBI Act, 1934, what is the statutory maximum tenure for which the Governor and Deputy Governors of the Reserve Bank of India may be appointed at a time?",
+"o": [
+"3 years",
+"5 years",
+"6 years",
+"7 years"
+],
+"a": 1,
+"e": "Section 10(1) of the Reserve Bank of India Act, 1934 provides that the Governor and Deputy Governors shall hold office for such term not exceeding five years as the Central Government may fix when appointing them, and shall be eligible for re-appointment.",
+"src": "Reserve Bank of India Act, 1934, Section 10(1)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-6275e88db210",
+"q": "Under Section 8(1)(a) of the RBI Act, 1934, what is the maximum number of Deputy Governors that can be appointed to the Central Board of the Reserve Bank of India?",
+"o": [
+"Two",
+"Three",
+"Four",
+"Five"
+],
+"a": 2,
+"e": "Section 8(1)(a) of the Reserve Bank of India Act, 1934 stipulates that the Central Board shall consist of a Governor and not more than four Deputy Governors appointed by the Central Government.",
+"src": "Reserve Bank of India Act, 1934, Section 8(1)(a)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-34ce62ecb4c7",
+"q": "Under Section 22 of the RBI Act, 1934, who holds the exclusive right to issue bank notes in India?",
+"o": [
+"The Central Government",
+"The Reserve Bank of India",
+"The State Bank of India",
+"The Indian Banks' Association"
+],
+"a": 1,
+"e": "Section 22 of the Reserve Bank of India Act, 1934 grants the Reserve Bank of India the sole and exclusive right to issue bank notes in India.",
+"src": "Reserve Bank of India Act, 1934, Section 22",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-de0e16e2d871",
+"q": "Which section of the Banking Regulation Act, 1949 strictly prohibits banking companies from granting loans or advances against the security of their own shares?",
+"o": [
+"Section 19",
+"Section 20(1)(a)",
+"Section 21A",
+"Section 25"
+],
+"a": 1,
+"e": "Section 20(1)(a) of the Banking Regulation Act, 1949 provides that no banking company shall grant any loans or advances on the security of its own shares.",
+"src": "Banking Regulation Act, 1949, Section 20(1)(a)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-610b31280d3b",
+"q": "Under Section 26 of the Banking Regulation Act, 1949, within how many days after the close of each calendar year must a bank submit a return of all unclaimed accounts to the RBI?",
+"o": [
+"15 days",
+"30 days",
+"60 days",
+"90 days"
+],
+"a": 1,
+"e": "Section 26 of the Banking Regulation Act, 1949 stipulates that every banking company must, within thirty days after the close of each calendar year, submit a return to the Reserve Bank of India showing all accounts in India which have not been operated upon for ten years.",
+"src": "Banking Regulation Act, 1949, Section 26",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-706831d1f9a7",
+"q": "Under Section 29 of the Banking Regulation Act, 1949, on which date must every banking company close its balance sheet and profit and loss account each year?",
+"o": [
+"31st December",
+"31st March",
+"30th June",
+"30th September"
+],
+"a": 1,
+"e": "Section 29 of the Banking Regulation Act, 1949 mandates that at the expiration of each calendar year or at the expiration of a period of twelve months ending with such date as the Central Government may specify, which is the 31st day of March, every banking company shall prepare a balance sheet and profit and loss account.",
+"src": "Banking Regulation Act, 1949, Section 29",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-46c260db3290",
+"q": "Under Section 30 of the Banking Regulation Act, 1949, whose prior approval is required before a banking company appoints, reappoints, or removes its statutory auditors?",
+"o": [
+"Ministry of Corporate Affairs (MCA)",
+"Institute of Chartered Accountants of India (ICAI)",
+"Reserve Bank of India (RBI)",
+"National Financial Reporting Authority (NFRA)"
+],
+"a": 2,
+"e": "Section 30(1A) of the Banking Regulation Act, 1949 explicitly requires that every banking company shall, before appointing, re-appointing or removing any auditor or auditors, obtain the previous approval of the Reserve Bank of India.",
+"src": "Banking Regulation Act, 1949, Section 30(1A)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-df904a6a26e3",
+"q": "According to Section 21A of the Banking Regulation Act, 1949, which of the following is true regarding interest rates charged by banks?",
+"o": [
+"Courts can reopen any banking transaction on the ground that the rate of interest charged is excessive",
+"Courts cannot reopen a transaction between a banking company and its debtor solely on the ground of excessive interest rates",
+"State Usurious Loans Acts supersede the rates determined by the Reserve Bank of India",
+"Civil courts have appellate authority to reduce interest rates charged by commercial banks"
+],
+"a": 1,
+"e": "Section 21A of the Banking Regulation Act, 1949 lays down that notwithstanding anything contained in the Usurious Loans Act, 1918, or any other law relating to indebtedness, a transaction between a banking company and its debtor shall not be reopened by any court on the ground that the rate of interest charged is excessive.",
+"src": "Banking Regulation Act, 1949, Section 21A",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-23b31692c9e1",
+"q": "Under Section 28 of the RBI Act, 1934, who has the authority to frame rules concerning the refund of lost, stolen, mutilated, or imperfect currency notes?",
+"o": [
+"The Central Government directly by statutory notification",
+"The Reserve Bank of India with the previous approval of the Central Government",
+"The Governor of the Reserve Bank independently without approval",
+"The Indian Banks' Association (IBA) in consultation with the Finance Ministry"
+],
+"a": 1,
+"e": "Section 28 of the RBI Act, 1934 empowers the Reserve Bank of India to make rules, with the previous sanction of the Central Government, regulating the refund of the value of lost, stolen, mutilated, or imperfect notes.",
+"src": "Reserve Bank of India Act, 1934, Section 28",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-edbd8f2a9e37",
+"q": "Under Section 33 of the RBI Act, 1934, what is the minimum value of gold coin and gold bullion that the Issue Department of the Reserve Bank must hold at all times under the Minimum Reserve System?",
+"o": [
+"Rs. 85 crore",
+"Rs. 100 crore",
+"Rs. 115 crore",
+"Rs. 200 crore"
+],
+"a": 2,
+"e": "Under Section 33(2) of the RBI Act, 1934, the aggregate value of gold coin, gold bullion, and foreign securities held as assets of the Issue Department shall not at any time be less than Rs. 200 crore, of which the value of gold coin and gold bullion shall not be less than Rs. 115 crore.",
+"src": "Reserve Bank of India Act, 1934, Section 33(2)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-2aff0cdc11ed",
+"q": "Under Section 23 of the Banking Regulation Act, 1949, in which of the following circumstances is prior permission of the RBI NOT required by a banking company?",
+"o": [
+"Opening a new place of business abroad",
+"Changing the location of an existing branch to a different city",
+"Opening a temporary branch for a period not exceeding one month within a town where it already has a place of business",
+"Changing the location of an existing branch outside the same village, town, or city"
+],
+"a": 2,
+"e": "Under the proviso to Section 23(1) of the Banking Regulation Act, 1949, no permission is required for opening a temporary place of business within a city, town or village where the banking company already has a place of business, for a period not exceeding one month, for holding exhibitions, melas, or similar temporary purposes.",
+"src": "Banking Regulation Act, 1949, Section 23(1)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-b0ac19dd94de",
+"q": "Under Section 49A of the Banking Regulation Act, 1949, who is prohibited from accepting deposits of money withdrawable by cheque?",
+"o": [
+"Non-Banking Financial Companies (NBFCs)",
+"Co-operative Credit Societies",
+"Any person or entity other than a banking company, RBI, or authorized government institution",
+"Primary Agricultural Credit Societies (PACS)"
+],
+"a": 2,
+"e": "Section 49A of the Banking Regulation Act, 1949 prohibits any person other than a banking company, the Reserve Bank, the State Bank of India or any other banking institution notified by the Central Government from accepting deposits of money withdrawable by cheque.",
+"src": "Banking Regulation Act, 1949, Section 49A",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-54befa97a5bf",
+"q": "Under Section 17 of the RBI Act, 1934, which of the following transactions is the Reserve Bank authorized to carry out?",
+"o": [
+"Purchasing its own shares or equity shares of any company",
+"Advancing money on the mortgage of immovable property",
+"Making loans and advances to commercial and co-operative banks repayable on demand or for fixed periods not exceeding 90 days against eligible securities",
+"Opening current accounts with commercial traders and drawing bills of exchange for commercial trade"
+],
+"a": 2,
+"e": "Under Section 17(4) of the RBI Act, 1934, the RBI is authorized to make loans and advances to banking companies and state co-operative banks, repayable on demand or on the expiry of fixed periods not exceeding 90 days, against specified securities.",
+"src": "Reserve Bank of India Act, 1934, Section 17(4)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-7086938aa9b3",
+"q": "Under Section 19 of the RBI Act, 1934, what business is the Reserve Bank of India expressly prohibited from transacting?",
+"o": [
+"Acting as banker to the Central Government",
+"Purchasing or making advances on the security of its own shares, or holding immovable property except for its own offices",
+"Keeping deposits with foreign central banks",
+"Issuing and managing the public debt of State Governments"
+],
+"a": 1,
+"e": "Section 19 of the RBI Act, 1934 prohibits the Reserve Bank from engaging in trade, purchasing its own shares or the shares of any other bank/company, granting loans upon the security of immovable property, or acquiring immovable property except for its own business purposes.",
+"src": "Reserve Bank of India Act, 1934, Section 19",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-a5882b81ac0a",
+"q": "Which section of the Banking Regulation Act, 1949 empowers the RBI to give directions to a banking company to initiate an insolvency resolution process under the Insolvency and Bankruptcy Code, 2016?",
+"o": [
+"Section 35A",
+"Section 35AA",
+"Section 35AB",
+"Section 36AA"
+],
+"a": 1,
+"e": "Section 35AA of the Banking Regulation Act, 1949 (inserted by the Banking Regulation (Amendment) Act, 2017) empowers the Central Government to authorize the RBI to issue directions to any banking company to initiate an insolvency resolution process under the IBC, 2016.",
+"src": "Banking Regulation Act, 1949, Section 35AA",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-fb178638a728",
+"q": "Under Section 36AA of the Banking Regulation Act, 1949, what is the maximum period for which the RBI can remove any Chairman, director, chief executive officer or officer of a banking company?",
+"o": [
+"Not exceeding 3 years at a time",
+"Not exceeding 5 years on each occasion",
+"For a permanent disqualification period of 10 years",
+"For a period determined by the High Court having jurisdiction"
+],
+"a": 1,
+"e": "Section 36AA(1) of the Banking Regulation Act, 1949 provides that the Reserve Bank may, by order in writing, remove from office any director, chief executive officer, or other officer of a banking company for a period not exceeding five years at any one time.",
+"src": "Banking Regulation Act, 1949, Section 36AA(1)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-a6e0841c6965",
+"q": "Under Section 45-IA of the RBI Act, 1934, what mandatory requirements must a Non-Banking Financial Company (NBFC) satisfy before commencing or carrying on business?",
+"o": [
+"Obtaining a certificate of registration from the RBI and having the statutory minimum Net Owned Fund (NOF)",
+"Listing its equity shares on a recognized stock exchange within 180 days",
+"Maintaining an exclusive current account with the State Bank of India",
+"Transferring at least 50% of its paid-up capital into government securities"
+],
+"a": 0,
+"e": "Section 45-IA(1) of the RBI Act, 1934 mandates that no non-banking financial company shall commence or carry on the business of a non-banking financial institution without obtaining a certificate of registration from the RBI and having a net owned fund of not less than the prescribed statutory threshold.",
+"src": "Reserve Bank of India Act, 1934, Section 45-IA",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-b98e41ef9f45",
+"q": "Under Section 45W of the RBI Act, 1934, what regulatory powers are vested in the Reserve Bank of India?",
+"o": [
+"Regulating and determining interest rates on savings bank deposits",
+"Determining policy and issuing directions to all agencies dealing in money market instruments, repo, reverse repo, foreign exchange, and securities",
+"Adjudicating consumer disputes against scheduled commercial banks",
+"Directing public sector banks to open rural branches"
+],
+"a": 1,
+"e": "Section 45W of the RBI Act, 1934 empowers the Reserve Bank to regulate transactions in money market instruments, repos, reverse repos, foreign exchange, derivatives, and other securities by issuing directions to any agency dealing in such markets in public interest or to regulate the financial system.",
+"src": "Reserve Bank of India Act, 1934, Section 45W",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-51933a557969",
+"q": "Under Section 47A read with Section 46 of the Banking Regulation Act, 1949, what is the maximum statutory financial penalty the RBI can impose on a banking company for an initial single contravention or default where no specific penalty is provided?",
+"o": [
+"Rs. 50,000",
+"Rs. 1,00,000",
+"Rs. 1,00,00,000 (one crore rupees)",
+"Rs. 5,00,000"
+],
+"a": 2,
+"e": "Under Section 47A(1)(b) of the Banking Regulation Act, 1949, the Reserve Bank may impose a penalty not exceeding one crore rupees or twice the amount involved in such contravention or default where such amount is quantifiable, whichever is higher, and where the contravention is a continuing one, a further penalty up to one lakh rupees for every day.",
+"src": "Banking Regulation Act, 1949, Section 47A(1)(b)",
+"t": "Banking Regulation Act 1949 and RBI Act 1934",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-49a983bd9df1",
+"q": "Under the RBI Master Circular on Basel III Capital Regulations, what is the minimum Capital to Risk-weighted Assets Ratio (CRAR) that commercial banks in India (excluding RRBs) are required to maintain, excluding the Capital Conservation Buffer (CCB)?",
+"o": [
+"8.0%",
+"9.0%",
+"10.5%",
+"11.5%"
+],
+"a": 1,
+"e": "Under RBI Basel III guidelines, scheduled commercial banks in India are required to maintain a minimum CRAR of 9.0% of risk-weighted assets on an ongoing basis, compared to the 8.0% minimum stipulated by the Basel Committee on Banking Supervision. With the full Capital Conservation Buffer (CCB) of 2.5%, the total required capital reaches 11.5%.",
+"src": "RBI Master Circular - Basel III Capital Regulations (Part A - Minimum Capital Requirements)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-13d8a75f0452",
+"q": "Under the Standardised Approach for credit risk under Basel III guidelines in India, what risk weight is assigned to claims on the Central Government of India denominated and funded in domestic currency (INR)?",
+"o": [
+"0%",
+"20%",
+"50%",
+"100%"
+],
+"a": 0,
+"e": "Claims on the Central Government of India, including investments in Central Government Securities, attract a 0% risk weight if denominated in Indian Rupees. Claims on State Governments also attract a risk weight of 0%.",
+"src": "RBI Master Circular - Basel III Capital Regulations (Credit Risk - Standardised Approach)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d68bc3c0dd8a",
+"q": "In Asset-Liability Management (ALM), what is the specific risk that arises when interest rates of different assets and liabilities change at the same time but not by the same degree?",
+"o": [
+"Gap/Mismatch risk",
+"Basis risk",
+"Yield curve risk",
+"Embedded option risk"
+],
+"a": 1,
+"e": "Basis risk arises when the interest rates of different assets, liabilities, and off-balance sheet items change in different magnitudes even when repricing intervals are identical. Gap risk refers to repricing timing differences, while yield curve risk involves slope shifts.",
+"src": "RBI Guidelines on Asset-Liability Management (ALM) System in Banks",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-436caf316a8b",
+"q": "Under the RBI guidelines on Operational Risk Management, which of the following is defined as an operational loss event under the Basel classification?",
+"o": [
+"Loss due to default by a corporate borrower",
+"Loss resulting from an adverse movement in foreign exchange rates",
+"Loss resulting from inadequate or failed internal processes, people and systems, or external events",
+"Decline in market value of equity investments held in the Available for Sale category"
+],
+"a": 2,
+"e": "Basel II/III and the RBI define operational risk as the risk of loss resulting from inadequate or failed internal processes, people, and systems or from external events. This definition includes legal risk, but explicitly excludes strategic and reputational risk.",
+"src": "RBI Guidance Note on Management of Operational Risk",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-189fb5018e72",
+"q": "What is the minimum Liquidity Coverage Ratio (LCR) required to be maintained by all scheduled commercial banks (excluding RRBs) under RBI prudential guidelines?",
+"o": [
+"80%",
+"90%",
+"100%",
+"110%"
+],
+"a": 2,
+"e": "The Liquidity Coverage Ratio (LCR) requirement was phased in starting at 60% on January 1, 2015, and reached 100% on January 1, 2019. Banks are required to maintain high-quality liquid assets (HQLA) to cover total net cash outflows over a 30-day stress period at a minimum of 100%.",
+"src": "RBI Master Circular - Basel III Framework on Liquidity Standards - Liquidity Coverage Ratio (LCR)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-8de8ea4c878b",
+"q": "In market risk measurement, what does Value at Risk (VaR) typically indicate?",
+"o": [
+"The exact loss a bank will incur in every market downturn",
+"The maximum expected loss over a specific time horizon at a given confidence level under normal market conditions",
+"The accounting loss recorded under fair value through profit and loss",
+"The weighted average duration of the trading portfolio"
+],
+"a": 1,
+"e": "Value at Risk (VaR) measures the maximum potential loss in the value of a portfolio of financial assets over a defined holding period at a specified confidence level (e.g., 99% over a 10-day period) under normal market conditions.",
+"src": "RBI Guidance Note on Market Risk Management",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-66dfc5473d3f",
+"q": "Under the Internal Capital Adequacy Assessment Process (ICAAP) of Basel III, which 'Pillar' covers the supervisory review process?",
+"o": [
+"Pillar 1",
+"Pillar 2",
+"Pillar 3",
+"Pillar 4"
+],
+"a": 1,
+"e": "Basel III is structured into three pillars: Pillar 1 covers Minimum Capital Requirements, Pillar 2 covers Supervisory Review Process (including ICAAP), and Pillar 3 covers Market Discipline (disclosures).",
+"src": "RBI Master Circular - Basel III Capital Regulations (Pillar 2 - Supervisory Review Process)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-023ff95bde93",
+"q": "Under the RBI Large Exposures Framework (LEF), what is the single counterparty exposure limit for a scheduled commercial bank as a percentage of the bank's eligible capital base (Tier 1)?",
+"o": [
+"15%",
+"20%",
+"25%",
+"30%"
+],
+"a": 1,
+"e": "Under the RBI Large Exposures Framework (LEF), the sum of all exposure values of a bank to a single counterparty must not be higher than 20% of the bank's eligible capital base (defined as Tier 1 capital). In exceptional circumstances, bank boards may approve up to an additional 5%.",
+"src": "RBI Master Direction - Large Exposures Framework (LEF)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-3a5b667586b7",
+"q": "Under the RBI guidelines on Interest Rate Risk in Banking Book (IRRBB), what standard interest rate shock scenario is prescribed for measuring the sensitivity of Economic Value of Equity (EVE)?",
+"o": [
+"±50 basis points",
+"±100 basis points",
+"±200 basis points",
+"±300 basis points"
+],
+"a": 2,
+"e": "The RBI framework for Interest Rate Risk in the Banking Book prescribes a standard parallel rate shock of ±200 basis points to evaluate the impact on Net Interest Income (NII) and Economic Value of Equity (EVE).",
+"src": "RBI Master Direction / Guidelines on Interest Rate Risk in Banking Book (IRRBB)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-9c2c46a4f2da",
+"q": "Which of the following elements is considered a component of Additional Tier 1 (AT1) capital under RBI Basel III Capital Regulations?",
+"o": [
+"Perpetual Non-Cumulative Preference Shares (PNCPS)",
+"Tier 2 Subordinated Debt",
+"Revaluation Reserves at full book value",
+"Investment Fluctuation Reserve"
+],
+"a": 0,
+"e": "Under Basel III capital regulations, Perpetual Non-Cumulative Preference Shares (PNCPS) and Perpetual Debt Instruments (PDI) are eligible for inclusion in Additional Tier 1 (AT1) capital, subject to compliance with specified regulatory loss-absorption criteria.",
+"src": "RBI Master Circular - Basel III Capital Regulations (Elements of Additional Tier 1 Capital)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-0e982879e9e8",
+"q": "Under RBI Master Circular on Basel III, what is the maximum proportion of Common Equity Tier 1 (CET1) capital that banks can allocate towards the Capital Conservation Buffer (CCB)?",
+"o": [
+"1.5% of RWAs",
+"2.0% of RWAs",
+"2.5% of RWAs",
+"3.0% of RWAs"
+],
+"a": 2,
+"e": "Under RBI Basel III capital regulations, banks are required to maintain a Capital Conservation Buffer (CCB) of 2.5% of Risk Weighted Assets, which must be comprised exclusively of Common Equity Tier 1 (CET1) capital.",
+"src": "RBI Master Circular - Basel III Capital Regulations (Capital Conservation Buffer Framework)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-ec5d5163308e",
+"q": "Under the Net Stable Funding Ratio (NSFR) guidelines issued by the RBI, what is the minimum required ratio that banks must maintain on an ongoing basis?",
+"o": [
+"90%",
+"100%",
+"105%",
+"115%"
+],
+"a": 1,
+"e": "The Net Stable Funding Ratio (NSFR) requires banks to maintain a stable funding profile in relation to the composition of their assets and off-balance sheet activities. The NSFR is defined as the amount of Available Stable Funding (ASF) divided by Required Stable Funding (RSF), and must be at least 100% on an ongoing basis.",
+"src": "RBI Guidelines on Basel III Framework on Liquidity Standards - Net Stable Funding Ratio (NSFR)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d94133140b4d",
+"q": "Under RBI Basel III guidelines for credit risk mitigation, which of the following approaches is permitted for scheduled commercial banks using the Standardised Approach to compute the value of collateralized transactions?",
+"o": [
+"Internal Ratings-Based Foundation Approach",
+"Comprehensive Approach using supervisory haircuts",
+"Advanced Measurement Haircut Approach",
+"Historical Volatility Elimination Approach"
+],
+"a": 1,
+"e": "In the Standardised Approach for Credit Risk, banks can adopt either the Simple Approach or the Comprehensive Approach for credit risk mitigation. In the Comprehensive Approach, banks calculate an exposure after applying standard supervisory haircuts to both the collateral and the underlying exposure.",
+"src": "RBI Master Circular - Basel III Capital Regulations (Credit Risk Mitigation Techniques)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-4c66ffcd57f7",
+"q": "In the context of credit risk evaluation, what does the term 'Exposure at Default' (EAD) represent under the Basel Capital Framework?",
+"o": [
+"The probability that a borrower will default within a one-year time horizon",
+"The percentage of exposure expected to be lost if a default occurs",
+"The total gross value of the credit exposure expected upon default, including drawn balances and expected future drawdowns",
+"The present value of recovered assets following legal insolvency proceedings"
+],
+"a": 2,
+"e": "Exposure at Default (EAD) represents the gross dollar exposure of a facility upon default of the obligor. It accounts for both the drawn balance and the expected drawdown of committed, undrawn credit lines via the Credit Conversion Factor (CCF).",
+"src": "RBI Master Circular - Basel III Capital Regulations (Credit Risk Modeling Terms)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-5520a0c2de6a",
+"q": "In bond portfolio and ALM management, what does Modified Duration (MD) specifically measure?",
+"o": [
+"The weighted average time until all bond cash flows are received",
+"The percentage change in a bond's price for a 100-basis-point (or 1%) shift in yield to maturity",
+"The rate of change of duration with respect to changes in interest rates (curvature)",
+"The difference between the coupon rate and the yield to maturity"
+],
+"a": 1,
+"e": "Modified Duration measures the price sensitivity of a bond to interest rate changes. Specifically, it provides the approximate percentage change in the price of a bond for a 100 basis point (1%) change in yield, computed as Macaulay Duration divided by (1 + y/k).",
+"src": "RBI Guidance Note on Market Risk Management / Asset Liability Management",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-1410a36b18c9",
+"q": "Under the Basel III Countercyclical Capital Buffer (CCCB) framework in India, what is the prescribed range within which RBI can vary the CCCB depending on macroeconomic conditions?",
+"o": [
+"0% to 1.5% of RWAs",
+"0% to 2.5% of RWAs",
+"0.5% to 3.0% of RWAs",
+"1.0% to 2.5% of RWAs"
+],
+"a": 1,
+"e": "The Countercyclical Capital Buffer (CCCB) may be varied between 0% and 2.5% of total risk-weighted assets (RWA) of banks. The main indicator tracked by the RBI for CCCB activation is the Credit-to-GDP gap, alongside other supplementary indicators.",
+"src": "RBI Guidelines on Implementation of Countercyclical Capital Buffer (CCCB)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-e17ec8dba203",
+"q": "Under the revised Standardised Approach for Operational Risk (SMA) finalised under Basel III reforms, what metric replaces Gross Income as the primary indicator for bank size in calculating operational risk capital?",
+"o": [
+"Business Indicator (BI)",
+"Net Interest Margin (NIM)",
+"Risk-Adjusted Return on Capital (RAROC)",
+"Operational Risk Economic Index (OREI)"
+],
+"a": 0,
+"e": "Under the revised Basel III framework (Basel III: Finalising post-crisis reforms), the Advanced Measurement Approach (AMA) and Basic Indicator Approach (BIA) are replaced by a single Standardised Measurement Approach (SMA), where the Business Indicator (BI)—comprising Interest, Leases and Dividends Component, Services Component, and Financial Component—replaces Gross Income.",
+"src": "Basel Committee on Banking Supervision (BCBS) / RBI Discussion Paper on Basel III Post-Crisis Reforms",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-3c4ce1209e99",
+"q": "Under the Credit Risk framework, when calculating Expected Loss (EL) for an credit facility, which mathematical formulation represents the relationship between the credit risk parameters?",
+"o": [
+"EL = PD × EAD × LGD",
+"EL = (PD + EAD) / LGD",
+"EL = PD × EAD × (1 - LGD)",
+"EL = (PD × LGD) / EAD"
+],
+"a": 0,
+"e": "Expected Loss (EL) in credit risk measurement is the product of three distinct parameters: Probability of Default (PD), Exposure at Default (EAD), and Loss Given Default (LGD), giving the standard formula: EL = PD × EAD × LGD.",
+"src": "RBI Guidance Note on Credit Risk Management / Basel III Capital Regulations",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d28ba80e9609",
+"q": "Under the RBI Master Circular on Basel III, when calculating General Provisions and Loss Reserves eligible for inclusion in Tier 2 capital under the Standardised Approach, what is the maximum ceiling allowed?",
+"o": [
+"0.50% of total credit risk-weighted assets",
+"1.00% of total risk-weighted assets",
+"1.25% of credit risk-weighted assets",
+"2.00% of Tier 1 capital"
+],
+"a": 2,
+"e": "Under the Standardised Approach for credit risk, general provisions and loss reserves (such as standard asset provisions) are permitted to be included in Tier 2 capital up to a maximum limit of 1.25% of credit risk-weighted assets.",
+"src": "RBI Master Circular - Basel III Capital Regulations (Elements of Tier 2 Capital)",
+"t": "Risk management",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-c82d6203347a",
+"q": "Under Section 131A of the Negotiable Instruments Act, 1881, which statutory provisions governing crossed cheques are expressly extended to cover bank drafts?",
+"o": [
+"Sections 123 to 131 inclusive",
+"Sections 85, 85A, and 89 only",
+"Sections 138 to 142 inclusive",
+"Sections 10, 18, and 31 only"
+],
+"a": 0,
+"e": "Section 131A of the Negotiable Instruments Act, 1881 explicitly provides that the provisions of Chapter XIV (Sections 123 to 131 relating to crossed cheques) apply to any draft drawn by one branch of a bank upon another branch of the same bank as if the draft were a cheque.",
+"src": "Negotiable Instruments Act, 1881, Section 131A",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-5e907caebf31",
+"q": "What protection is conferred upon a paying banker under Section 85A of the Negotiable Instruments Act, 1881 with respect to bank drafts?",
+"o": [
+"The banker is discharged if the draft is payable to order and purports to be endorsed by or on behalf of the payee",
+"The banker is immune from liability even if the purchaser countermands payment before delivery",
+"The banker is protected only if payment is made directly to a clearing member bank",
+"The banker is discharged only when the payee's signature is attested by a gazetted officer"
+],
+"a": 0,
+"e": "Under Section 85A of the NI Act, 1881, where any draft drawn by one office of a bank upon another office of the same bank for a sum payable to order purports to be endorsed by or on behalf of the payee, the bank is discharged by payment in due course.",
+"src": "Negotiable Instruments Act, 1881, Section 85A",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-0c94091d3db3",
+"q": "Under Section 128 of the Negotiable Instruments Act, 1881, what is the legal consequence when a banker pays a crossed cheque in due course to another banker?",
+"o": [
+"The banker and the drawer are placed in the same position as if payment of the cheque had been made to the true owner",
+"The collecting banker becomes solely responsible for compensating any prior holder",
+"The paying banker acquires holder in due course rights against all prior endorsers",
+"The crossing on the cheque is deemed null and void ab initio"
+],
+"a": 0,
+"e": "Section 128 provides that where the banker on whom a crossed cheque is drawn has paid the same in due course, the banker paying the cheque and the drawer thereof shall be entitled to the same rights and be placed in the same position as if payment had been made to the true owner.",
+"src": "Negotiable Instruments Act, 1881, Section 128",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-ae0d04dd9939",
+"q": "If a banker pays a cheque crossed generally to a person other than a banker, or pays a cheque crossed specially to a person other than the specified banker, what is the banker's statutory liability under Section 129 of the Negotiable Instruments Act, 1881?",
+"o": [
+"The banker is liable to the true owner of the cheque for any loss sustained owing to such payment",
+"The banker faces an automatic monetary penalty imposed by the Reserve Bank of India",
+"The banker is liable only to criminal prosecution for criminal breach of trust under IPC/BNS",
+"The banker incurs no liability if the recipient of the funds is an existing bank customer"
+],
+"a": 0,
+"e": "Under Section 129 of the NI Act, 1881, any banker paying a cheque crossed generally otherwise than to a banker, or a cheque crossed specially otherwise than to the banker to whom it is crossed or their agent for collection, is liable to the true owner of the cheque for any loss sustained in consequence thereof.",
+"src": "Negotiable Instruments Act, 1881, Section 129",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-ac29ce63660d",
+"q": "Which of the following is an essential statutory requirement for a valid 'special crossing' under Section 124 of the Negotiable Instruments Act, 1881?",
+"o": [
+"The addition of the name of a banker across the face of the cheque, with or without two parallel transverse lines",
+"Two parallel transverse lines containing the words 'And Company' or any abbreviation thereof",
+"The words 'Not Negotiable' printed strictly between two parallel transverse lines",
+"A round seal of the collecting bank affixed on the reverse of the cheque"
+],
+"a": 0,
+"e": "Section 124 states that where a cheque bears across its face an addition of the name of a banker, either with or without the words 'not negotiable', that addition does not require parallel lines to constitute a special crossing. The name of the banker is the statutory essential.",
+"src": "Negotiable Instruments Act, 1881, Section 124",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-3d078aafdf03",
+"q": "Under Section 125 of the Negotiable Instruments Act, 1881, which of the following actions can a lawful holder legally take regarding an uncrossed or generally crossed cheque?",
+"o": [
+"The holder may cross an uncrossed cheque generally or specially, or convert a general crossing into a special crossing",
+"The holder may cancel a special crossing by signing across it with the words 'Crossing Cancelled'",
+"The holder may substitute the name of the specified banker with another banker without the drawer's consent",
+"The holder may convert a special crossing into a general crossing by drawing double transverse lines"
+],
+"a": 0,
+"e": "Section 125 empowers the holder to cross an uncrossed cheque generally or specially, to cross a generally crossed cheque specially, or to add the words 'not negotiable' to a general or special crossing. A holder cannot obliterate or undo a crossing.",
+"src": "Negotiable Instruments Act, 1881, Section 125",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-132abbdece9b",
+"q": "According to Section 49 of the Negotiable Instruments Act, 1881, how may a holder convert an endorsement in blank into an endorsement in full?",
+"o": [
+"By writing over the endorser's signature a direction to pay the instrument to or to the order of himself or some other person",
+"By returning the instrument to the original drawer to re-endorse with the transferee's full name",
+"By affixing an allonge with a notarised declaration signed by two independent witnesses",
+"By scoring out the blank signature and substituting it with their own signature as drawer"
+],
+"a": 0,
+"e": "Section 49 provides that the holder may, without signing their own name, write over the endorser's signature a direction to pay to any other person as endorsee, thereby converting the blank endorsement into an endorsement in full without incurring personal endorser liability.",
+"src": "Negotiable Instruments Act, 1881, Section 49",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-9d9cf70fbe40",
+"q": "Under Section 14 of the Negotiable Instruments Act, 1881, when is a promissory note, bill of exchange, or cheque said to be 'negotiated'?",
+"o": [
+"When it is transferred to any person so as to constitute that person the holder thereof",
+"When it is delivered to an agent for the limited purpose of safe custody or safe deposit",
+"When an assignment deed is executed and registered under the Transfer of Property Act, 1882",
+"When the paying bank certifies that the funds have been ear-marked in the drawer's account"
+],
+"a": 0,
+"e": "Section 14 of the NI Act defines negotiation: 'When a promissory note, bill of exchange or cheque is transferred to any person, so as to constitute that person the holder thereof, the instrument is said to be negotiated.'",
+"src": "Negotiable Instruments Act, 1881, Section 14",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-59123ff91cc6",
+"q": "Under Section 45A of the Negotiable Instruments Act, 1881, what is the right of the holder if a bill of exchange or cheque is lost before it is overdue?",
+"o": [
+"The holder may apply to the drawer for another bill of the same tenor, giving security to indemnify the drawer if found",
+"The holder is automatically entitled to claim immediate cash compensation from the paying banker",
+"The holder must file a police FIR and wait until a court declares the drawer insolvably bound to pay",
+"The holder's underlying debt is extinguished unless the original paper instrument is retrieved"
+],
+"a": 0,
+"e": "Under Section 45A, if a bill is lost before it is overdue, the person who was the holder may apply to the drawer to give another bill of the same tenor, giving security to the drawer, if required, to indemnify against all persons whatever in case the bill alleged to have been lost shall be found again.",
+"src": "Negotiable Instruments Act, 1881, Section 45A",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-a6350a4753be",
+"q": "Under Section 84 of the Negotiable Instruments Act, 1881, what happens if a cheque is not presented for payment within a reasonable time and the drawer suffers actual damage through the failure of the drawee bank?",
+"o": [
+"The drawer is discharged to the extent of such damage, but the holder becomes a creditor of the bank in lieu of the drawer",
+"The drawer remains fully liable on the cheque, but can sue the collecting banker for civil damages",
+"The entire debt between the drawer and the holder is unconditionally extinguished irrespective of the amount lost",
+"The paying banker's liquidator must immediately honour the cheque from the DICGC reserve fund"
+],
+"a": 0,
+"e": "Under Section 84(1) and 84(3), the drawer is discharged to the extent of the damage suffered (i.e. money lost in the insolvent bank). The holder is substituted as a creditor of such banker in place of the drawer to the extent of such discharge.",
+"src": "Negotiable Instruments Act, 1881, Section 84",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-01b594857caa",
+"q": "When a Judicial Magistrate First Class or Metropolitan Magistrate tries an offence under Section 138 summarily pursuant to Section 143 of the Negotiable Instruments Act, 1881, what is the maximum sentence of imprisonment that can be passed in such a summary trial?",
+"o": [
+"Imprisonment for a term not exceeding one year and a fine exceeding five thousand rupees",
+"Imprisonment for a term not exceeding two years and a fine up to twice the cheque amount",
+"Imprisonment for a term not exceeding three months and a fine up to five lakh rupees",
+"Imprisonment for a term not exceeding six months with mandatory community service"
+],
+"a": 0,
+"e": "The proviso to Section 143(1) of the NI Act specifies that in a summary trial under this section, it shall be lawful for the Magistrate to pass a sentence of imprisonment for a term not exceeding one year and an amount of fine exceeding five thousand rupees.",
+"src": "Negotiable Instruments Act, 1881, Section 143(1) Proviso",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-0454f2222e47",
+"q": "Under Section 147 of the Negotiable Instruments Act, 1881, what is the legal nature of offences punishable under the Act regarding compounding?",
+"o": [
+"Every offence punishable under the Act is compoundable, notwithstanding anything contained in the Code of Criminal Procedure",
+"Offences are compoundable only with the prior written permission of the High Court having jurisdiction",
+"Offences under Section 138 are non-compoundable once formal charges have been framed",
+"Offences are compoundable only if the total cheque amount does not exceed Rs. 50,000"
+],
+"a": 0,
+"e": "Section 147 of the NI Act states: 'Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), every offence punishable under this Act shall be compoundable.'",
+"src": "Negotiable Instruments Act, 1881, Section 147",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-805fbec77e16",
+"q": "What statutory presumption is enacted under Section 139 of the Negotiable Instruments Act, 1881 in favour of the holder of a cheque?",
+"o": [
+"The holder received the cheque for the discharge, in whole or in part, of any debt or other liability",
+"The drawer was of sound mind and had sufficient clear balance at the time of drawing",
+"The signature on the cheque was verified and approved by the drawee branch prior to delivery",
+"The endorsement chain is complete and legally genuine without requiring proof"
+],
+"a": 0,
+"e": "Section 139 provides: 'It shall be presumed, unless the contrary is proved, that the holder of a cheque received the cheque of the nature referred to in section 138 for the discharge, in whole or in part, of any debt or other liability.'",
+"src": "Negotiable Instruments Act, 1881, Section 139",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-364a8e237488",
+"q": "Under Section 56 of the Negotiable Instruments Act, 1881, what is the legal validity of an endorsement that purports to transfer only a part of the amount remaining due on the instrument?",
+"o": [
+"It is invalid as a negotiation; no writing on a negotiable instrument is valid which purports to transfer a part only of the amount payable",
+"It is valid, provided the endorser deposits the remaining balance with the drawee bank within 7 days",
+"It operates as a valid assignment of the whole instrument in favour of the endorsee",
+"It is valid only if accepted by the drawer in writing prior to presentment"
+],
+"a": 0,
+"e": "Section 56 states that no writing on a negotiable instrument is valid for the purpose of negotiation which purports to transfer to the endorsee a part only of the amount payable. However, if the amount has been partly paid, a note to that effect may be endorsed and the balance negotiated.",
+"src": "Negotiable Instruments Act, 1881, Section 56",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-72c1d07dc763",
+"q": "Under Section 43 of the Negotiable Instruments Act, 1881, what is the legal effect when a negotiable instrument is made, drawn, accepted, or endorsed without consideration?",
+"o": [
+"It creates no obligation between immediate parties, but a subsequent holder for consideration can recover the amount from their transferor or prior parties",
+"It is void ab initio against all parties including any subsequent holder in due course",
+"It renders the drawer liable to immediate summary attachment of movable property",
+"It converts the instrument into an ordinary bond enforceable under the Indian Contract Act only"
+],
+"a": 0,
+"e": "Section 43 stipulates that a negotiable instrument made without consideration creates no obligation between the immediate parties. However, if any party has transferred the instrument to a holder for a consideration, such holder and every subsequent holder deriving title from them may recover the amount.",
+"src": "Negotiable Instruments Act, 1881, Section 43",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-60c10985e253",
+"q": "Under Section 42 of the Negotiable Instruments Act, 1881, how does the acceptance of a bill drawn in a fictitious name affect the acceptor's liability to a holder in due course?",
+"o": [
+"The acceptor is not relieved from liability if the bill is endorsed by the same hand as the drawer's signature",
+"The bill is deemed void for fraud and the acceptor is completely discharged",
+"The acceptor can disown liability by proving that the drawer never existed",
+"The liability is transferred wholly to the collecting bank that presented the bill"
+],
+"a": 0,
+"e": "Section 42 provides that an acceptor of a bill of exchange drawn in a fictitious name, and payable to the drawer's order, is not relieved from liability to any holder in due course by reason of the drawer being fictitious, if the holder can show that the endorsement is in the same hand as the drawer's signature.",
+"src": "Negotiable Instruments Act, 1881, Section 42",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-c270387cb957",
+"q": "Under Section 20 of the Negotiable Instruments Act, 1881, what authority does a person confer by delivering a stamped and signed inchoate (incomplete) instrument to another?",
+"o": [
+"Prima facie authority to make or complete upon it a negotiable instrument for any amount specified therein not exceeding the stamp value",
+"Absolute authority to fill in any amount whatsoever regardless of the stamp duty paid",
+"Irrevocable power of attorney to alienate the drawer's immovable assets",
+"A limited license to hold the paper strictly as a bailee without right of transfer"
+],
+"a": 0,
+"e": "Section 20 provides that delivering an inchoate stamped instrument gives prima facie authority to the holder to make or complete it into a negotiable instrument for any amount specified therein and not exceeding the amount covered by the stamp.",
+"src": "Negotiable Instruments Act, 1881, Section 20",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-d6a92eca1257",
+"q": "Under Section 31 of the Negotiable Instruments Act, 1881, what is the drawee bank's liability for wrongful dishonour of a cheque when it has sufficient funds properly applicable to payment?",
+"o": [
+"The banker must compensate the drawer for any loss or damage caused by such dishonour",
+"The banker must pay a penalty equal to twice the cheque amount directly to the payee",
+"The banker's operating license is suspended until the customer's grievance is redressed",
+"The banker is liable only to refund the ledger folio and maintenance charges to the drawer"
+],
+"a": 0,
+"e": "Under Section 31, the drawee of a cheque having sufficient funds of the drawer in their hands properly applicable to the payment of such cheque must pay the cheque when duly required so to do, and, in default of such payment, must compensate the drawer for any loss or damage caused by such default.",
+"src": "Negotiable Instruments Act, 1881, Section 31",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-5d1b8d2fbaf9",
+"q": "Under Section 145(1) of the Negotiable Instruments Act, 1881, how may the evidence of the complainant be given in a trial under Section 138?",
+"o": [
+"The evidence of the complainant may be given on affidavit and read in evidence in any inquiry or trial",
+"The complainant must strictly appear in the witness box for chief examination in person without exception",
+"The evidence must be taken on video recording submitted to the Chief Judicial Magistrate",
+"The evidence cannot be submitted by affidavit unless the drawer fails to appear after 3 summons"
+],
+"a": 0,
+"e": "Section 145(1) provides: 'Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), the evidence of the complainant may be given by him on affidavit and may, subject to all just exceptions, be read in evidence in any inquiry, trial or other proceeding under the said Code.'",
+"src": "Negotiable Instruments Act, 1881, Section 145(1)",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-4063c5a170d5",
+"q": "Under Section 146 of the Negotiable Instruments Act, 1881, what evidentiary status is accorded to a bank's slip or memo with an official mark denoting that a cheque has been dishonoured?",
+"o": [
+"The Court shall presume the fact of dishonour unless and until such fact is disproved",
+"It is conclusive proof of dishonour that cannot be challenged or rebutted under any circumstances",
+"It is mere hearsay evidence requiring testimony from the branch manager before being marked as an exhibit",
+"It is inadmissible in criminal trials unless accompanied by a certificate under Section 65B of the Evidence Act"
+],
+"a": 0,
+"e": "Section 146 provides that the Court shall, in respect of every proceeding under Chapter XVII, on production of bank's slip or memo having thereon the official mark denoting that the cheque has been dishonoured, presume the fact of dishonour of such cheque, unless and until such fact is disproved.",
+"src": "Negotiable Instruments Act, 1881, Section 146",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-649644c2fa62",
+"q": "Under Section 144 of the Negotiable Instruments Act, 1881, which of the following is a recognized statutory mode for service of summons to an accused or witness?",
+"o": [
+"By speed post or by such courier services as are approved by a Court of Session",
+"By publication in a national newspaper having wide circulation in the district",
+"By affixing the notice on the notice board of the local Lead District Bank branch",
+"By oral announcement via local executive magistrate's drum-beating order"
+],
+"a": 0,
+"e": "Section 144(1) of the NI Act states that a Magistrate issuing a summons to an accused or witness may direct a copy of summons to be served at the place where such person ordinarily resides or carries on business by speed post or by such courier services as are approved by a Court of Session.",
+"src": "Negotiable Instruments Act, 1881, Section 144",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-34b16ae14ec5",
+"q": "Under Section 72 of the Negotiable Instruments Act, 1881, what is the rule regarding the presentment of a cheque to charge the drawer?",
+"o": [
+"It must be presented at the bank upon which it is drawn before the relation between the drawer and the banker has been altered to the prejudice of the drawer",
+"It must be presented within 24 hours of issuance regardless of distance or intervening public holidays",
+"It must be presented directly at the head office clearing cell of the drawee bank",
+"It can be presented at any time within 3 years without affecting the drawer's liability"
+],
+"a": 0,
+"e": "Section 72 provides: 'Subject to the provisions of section 84, a cheque must, in order to charge the drawer, be presented at the bank upon which it is drawn before the relation between the drawer and his banker has been altered to the prejudice of the drawer.'",
+"src": "Negotiable Instruments Act, 1881, Section 72",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-3d6b38b3fcc6",
+"q": "Regarding inland cheques and bills, what is the statutory requirement under the Negotiable Instruments Act, 1881 regarding 'Noting' and 'Protest' upon dishonour?",
+"o": [
+"Noting and protest are optional for inland instruments, whereas protest may be required by law for foreign bills",
+"Noting and protest are mandatory within 48 hours for all inland cheques exceeding Rs. 50,000",
+"A cheque cannot be prosecuted under Section 138 unless protested by a Notary Public",
+"Noting is mandatory for cheques, but protest applies exclusively to promissory notes"
+],
+"a": 0,
+"e": "Under Sections 100 and 104 of the NI Act, noting and protest are optional for inland bills and cheques. Section 104 requires protest only for foreign bills when required by the law of the place where they are drawn.",
+"src": "Negotiable Instruments Act, 1881, Sections 99, 100, 104",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-6749d93090e6",
+"q": "Under Section 58 of the Negotiable Instruments Act, 1881, what is the legal position of a person who possesses a cheque obtained by an offence, fraud, or for an unlawful consideration?",
+"o": [
+"No person is entitled to receive payment unless they are a holder in due course or claim through one",
+"The possessor has good title against everyone except the original drawer",
+"The possessor can enforce payment against all prior endorsers except the person defrauded",
+"The instrument is void for all purposes and cannot be enforced even by a subsequent holder in due course"
+],
+"a": 0,
+"e": "Section 58 establishes that when an instrument is obtained by an offence or fraud, or for an unlawful consideration, no possessor or endorsee who claims through the person from whom it was so obtained is entitled to receive the amount unless he is, or some person through whom he claims was, a holder in due course.",
+"src": "Negotiable Instruments Act, 1881, Section 58",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-9ef8c0a78a70",
+"q": "Under Section 36 of the Negotiable Instruments Act, 1881, what is the extent of liability of prior parties to a holder in due course?",
+"o": [
+"Every prior party to a negotiable instrument is liable thereon to a holder in due course until the instrument is duly satisfied",
+"Only the immediate preceding endorser is liable to the holder in due course",
+"The drawer is liable, but all intermediate endorsers are discharged upon transfer",
+"Prior parties are liable only if notice of protest has been served within 7 working days"
+],
+"a": 0,
+"e": "Section 36 provides: 'Every prior party to a negotiable instrument is liable thereon to a holder in due course until the instrument is duly satisfied.'",
+"src": "Negotiable Instruments Act, 1881, Section 36",
+"t": "Negotiable Instruments Act and cheques",
+"s": [
+"III",
+"IV"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-16fec9dd348f",
+"q": "What is the current statutory ceiling per depositor for deposit insurance coverage provided by the Deposit Insurance and Credit Guarantee Corporation (DICGC)?",
+"o": [
+"₹1,00,000",
+"₹2,00,000",
+"₹5,00,000",
+"₹10,00,000"
+],
+"a": 2,
+"e": "Under Section 16(1) of the DICGC Act, 1961, the deposit insurance coverage limit was increased to ₹5,00,000 per depositor per bank, effective from February 4, 2020. This covers both principal and interest held in the same right and capacity across savings, current, fixed, and recurring deposit accounts.",
+"src": "DICGC Act, 1961 / RBI Master Circular on DICGC",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-38378d96de86",
+"q": "Which of the following categories of banks is statutorily exempt from registering and paying insurance premiums to the DICGC?",
+"o": [
+"Regional Rural Banks (RRBs)",
+"Local Area Banks (LABs)",
+"Primary Cooperative Banks (Urban Cooperative Banks)",
+"State Co-operative Agriculture and Rural Development Banks (SCARDBs)"
+],
+"a": 3,
+"e": "Under the DICGC Act, 1961, commercial banks, RRBs, LABs, and Urban Cooperative Banks are mandatorily required to be insured by DICGC. State Cooperative Agriculture and Rural Development Banks (SCARDBs) are not covered under the DICGC insurance framework.",
+"src": "Section 2(gg) and Section 11 of the DICGC Act, 1961",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-427f4828a97b",
+"q": "Who pays the deposit insurance premium to the DICGC under the provisions of the DICGC Act, 1961?",
+"o": [
+"The Depositor",
+"The Reserve Bank of India (RBI)",
+"The Central Government",
+"The Insured Bank itself"
+],
+"a": 3,
+"e": "Under Section 15 of the DICGC Act, 1961, the insurance premium is entirely borne by the insured bank and cannot be recovered from the depositors. The premium rate is determined by DICGC with the prior approval of the RBI.",
+"src": "Section 15 of the DICGC Act, 1961",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-fb2de12cc511",
+"q": "Which of the following types of deposits is explicitly excluded from deposit insurance coverage by the DICGC?",
+"o": [
+"Resident Foreign Currency (RFC) Accounts",
+"Deposits of foreign governments",
+"Savings Bank deposits",
+"Fixed deposits of individuals"
+],
+"a": 1,
+"e": "Section 2(g) read with Section 16 of the DICGC Act excludes certain deposits from insurance, such as deposits of foreign governments, deposits of central/state governments, and inter-bank deposits. RFC accounts and standard domestic deposits are covered.",
+"src": "DICGC Act, 1961, Section 16",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-bf80b7abe700",
+"q": "What is the foundational legal characteristic of a 'Demand Deposit' as distinct from a 'Time Deposit' under Indian banking regulations?",
+"o": [
+"It earns a higher rate of interest than fixed deposits.",
+"It is repayable on demand by the depositor at any time.",
+"It cannot be operated through digital banking channels.",
+"It requires a mandatory lock-in period of 7 days."
+],
+"a": 1,
+"e": "Under the Banking Regulation Act, 1949 and RBI Master Directions, demand deposits (such as savings and current accounts) are those which are repayable on demand by the customer, whereas time deposits are repayable after the expiry of a specified period.",
+"src": "Section 5(b) of the Banking Regulation Act, 1949",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-13ea9e263011",
+"q": "Under RBI guidelines, if a Term Deposit matures and proceeds are unclaimed, how does the interest calculation change if the deposit remains unpaid?",
+"o": [
+"It continues to earn the original contracted term deposit rate indefinitely.",
+"It earns interest at the applicable savings bank rate or the contracted rate, whichever is lower, for the period the deposit remains unclaimed.",
+"It ceases to earn any interest immediately upon maturity.",
+"It earns the prevailing repo rate."
+],
+"a": 1,
+"e": "According to RBI directives on interest rates on deposits, if a term deposit matures and is not renewed or withdrawn, the amount left unclaimed shall earn interest at the savings account rate or the contractual rate, whichever is lower, if it is left unclaimed.",
+"src": "RBI Master Direction - Reserve Bank of India (Interest Rate on Deposits) Directions, 2016",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-38d24ba78578",
+"q": "Can deposits held in different branches of the same scheduled commercial bank by a single depositor in the same capacity be aggregated separately for claiming DICGC insurance?",
+"o": [
+"Yes, each branch constitutes a separate insurance entity.",
+"No, all deposits held in the same capacity across all branches of the same bank are aggregated.",
+"Yes, up to a maximum of 3 branches per bank.",
+"Only if the branches are located in different states."
+],
+"a": 1,
+"e": "Under DICGC rules, deposits held by a person in multiple branches of the *same* bank in the same right and capacity are aggregated together, and the insurance cover of ₹5 lakh applies to the total aggregated amount, not per branch.",
+"src": "DICGC General Regulations, 1961",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-a1bb2b117c43",
+"q": "Under the Depositor Education and Awareness (DEA) Fund Scheme established by RBI, funds from which type of accounts/deposits are transferred to the Fund?",
+"o": [
+"Active current accounts with daily transactions",
+"Inoperative accounts and unclaimed deposits lying unoperated for 10 years or more",
+"Overdrawn loan accounts",
+"Disputed court-attached deposit accounts"
+],
+"a": 1,
+"e": "As per Section 26A of the Banking Regulation Act, 1949 and the DEA Fund Scheme, banks must transfer any amount to the credit of any account in India which has not been operated upon for 10 years or any deposit not claimed within 10 years to the RBI DEA Fund.",
+"src": "Section 26A of the Banking Regulation Act, 1949 / RBI DEA Fund Guidelines",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-e58d1356fd57",
+"q": "What is the primary statutory objective of creating the Deposit Insurance and Credit Guarantee Corporation (DICGC)?",
+"o": [
+"To provide direct refinance facilities to commercial banks.",
+"To protect small depositors from the risk of bank failure and instill confidence in the banking system.",
+"To regulate money supply and interest rates in the economy.",
+"To provide insurance cover for commercial loans extended by NBFCs."
+],
+"a": 1,
+"e": "The DICGC was established under the DICGC Act, 1961 primarily to provide insurance protection to depositors of insured banks up to a stipulated limit in the event of bank failures, thereby promoting stability and confidence in the banking system.",
+"src": "Preamble to the DICGC Act, 1961",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-f8f6a7b83406",
+"q": "Under RBI guidelines, what is the maximum permissible period for which premature withdrawal of term deposits can be disallowed by a bank, provided explicit advance notice is given to the depositor?",
+"o": [
+"No restriction can be placed; premature withdrawal must be allowed anytime.",
+"Banks cannot restrict premature withdrawal of retail term deposits up to ₹1 crore, though penalty can be levied.",
+"Up to 1 year for all term deposits.",
+"Only during the first 7 days of the deposit."
+],
+"a": 1,
+"e": "As per RBI instructions on interest rates on deposits, banks are generally required to permit premature withdrawal of retail term deposits (below ₹1 crore). For deposits of ₹1 crore and above, banks have the freedom to offer deposits with or without premature withdrawal facility.",
+"src": "RBI Master Direction - Interest Rate on Deposits",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-77eb4815a435",
+"q": "In the context of deposit accounts, what does the legal mandate of 'Nomination' under Section 45ZA of the Banking Regulation Act, 1949 signify?",
+"o": [
+"The nominee becomes the absolute owner of the deposit funds upon the depositor's death, superseding all legal heirs.",
+"The nominee is authorized to receive the deposit amount upon the depositor's death as a trustee for the legal heirs, discharging the bank of its liability.",
+"The nominee acquires co-ownership rights in the deposit immediately upon registration.",
+"Nomination automatically transfers the account ownership without requiring a death certificate."
+],
+"a": 1,
+"e": "Section 45ZA of the BR Act provides that a nominee receives the deposit monies upon the death of the account holder as a valid discharge to the bank, though the legal heirs retain their substantive succession rights under personal law (as established by the Supreme Court in *Smt. Sarbati Devi v. Usha Devi*).",
+"src": "Section 45ZA of the Banking Regulation Act, 1949",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-7f817fe47d7d",
+"q": "Under RBI instructions regarding Basic Savings Bank Deposit Accounts (BSBDA), which of the following features is mandatory?",
+"o": [
+"Mandatory minimum balance requirement of ₹1,000",
+"Provision of a minimum of 4 withdrawals per month, including ATM withdrawals, without any charge",
+"Prohibition of any digital or electronic fund transfers",
+"Fixed lock-in period of 3 years"
+],
+"a": 1,
+"e": "As per RBI guidelines on BSBDA (popularly known as no-frills accounts), the account must have zero minimum balance requirement, and banks must provide free of cost a minimum of 4 withdrawals per month (including ATM/branch/online) along with a free ATM-cum-debit card.",
+"src": "RBI Master Circular on Customer Service in Banks / BSBDA Guidelines",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-03216c7a347d",
+"q": "If a bank goes into liquidation, how are dues owed by a depositor to the same bank offset against their deposit accounts before calculating the net insured amount payable by DICGC?",
+"o": [
+"Dues owed by the depositor are ignored, and full insurance is paid.",
+"The bank must net off any legally enforceable debt/loan owed by the depositor to the bank from the deposit balance before determining the net claim eligible for DICGC insurance.",
+"Loans are recovered exclusively from DICGC funds.",
+"Deposits are paid out first, and loan recovery is pursued separately years later."
+],
+"a": 1,
+"e": "Under DICGC operational norms and general principles of set-off, the net deposit payable to a depositor is calculated after setting off any legally enforceable dues/loans owed by that depositor to the bank, as insurance applies only to the net credit balance.",
+"src": "DICGC Act, 1961, Section 16 & Legal Principles of Set-off",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-b55b4ccce2d6",
+"q": "Which statutory body holds the regulatory and supervisory authority over the DICGC?",
+"o": [
+"Securities and Exchange Board of India (SEBI)",
+"Insurance Regulatory and Development Authority of India (IRDAI)",
+"Reserve Bank of India (RBI)",
+"Ministry of Finance, Department of Financial Services"
+],
+"a": 2,
+"e": "The DICGC is a wholly owned subsidiary of the Reserve Bank of India, established under the DICGC Act, 1961, and functions under the regulatory oversight and control of the RBI.",
+"src": "Section 3 & Section 38 of the DICGC Act, 1961",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-19"
+},
+{
+"id": "ai-98e4582e64ed",
+"q": "Under RBI Master Directions on KYC, what specific category of deposit accounts is subjected to simplified due diligence for individuals who do not possess officially valid documents (OVDs)?",
+"o": [
+"High-net-worth Current Accounts",
+"Small Accounts",
+"NRE/NRO Term Deposits",
+"Corporate Salary Accounts"
+],
+"a": 1,
+"e": "Under the PML Rules and RBI Master Direction on KYC, 'Small Accounts' can be opened with simplified due diligence where an individual does not have OVDs, subject to certain transaction limits (e.g., aggregate credits not exceeding ₹1 lakh in a year).",
+"src": "RBI Master Direction on Know Your Customer (KYC), 2016 (Updated)",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-c57ba2ec4c56",
+"q": "What is the legal status of deposits accepted by an unincorporated body (such as a partnership firm or individual) exceeding the limits specified under Section 45S of the Reserve Bank of India Act, 1934?",
+"o": [
+"They are fully protected by DICGC insurance.",
+"They are legally valid provided tax is paid.",
+"Acceptance of such deposits is a criminal offense punishable under the RBI Act.",
+"They are treated as normal time deposits under RBI supervision."
+],
+"a": 2,
+"e": "Section 45S of the RBI Act, 1934 prohibits unincorporated bodies (individuals, firms) from accepting deposits from the public beyond specified limits. Acceptance of deposits in contravention of this section is a cognizable criminal offense.",
+"src": "Section 45S and Section 58E of the Reserve Bank of India Act, 1934",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-cce1cf6f1ee1",
+"q": "Under RBI guidelines on 'Inoperative Accounts', after how many years of continuous inactivity (no customer-induced transactions) is a savings or current account classified as inoperative / dormant?",
+"o": [
+"1 year",
+"2 years",
+"5 years",
+"10 years"
+],
+"a": 1,
+"e": "As per RBI guidelines on dormant/inoperative accounts, if there are no customer-induced transactions (such as debit/credit by customer) in a savings or current account for a period of over 2 years, the account is classified as inoperative.",
+"src": "RBI Master Circular on Customer Service in Banks",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-dbc3a6b6a467",
+"q": "In the context of NRE (Non-Resident External) Rupee accounts, what is the regulatory tax status of interest income earned by the account holder under the Income Tax Act, 1961?",
+"o": [
+"Fully taxable at slab rates",
+"Exempt from income tax in India",
+"Taxable at a flat rate of 20%",
+"Subject to TDS at 30%"
+],
+"a": 1,
+"e": "Under Section 10(4)(ii) of the Income Tax Act, 1961, interest income earned from NRE (Non-Resident External) accounts by an individual who is a resident outside India (as per FEMA) is completely exempt from income tax in India.",
+"src": "Section 10(4)(ii) of the Income Tax Act, 1961 / FEMA Regulations",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-3949437e9359",
+"q": "What is the distinguishing feature of an FCNR(B) (Foreign Currency Non-Resident (Bank)) deposit account maintained by banks in India?",
+"o": [
+"It can only be maintained in Indian Rupees.",
+"The principal and interest are denominated and repaid in foreign currency, protecting the depositor against exchange rate fluctuations.",
+"It does not earn any interest.",
+"It is exclusively meant for resident Indian citizens."
+],
+"a": 1,
+"e": "Under RBI/FEMA regulations, FCNR(B) deposits allow eligible non-residents to maintain term deposits in permitted foreign currencies (such as USD, GBP, EUR, JPY, AUD, CAD), insulating the depositor from rupee exchange rate risk.",
+"src": "RBI Master Direction on Remittance Facilities and Foreign Currency Accounts",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-19"
+},
+{
+"id": "ai-3199cbbe5e77",
+"q": "Under the Foreign Exchange Management Act (FEMA) and RBI regulations, what is the maximum permissible maturity period for FCNR(B) term deposits?",
+"o": [
+"1 year",
+"3 years",
+"5 years",
+"No limit, but currently restricted up to a maximum of 5 years by RBI regulations"
+],
+"a": 2,
+"e": "As per RBI Master Directions on FEMA (Deposit) Regulations, FCNR(B) deposits can be accepted for maturity periods of 1 year up to a maximum of 5 years.",
+"src": "RBI Master Direction - Foreign Currency Accounts by persons resident in India",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-80d2222d58c6",
+"q": "How does the DICGC finance its deposit insurance obligations if the insurance fund is insufficient to meet payouts arising from large-scale bank failures?",
+"o": [
+"By levying immediate emergency penalties on account holders.",
+"By borrowing from the Reserve Bank of India under Section 18 of the DICGC Act, or utilizing the Deposit Insurance Fund and premium reserves.",
+"By issuing public equity shares through an IPO.",
+"By seeking direct budgetary grants from the State Governments."
+],
+"a": 1,
+"e": "Section 18 of the DICGC Act, 1961 empowers the Corporation to borrow from the Reserve Bank of India such sums as may be required at any time, in addition to drawing from its Deposit Insurance Fund built through accumulated premiums and investment income.",
+"src": "Section 18 of the DICGC Act, 1961",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
+},
+{
+"id": "ai-757aa3f47762",
+"q": "Under the DICGC Act, 1961, which specific institutions are empowered to inspect the books and accounts or request returns from insured banks to verify deposit data?",
+"o": [
+"Securities and Exchange Board of India (SEBI)",
+"Deposit Insurance and Credit Guarantee Corporation (DICGC) / Reserve Bank of India (RBI) on its behalf",
+"Registrar of Cooperative Societies (RCS) exclusively",
+"Comptroller and Auditor General of India (CAG)"
+],
+"a": 1,
+"e": "Section 19 and Section 31 of the DICGC Act, 1961 empower the Corporation or the RBI (acting on behalf of DICGC) to inspect the books and accounts of insured banks and call for returns and information necessary for administering deposit insurance.",
+"src": "Sections 19, 31, and 33 of the DICGC Act, 1961",
+"t": "Deposit insurance",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-19"
 }
 ]
 }
