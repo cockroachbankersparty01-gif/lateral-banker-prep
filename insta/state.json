@@ -106,6 +106,12 @@
    "slot": "rbi",
    "id": "18008226372040538",
    "link": "https://www.instagram.com/p/DhHZgTEjXjS/"
+  },
+  {
+   "at": "2026-12-19T11:27+05:30",
+   "slot": "poster",
+   "id": "18112233323340249",
+   "link": "https://www.instagram.com/p/DhHoVLoJDUE/"
   }
  ],
  "rbi_done": [
@@ -131,6 +137,9 @@
    "bob-3088536",
    "pnb-so-hrp-2026-27",
    "sbi-3089384"
+  ],
+  "poster": [
+   "nhb-3092077"
   ]
  }
 }
