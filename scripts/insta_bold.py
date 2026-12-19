@@ -236,6 +236,20 @@ async def shoot_reel(h, folder, fps=30, secs=15):
         await b.close()
 
 
+def add_outro(f):
+    """Append the 2.5 s Lateral Banker Prep logo animation (insta/assets/outro.mp4) to the end of a Reel."""
+    outro = ROOT / "insta/assets/outro.mp4"
+    if not outro.exists():
+        return
+    tmp = Path(str(f) + ".tmp.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-i", str(outro), "-filter_complex",
+                    "[0:v]fps=30,setsar=1[v0];[1:v]fps=30,setsar=1[v1];[0:a]aresample=44100,aformat=channel_layouts=stereo[a0];"
+                    "[1:a]aresample=44100,aformat=channel_layouts=stereo[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
+                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(f)
+
+
 def caption(j, L, kind):
     last = fdate(j["last"])
     lines = [f"🚨 New vacancy: {j['bank']} – {j['post']}" + (f" ({j['n']} {'post' if j['n'] == '1' else 'posts'})" if j["n"] else ""), ""]
@@ -273,6 +287,7 @@ def render(kind, job_id=None):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", f"{tmp}/%04d.jpg", "-i", str(MUSIC),
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
                             "-b:a", "192k", "-t", "15", "-movflags", "+faststart", str(f)], check=True)
+        add_outro(f)
     st["bold_done"][kind] = (st["bold_done"][kind] + [j["id"]])[-200:]
     cap = ip.hing(caption(j, L, kind), kind)
     PLAN.write_text(json.dumps({"slot": kind, "date": day.isoformat(), "caption": cap[:2150],

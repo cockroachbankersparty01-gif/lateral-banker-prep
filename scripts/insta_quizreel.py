@@ -138,6 +138,8 @@ def render(kind):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", f"{tmp}/%04d.jpg", "-i", str(MUSIC),
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac",
                         "-b:a", "192k", "-t", "13", "-movflags", "+faststart", str(f)], check=True)
+        from insta_bold import add_outro
+        add_outro(f)
     opts = "\n".join(f"{'ABCD'[i]}) {o}" for i, o in enumerate(q["o"]))
     cap = (f"Can you answer this in 5 seconds? ⏱️\n\n{q['q']}\n\n{opts}\n\n"
            f"Comment your answer BEFORE the reveal 👇 Then send this to a banker friend and see if they get it right.\n\n"
