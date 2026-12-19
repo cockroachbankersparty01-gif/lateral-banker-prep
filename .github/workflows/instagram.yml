@@ -76,7 +76,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           s=${{ steps.slot.outputs.slot }}
-          if [ "$s" = quiz ] || [ "$s" = story ]; then
+          if [ "$s" = manual ]; then
+            python scripts/insta_post.py manual
+          elif [ "$s" = quiz ] || [ "$s" = story ]; then
             python scripts/insta_quizreel.py render $s
           elif [ "$s" = poster ] || [ "$s" = reel ]; then
             python scripts/insta_bold.py render $s ${{ inputs.job && format('--job {0}', inputs.job) || '' }}
@@ -90,7 +92,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add insta/out
+          git add -A insta/out insta/manual
           git commit -q -m "Instagram image ${{ steps.slot.outputs.slot }} $(date -u +%F)" || true
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -104,6 +106,7 @@ jobs:
         if: success() && steps.render.outputs.skip != '1'
         run: |
           git add insta/state.json 2>/dev/null || true
+          git add -A insta/manual 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Instagram post log"
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

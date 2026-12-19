@@ -460,8 +460,24 @@ def publish(sha, dry=False):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
 
 
+def render_manual():
+    """Post a ready-made file: insta/manual/next.json = {"files": [...], "caption": "..."} (used once, then cleared)."""
+    m = load(ROOT / "insta/manual/next.json", None)
+    if not m or not m.get("files"):
+        print("Nothing in insta/manual/next.json. Nothing to post.")
+        return
+    st = load(STATE, {})
+    PLAN.write_text(json.dumps({"slot": "manual", "date": today().isoformat(), "caption": m.get("caption", "")[:2150],
+                                "files": m["files"], "story": bool(m.get("story")), "state": st}, ensure_ascii=False, indent=1))
+    (ROOT / "insta/manual/next.json").unlink()
+    print(m.get("caption", ""))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if a and a[0] == "manual":
+        render_manual()
+        sys.exit(0)
     if a and a[0] == "render":
         if "--date" in a:
             os.environ["POST_DATE"] = a[a.index("--date") + 1]
