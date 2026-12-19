@@ -112,6 +112,12 @@
    "slot": "poster",
    "id": "18112233323340249",
    "link": "https://www.instagram.com/p/DhHoVLoJDUE/"
+  },
+  {
+   "at": "2026-12-19T13:53+05:30",
+   "slot": "quiz",
+   "id": "18588575608074642",
+   "link": "https://www.instagram.com/p/DhH4_EEDLyU/"
   }
  ],
  "rbi_done": [
@@ -119,12 +125,12 @@
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220"
  ],
  "q_done": [
-  "ai-2448384a6a7a"
+  "ai-2448384a6a7a",
+  "ai-84e46f9af24f"
  ],
  "quiz": {
-  "date": "2026-12-18",
-  "id": "ai-2448384a6a7a",
-  "answered": true
+  "date": "2026-12-19",
+  "id": "ai-84e46f9af24f"
  },
  "bold_done": {
   "reel": [
