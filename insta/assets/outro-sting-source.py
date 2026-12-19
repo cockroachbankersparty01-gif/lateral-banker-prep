@@ -1,6 +1,6 @@
 # Original 2.5 s sound logo for the outro: whoosh, impact, bright chord chime
 import numpy as np, wave
-SR=44100;T=2.5;N=int(SR*T);out=np.zeros(N);rng=np.random.default_rng(5);tt=lambda d:np.arange(int(d*SR))/SR
+SR=44100;T=3.0;N=int(SR*T);out=np.zeros(N);rng=np.random.default_rng(5);tt=lambda d:np.arange(int(d*SR))/SR
 def add(s,st,a=1):
     i=int(st*SR);n=min(len(s),N-i);out[i:i+n]+=a*s[:n]
 t=tt(.35);w=np.cumsum(rng.standard_normal(len(t)));w-=np.convolve(w,np.ones(25)/25,'same');add(w/np.abs(w).max()*(t/.35)**2,0,.35)

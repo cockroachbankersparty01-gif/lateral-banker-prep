@@ -221,7 +221,7 @@ async def shoot_poster(h, f):
         await b.close()
 
 
-async def shoot_reel(h, folder, fps=30, secs=15):
+async def shoot_reel(h, folder, fps=30, secs=15):  # also used for the 3 s ending
     from playwright.async_api import async_playwright
     page = Path(folder) / "reel.html"
     page.write_text(h)
@@ -236,18 +236,52 @@ async def shoot_reel(h, folder, fps=30, secs=15):
         await b.close()
 
 
-def add_outro(f):
-    """Append the 2.5 s Lateral Banker Prep logo animation (insta/assets/outro.mp4) to the end of a Reel."""
-    outro = ROOT / "insta/assets/outro.mp4"
-    if not outro.exists():
-        return
-    tmp = Path(str(f) + ".tmp.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-i", str(outro), "-filter_complex",
-                    "[0:v]fps=30,setsar=1[v0];[1:v]fps=30,setsar=1[v1];[0:a]aresample=44100,aformat=channel_layouts=stereo[a0];"
-                    "[1:a]aresample=44100,aformat=channel_layouts=stereo[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
-                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(tmp)], check=True)
-    tmp.replace(f)
+def outro_html(day):
+    jobs = sorted(ip.open_jobs(day), key=lambda j: j["last"])
+    cards = "".join(
+        f"<div class='card job' style='animation-delay:{1.2 + 0.25 * i:.2f}s'><h3>{E(j['bank'])}</h3>"
+        f"<p><span class='tag'>Open</span>{E(cut(j["post"], 24))} · <span class='ld'>last date {E(dt.date.fromisoformat(j['last']).strftime('%-d %b'))}</span></p></div>"
+        for i, j in enumerate(jobs[:3]))
+    c = ip.cfg()
+    cta, sub = (("Download free on Google Play", "Link in bio") if c["app_live"]
+                else ("Follow @lateral_banker_prep", "Bank jobs · RBI updates · Daily quiz"))
+    n = len(jobs)
+    numline = f"{n} openings live now · checked against official notices" if n else "New openings every day"
+    h = (Path(__file__).resolve().parent / "insta_outro.html").read_text()
+    return (h.replace("FONTURL", FONT).replace("JOBS", cards).replace("NUMLINE", E(numline))
+             .replace("CTATEXT", E(cta)).replace("SUBTEXT", E(sub)))
+
+
+def make_outro(day, folder):
+    """3-second ending: the app on a phone loading today's live job openings, then the follow / download line."""
+    sub = Path(folder) / "outro"
+    sub.mkdir(exist_ok=True)
+    asyncio.run(shoot_reel(outro_html(day), sub, secs=3))
+    out = Path(folder) / "outro.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", f"{sub}/%04d.jpg",
+                    "-i", str(ROOT / "insta/assets/outro-sting.m4a"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-t", "3", str(out)], check=True)
+    return out
+
+
+def add_outro(f, day=None):
+    """Append the app ending to a Reel. Falls back to the static logo clip (insta/assets/outro.mp4)."""
+    day = day or ip.today()
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            outro = make_outro(day, tmp)
+        except Exception as e:
+            print("App ending failed, using logo clip:", e)
+            outro = ROOT / "insta/assets/outro.mp4"
+        if not outro.exists():
+            return
+        t = Path(str(f) + ".tmp.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-i", str(outro), "-filter_complex",
+                        "[0:v]fps=30,setsar=1[v0];[1:v]fps=30,setsar=1[v1];[0:a]aresample=44100,aformat=channel_layouts=stereo[a0];"
+                        "[1:a]aresample=44100,aformat=channel_layouts=stereo[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
+                        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(t)], check=True)
+        t.replace(f)
 
 
 def caption(j, L, kind):
