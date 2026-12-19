@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T03:03:19Z",
+"updated": "2026-12-19T03:01:40Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -875,6 +875,40 @@
 "hash": "a2cf9c3926a4",
 "at": "2026-12-17",
 "src": "https://sbi.bank.in/web/careers/current-openings"
+},
+"nhb-3092077": {
+"dates": {
+"last": "2027-02-02"
+},
+"posts": [
+{
+"name": "General Manager (Information Technology)",
+"scale": "TEG Scale VII",
+"n": 1
+},
+{
+"name": "Assistant General Manager (Human Resource)",
+"scale": "SMG Scale V",
+"n": 1
+}
+],
+"dept": "Human Resource Management Department",
+"summary": "2 posts · Scale V & VII · Graduate/MBA + experience · apply by 02 Feb 2027",
+"education": "B. Tech / BE in Computer Science / IT for GM-IT; MBA (HR) / PGDM (HR) for AGM-HR",
+"experience": "Minimum 12 years post qualification experience in IT Department for GM-IT; minimum 5 years experience in HR Department for AGM-HR",
+"posting": "New Delhi",
+"pay": "IBA payscale as applicable in Public Sector Banks",
+"selection": "Shortlisting and personal interview",
+"type": "contract (3 years)",
+"apply": "Candidates have to fill in the application form enclosed as Annexure-1 and attach self-attested copies of documents, ACRs/APARs for the last 3 years, NOC, and Vigilance Clearance Certificate. The application must be forwarded through proper channel to the Deputy General Manager, Human Resource Management Department, National Housing Bank, Core 5A, India Habitat Centre, Lodhi Road, New Delhi - 110003 so as to reach…",
+"checks": {
+"dates": true,
+"total": true,
+"dropped": []
+},
+"hash": "262809297b63",
+"at": "2026-12-19",
+"src": "https://www.nhb.org.in/wp-content/uploads/2026/12/Advertisement-on-deputation.docx.pdf"
 }
 }
 }
