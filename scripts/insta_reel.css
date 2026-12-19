@@ -9,7 +9,7 @@
 #b2{width:800px;height:800px;background:#1f5bff;right:-300px;bottom:100px;animation:float 15s ease-in-out reverse forwards}
 @keyframes float{50%{transform:translate(260px,300px) scale(1.2)}100%{transform:translate(0,600px)}}
 #bar{position:absolute;top:0;left:0;height:14px;background:#ffd21f;width:0;animation:bar 15s linear forwards;z-index:9}@keyframes bar{to{width:1080px}}
-.brand{position:absolute;top:60px;left:50%;transform:translateX(-50%);background:#fff;color:#0b1736;border-radius:40px;padding:12px 30px;font-weight:900;font-size:30px;letter-spacing:.06em;z-index:9;white-space:nowrap}.brand b{color:#d7261e}
+.brand{position:absolute;top:60px;left:50%;transform:translateX(-50%);background:#fff;color:#0b1736;border-radius:40px;padding:10px 30px 10px 10px;display:flex;align-items:center;gap:14px;font-weight:900;font-size:30px;letter-spacing:.06em;z-index:9;white-space:nowrap}.brand b{color:#d7261e}
 .sc{position:absolute;inset:0;opacity:0}
 @keyframes show{0%,100%{opacity:1}}
 .s1{animation:vis 0s 0s forwards, hide 0s 3s forwards}.s2{animation:vis 0s 3s forwards,hide 0s 5.5s forwards}.s3{animation:vis 0s 5.5s forwards,hide 0s 9s forwards}.s4{animation:vis 0s 9s forwards,hide 0s 11.5s forwards}.s5{animation:vis 0s 11.5s forwards}
@@ -30,3 +30,5 @@
 .chk small{display:block;font-size:30px;color:#5b6680;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
 .money{font-size:250px;color:#ffd21f;text-shadow:0 14px 0 #b8860b}
 .yb{background:#ffd21f;color:#0b1736;border:8px solid #fff;border-radius:24px;padding:20px 30px;display:inline-block}
+
+.brand::before{content:'';width:54px;height:54px;border-radius:14px;background:url('ICONURL') center/cover;flex-shrink:0}

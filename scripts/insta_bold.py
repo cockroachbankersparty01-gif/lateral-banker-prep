@@ -14,6 +14,7 @@ import insta_post as ip  # noqa: E402
 
 ROOT, OUT, PLAN, STATE = ip.ROOT, ip.OUT, ip.PLAN, ip.STATE
 FONT = (ROOT / "insta/assets/Anton-Regular.ttf").as_uri()
+ICON = (ROOT / "insta/assets/icon-512.png").as_uri()
 MUSIC = ROOT / "insta/assets/beat1.m4a"
 E, cut, fdate = html.escape, ip.cut, ip.fdate
 
@@ -190,7 +191,7 @@ def reel_html(j, L, day):
     left = "Last day today" if days == 0 else "Only 1 day left" if days == 1 else f"Only {days} days left"
     last = dt.date.fromisoformat(j["last"]).strftime("%-d %b %Y")
     post = L["post"]
-    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{REEL_CSS.replace('FONTURL', FONT)}</style></head><body>
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{REEL_CSS.replace('FONTURL', FONT).replace('ICONURL', ICON)}</style></head><body>
 <div id="bg"></div><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div id="bar"></div><div class="brand">LATERAL BANKER <b>PREP</b></div>
 <div class="sc s1"><div class="stamp"><span class="A slam" style="animation-delay:.1s">🚨 New vacancy</span></div>{num}
  <div class="sub up" style="top:1160px;font-size:52px;font-weight:800;animation-delay:1.5s">Bankers, this one is for you 👇</div></div>

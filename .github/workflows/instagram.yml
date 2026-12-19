@@ -1,7 +1,7 @@
 name: Instagram posts
 
 # Five posts a day for working professionals (all times IST).
-# Mon-Sat: 7:15 jobs, 8:45 RBI update, 1:15 quiz Reel, 1:35 quiz Story, 6:30 last date, 9:30 revision fact
+# Mon-Sat: 7:15 jobs, 8:45 RBI update, 1:15 quiz Reel, 1:35 quiz Story, 6:30 last date, 9:30 launch countdown Reel (revision fact after launch)
 # Sunday:  8:30 RBI update, 10:30 weekly jobs carousel, 1:30 quiz, 5:30 last date, 9:00 answer
 on:
   schedule:
@@ -71,7 +71,7 @@ jobs:
         run: |
           pip install -q playwright requests
           sudo apt-get install -y -q fonts-noto-core fonts-noto-color-emoji >/dev/null 2>&1 || true
-          if { [ "${{ steps.slot.outputs.slot }}" = reel ] || [ "${{ steps.slot.outputs.slot }}" = quiz ]; } && ! command -v ffmpeg >/dev/null; then sudo apt-get install -y -q ffmpeg >/dev/null; fi
+          if { [ "${{ steps.slot.outputs.slot }}" = reel ] || [ "${{ steps.slot.outputs.slot }}" = quiz ] || [ "${{ steps.slot.outputs.slot }}" = answer ]; } && ! command -v ffmpeg >/dev/null; then sudo apt-get install -y -q ffmpeg >/dev/null; fi
       - name: Make the image or Reel
         id: render
         env:
@@ -80,6 +80,8 @@ jobs:
           s=${{ steps.slot.outputs.slot }}
           if [ "$s" = manual ]; then
             python scripts/insta_post.py manual
+          elif [ "$s" = answer ]; then
+            python scripts/insta_countdown.py render
           elif [ "$s" = quiz ] || [ "$s" = story ]; then
             python scripts/insta_quizreel.py render $s
           elif [ "$s" = poster ] || [ "$s" = reel ]; then

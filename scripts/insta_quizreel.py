@@ -15,6 +15,7 @@ import insta_post as ip  # noqa: E402
 ROOT, OUT, PLAN, STATE = ip.ROOT, ip.OUT, ip.PLAN, ip.STATE
 HERE = Path(__file__).resolve().parent
 FONT = (ROOT / "insta/assets/Anton-Regular.ttf").as_uri()
+ICON = (ROOT / "insta/assets/icon-512.png").as_uri()
 MUSIC = ROOT / "insta/assets/quiz-beat.m4a"
 E = html.escape
 HOOKS = [("Only 1 in 10", "bankers get", "this right 😳"), ("Can you answer", "this in", "5 seconds? ⏱️"),
@@ -34,7 +35,7 @@ def pick(st):
 
 
 def base_css():
-    return (HERE / "insta_reel.css").read_text().replace("FONTURL", FONT) + (HERE / "insta_quiz.css").read_text()
+    return (HERE / "insta_reel.css").read_text().replace("FONTURL", FONT).replace("ICONURL", ICON) + (HERE / "insta_quiz.css").read_text()
 
 
 def reel_html(q, day):
