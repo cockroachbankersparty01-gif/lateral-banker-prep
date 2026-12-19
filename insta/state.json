@@ -100,10 +100,17 @@
    "slot": "jobs",
    "id": "18121384922118265",
    "link": "https://www.instagram.com/p/DhHPlWnj-FZ/"
+  },
+  {
+   "at": "2026-12-19T09:18+05:30",
+   "slot": "rbi",
+   "id": "18008226372040538",
+   "link": "https://www.instagram.com/p/DhHZgTEjXjS/"
   }
  ],
  "rbi_done": [
-  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201"
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220"
  ],
  "q_done": [
   "ai-2448384a6a7a"
