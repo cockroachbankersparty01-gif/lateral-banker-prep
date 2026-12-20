@@ -35,13 +35,14 @@ def facts_for(item):
 
 def script(topic, facts):
     prompt = (
-        "Write the voiceover for a 25-second Instagram Reel called \"Banker's quick lesson\" for Indian bank officers preparing for "
+        "Write the voiceover for a 14-second Instagram Reel called \"Banker's quick lesson\" for Indian bank officers preparing for "
         "lateral-entry and promotion exams. Use ONLY the facts below; do not add any number, rule or claim that is not in them. "
-        "Plain, friendly Indian English; short sentences; 60 to 80 words in total.\n"
+        "Plain, punchy Indian English; very short sentences; 35 to 45 words in total.\n"
         "Return JSON only: {\"scenes\": [{\"say\": \"spoken sentence\", \"show\": \"big on-screen text, max 16 characters\", \"emoji\": \"one emoji or empty\"}]}\n"
-        "Rules: 7 to 9 scenes. Scene 1 say exactly \"Banker's quick lesson.\" (show \"Quick lesson\"). Scene 2 asks \"What is " + topic + "?\" "
-        "(show the short name). The last scene says \"Save this for your exam, and follow Lateral Banker Prep for one banking concept every day.\" "
-        "(show \"Save it 🔖\"). Write numbers in \"say\" as words people speak (one point five, seventy-five percent) and in \"show\" as digits.\n"
+        "Rules: 5 or 6 scenes. Scene 1 is a scroll-stopping hook of at most 8 words that makes a banker curious "
+        "(for example \"One ratio decides if a loan gets approved.\"), never a greeting. Scene 2 asks \"What is " + topic + "?\" "
+        "(show the short name). The last scene says \"Save this, and follow Lateral Banker Prep for more.\" (show \"Save it 🔖\"). "
+        "Write numbers in \"say\" as words people speak (one point five, seventy-five percent) and in \"show\" as digits.\n"
         f"TOPIC: {topic}\nFACTS: {facts}")
     raw = ib.gemini(prompt)
     data = json.loads(re.sub(r"^```(json)?|```$", "", raw.strip()))
@@ -58,10 +59,9 @@ def script(topic, facts):
         good.append({"say": say, "show": show, "emoji": str(s.get("emoji", ""))[:4]})
     if len(good) < 5:
         raise RuntimeError("script too short")
-    good[0].update(say="Banker's quick lesson.", show="Quick lesson")
     short = topic if len(topic) <= 16 else topic.split()[0]
     if not good[1]["say"].lower().startswith("what is"):
-        good.insert(1, {"say": f"What is {topic}?", "show": short + "?", "emoji": ""})
+        good.insert(1, {"say": f"What is {topic}?", "show": short + "?", "emoji": ""}) if len(good) < 7 else None
     else:
         good[1]["show"] = short + "?"
     return good

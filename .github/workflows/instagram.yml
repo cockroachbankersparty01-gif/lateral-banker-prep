@@ -1,23 +1,20 @@
 name: Instagram posts
 
-# Five posts a day for working professionals (all times IST).
-# Mon-Sat: 7:15 jobs, 8:45 RBI update, 1:15 quiz Reel, 1:35 quiz Story, 6:30 Banker's quick lesson Reel (AI voice), 9:30 launch countdown Reel (revision fact after launch)
-# Sunday:  8:30 RBI update, 10:30 weekly jobs carousel, 1:30 quiz, 5:30 last date, 9:00 answer
+# Instagram posting for working professionals (all times IST).
+# Feed, 4 a day (Mon-Sat): 7:15 jobs, 1:15 quiz Reel, 6:30 Banker's quick lesson Reel, 9:30 launch countdown Reel.
+# Plus a 1:35 quiz Story, and a 3:30 detail graphic only on days a new vacancy appears.
+# Sunday: 10:30 weekly jobs carousel, 1:30 quiz Reel, 1:50 Story, 5:30 lesson Reel, 9:00 countdown Reel.
 on:
   schedule:
     - cron: "45 1 * * 1-6"   # 07:15 IST jobs
-    - cron: "15 3 * * 1-6"   # 08:45 IST RBI update
     - cron: "45 7 * * 1-6"   # 13:15 IST quiz
     - cron: "0 13 * * 1-6"   # 18:30 IST last date
     - cron: "0 16 * * 1-6"   # 21:30 IST answer
-    - cron: "0 3 * * 0"      # Sun 08:30 IST RBI update
     - cron: "0 5 * * 0"      # Sun 10:30 IST weekly carousel
     - cron: "0 8 * * 0"      # Sun 13:30 IST quiz
     - cron: "0 12 * * 0"     # Sun 17:30 IST last date
     - cron: "30 15 * * 0"    # Sun 21:00 IST answer
-    - cron: "30 5 * * *"     # 11:00 IST bold poster, only when a new vacancy came in
-    - cron: "0 14 * * *"     # 19:30 IST animated Reel with music, only for a new vacancy
-    - cron: "0 10 * * *"     # 15:30 IST full vacancy detail graphic (new vacancy, else one older live vacancy)
+    - cron: "0 10 * * *"     # 15:30 IST full vacancy detail graphic, only when a new vacancy came in
     - cron: "5 8 * * 1-6"    # 13:35 IST Story: today's question, reply A-D
     - cron: "20 8 * * 0"     # Sun 13:50 IST Story
   workflow_dispatch:

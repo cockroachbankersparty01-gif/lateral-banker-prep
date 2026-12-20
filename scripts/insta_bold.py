@@ -35,7 +35,7 @@ def pick(day, st, kind, job_id=None):
         live = [j for j in jobs if j["card"] and j["id"] not in done and (dt.date.fromisoformat(j["last"]) - day).days >= 2]
         fresh = sorted([j for j in live if new(j)], key=lambda j: (j.get("addedAt") or ""), reverse=True)
         # no new vacancy today: cover an older live vacancy that never got one, closing soonest first
-        jobs = fresh or sorted(live, key=lambda j: j["last"])
+        jobs = fresh or (sorted(live, key=lambda j: j["last"]) if os.environ.get("BOLD_BACKLOG") else [])
     return jobs[0] if jobs else None
 
 
@@ -254,10 +254,13 @@ def outro_html(day):
     cta, sub = (("Download free on Google Play", "Link in bio") if c["app_live"]
                 else ("Follow @lateral_banker_prep", "Bank jobs · RBI updates · Daily quiz"))
     h = (Path(__file__).resolve().parent / "insta_outro.html").read_text()
+    h = h.replace("a.currentTime=t*1000", f"a.currentTime=t*{OUTRO_SPEED}*1000")
     return (h.replace("FONTDIR", (ROOT / "insta/assets/fonts").as_uri()).replace("CTATEXT", E(cta)).replace("SUBTEXT", E(sub)))
 
 
-OUTRO_SECS = 4.6
+OUTRO_FULL = 4.6
+OUTRO_SPEED = 1.7          # the app animation plays faster at the end of Reels (about 2.7 s)
+OUTRO_SECS = round(OUTRO_FULL / OUTRO_SPEED, 2)
 
 
 def make_outro(day, folder):
@@ -267,7 +270,7 @@ def make_outro(day, folder):
     asyncio.run(shoot_reel(outro_html(day), sub, secs=OUTRO_SECS))
     out = Path(folder) / "outro.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", f"{sub}/%04d.jpg",
-                    "-i", str(ROOT / "insta/assets/outro-sting.m4a"), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                    "-i", str(ROOT / "insta/assets/outro-sting.m4a"), "-af", f"atempo={OUTRO_SPEED}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-t", str(OUTRO_SECS), str(out)], check=True)
     return out
 
