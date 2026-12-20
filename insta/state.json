@@ -190,12 +190,19 @@
    "slot": "lesson",
    "id": "18659163673013749",
    "link": "https://www.instagram.com/reel/DhK6TEKhlLx/"
+  },
+  {
+   "at": "2026-12-20T21:29+05:30",
+   "slot": "answer",
+   "id": "17969998860231100",
+   "link": "https://www.instagram.com/p/DhLR7VFDzm_/"
   }
  ],
  "rbi_done": [
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201",
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
-  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187"
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
  ],
  "q_done": [
   "ai-2448384a6a7a",
@@ -232,5 +239,8 @@
  },
  "countdown_done": "2026-12-20",
  "lesson_next": 1,
- "lesson_done": "2026-12-20"
+ "lesson_done": "2026-12-20",
+ "fact_done": [
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
+ ]
 }
