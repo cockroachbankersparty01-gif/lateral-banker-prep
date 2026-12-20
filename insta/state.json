@@ -178,6 +178,12 @@
    "slot": "quiz",
    "id": "18216314011365563",
    "link": "https://www.instagram.com/reel/DhKfNqth9mF/"
+  },
+  {
+   "at": "2026-12-20T14:24+05:30",
+   "slot": "story",
+   "id": "18346067566261042",
+   "link": ""
   }
  ],
  "rbi_done": [
@@ -193,7 +199,8 @@
  "quiz": {
   "date": "2026-12-20",
   "id": "ai-0997150ec608",
-  "reel": true
+  "reel": true,
+  "story": true
  },
  "bold_done": {
   "reel": [
