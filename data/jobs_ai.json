@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T03:10:33Z",
+"updated": "2026-12-20T16:07:59Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -11,30 +11,63 @@
 "posts": [
 {
 "name": "Generalist Officer",
-"scale": "Scale II",
+"scale": "II",
 "n": 500
 }
 ],
+"cats": {
+"SC": 75,
+"ST": 37,
+"OBC": 135,
+"EWS": 50,
+"UR": 203,
+"PwBD": 20
+},
+"exam": {
+"marks": 150,
+"tests": [
+{
+"name": "English Language",
+"q": 20,
+"min": 20
+},
+{
+"name": "Quantitative Aptitude",
+"q": 20,
+"min": 20
+},
+{
+"name": "Reasoning Ability",
+"q": 20,
+"min": 20
+},
+{
+"name": "Professional Knowledge",
+"q": 90,
+"min": 60
+}
+]
+},
 "dept": "Human Resource Management Department",
 "advt": "AX1/HRM/Generalist Officer/Phase II/2026-27",
-"summary": "500 posts · Generalist Officer Scale II · Bachelor's degree / CA + 3 years officer experience · Apply online by 31.12.2026",
-"education": "Bachelor’s degree / Integrated Dual Degree in any discipline OR Chartered Accountant; desirable: CMA / CFA / ICWA",
-"experience": "Post-qualification work experience of 3 years as an officer in any Scheduled Public Sector Bank or Scheduled Private Sector Bank (Credit / Branch Head preferable)",
-"age": "22-35 years (as on 2026-10-31)",
-"relaxation": "SC/ST: 5 years; OBC (NCL): 3 years; PwBD (SC/ST): 15 years; PwBD (OBC): 13 years; PwBD (GEN/EWS): 10 years; Ex-Servicemen/ECOs/SSCOs: 5 years; 1984 Riot affected: 5 years",
-"posting": "Anywhere in India (PAN India)",
-"fee": "UR / EWS / OBC: ₹1180 (₹1000 + ₹180 GST); SC / ST / PwBD: ₹118 (₹100 + ₹18 GST)",
-"pay": "Rs. 64820 - 2340/1 - 67160 – 2680/10 – 93960",
-"selection": "Online Test (150 marks) and Interview (100 marks) weighted at 75:25, followed by Screening/Document Verification",
+"summary": "500 posts · Scale II · Graduate + 3 years experience · apply by 31 Dec",
+"education": "Bachelor’s degree / Integrated Dual Degree in any discipline or Chartered Accountant",
+"experience": "Post qualification Work Experience of 3 years as an officer in any Scheduled Public Sector Bank, Scheduled Private Sector Bank",
+"age": "Minimum 22 years and Maximum 35 years",
+"relaxation": "SC/ST: 5 Years, OBC: 3 Years, PwBD (SC/ST): 15 Years, PwBD (OBC): 13 Years, PwBD (GEN/EWS): 10 Years, Ex-Servicemen: 5 Years, 1984 riots affected: 5 Years",
+"posting": "All India (PAN India)",
+"fee": "UR/EWS/OBC: Rs. 1180 (Fee: 1000 + GST: 180), SC/ST/PwBD: Rs. 118 (Fee: 100 + GST: 18)",
+"pay": "Scale II Rs. 64820 - 2340/1 - 67160 – 2680/10 – 93960",
+"selection": "Online Test, Screening and Interview",
 "type": "regular",
-"apply": "Apply online at www.bankofmaharashtra.bank.in/current-openings from 16.12.2026 to 31.12.2026. Candidates must upload scanned photo, live photo, signature, left thumb impression, handwritten declaration, and eligibility PDF documents (resume, ID, DOB, marksheets/degrees, experience, caste/PWD certifi",
+"apply": "Candidates must apply online through the Bank's website www.bankofmaharashtra.bank.in and upload scanned photograph, signature, left thumb impression, and handwritten declaration.",
 "checks": {
 "dates": true,
 "total": true,
 "dropped": []
 },
-"hash": "18c6d35c8828",
-"at": "2026-12-15",
+"hash": "8449aec13dd3",
+"at": "2026-12-20",
 "src": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf"
 },
 "psb-3086094": {
@@ -134,16 +167,37 @@
 "n": 1
 }
 ],
-"dept": "H.O. HRD Dept.",
-"summary": "171 Specialist Officer posts (Scale II, III & IV) · Degree/BE/B.Tech/MCA/CA/CMA/MBA · Apply online by 15.12.2026",
-"education": "Relevant Bachelor's/Master's Degree, B.E./B.Tech, MCA, MBA/PGDM, CA, CMA, CFA, CS, or LL.B/LL.M with min 60% aggregate (55% for SC/ST/OBC/PwBD) and post-specific certifications.",
-"experience": "2–3 years for MMGS II, 5 years for MMGS III, and 7–8 years for SMGS IV in the relevant discipline/sector.",
-"age": "As on 01.12.2026: MMGS II: 25-35 years; MMGS III: 26-38 years; SMGS IV: 30-45 years",
-"relaxation": "SC/ST: 5 years, OBC (Non-creamy layer): 3 years, PwBD: 10 years, Ex-Servicemen: 5 years, Persons affected by 1984 riots: 5 years",
-"pay": "MMGS II: Rs. 64820-93960; MMGS III: Rs. 85920-105280; SMGS IV: Rs. 102300-120940",
-"selection": "Written Test (English Language, General Awareness, Professional Knowledge) and Personal Interview.",
+"exam": {
+"marks": 100,
+"tests": [
+{
+"name": "English Language",
+"q": 20,
+"min": 15
+},
+{
+"name": "General Awareness",
+"q": 20,
+"min": 30
+},
+{
+"name": "Professional Knowledge",
+"q": 60,
+"min": 60
+}
+]
+},
+"dept": "Human Resources Department",
+"summary": "171 posts · Scale II-IV · Specialist Officers · apply by 15 Dec 2026",
+"education": "Varies by post (Graduation, B.E./B.Tech, MCA, M.Sc., MBA, CA, CS, LLB, etc. with minimum 60% marks or 55% for SC/ST/OBC/PwBD)",
+"experience": "Minimum 2 to 8 years of post-qualification experience depending on the post and scale",
+"age": "MMGS-II: 25-35 years; MMGS-III: 26-38 years; SMGS-IV: 30-45 years as on 01.12.2026",
+"relaxation": "SC/ST: 5 years, OBC: 3 years, PwBD: 10 years, Ex-Servicemen: 5 years, 1984 riot affected: 5 years",
+"posting": "New Delhi (for interviews) / as per bank requirements",
+"pay": "Scale II: Rs. 64820-93960, Scale III: Rs. 85920-105280, Scale IV: Rs. 102300-120940",
+"selection": "Written Test and Personal Interview",
 "type": "regular",
-"apply": "Candidates must apply online via the Bank's website. Application editing/modification and online payment must be completed by 15.12.2026.",
+"apply": "Candidates are required to apply online through the Bank’s website https://punjabandsind.bank.in/ and pay application fees/intimation charges online.",
 "checks": {
 "dates": false,
 "total": true,
@@ -151,13 +205,13 @@
 "last≠list"
 ]
 },
-"hash": "90bc250a8fcb",
-"at": "2026-12-17",
+"hash": "33ffdb9934eb",
+"at": "2026-12-20",
 "src": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf"
 },
 "exim-3080153": {
-"fail_hash": "44b52a7f91d7",
-"tries": 3
+"fail_hash": "fe0ef2fb2909",
+"tries": 1
 },
 "sbi-3089384": {
 "dates": {
@@ -173,26 +227,30 @@
 "n": 1
 }
 ],
+"cats": {
+"UR": 1,
+"PwBD": 1
+},
 "dept": "Specialist Cadre Officers",
 "advt": "CRPD/SCO/2026-27/35",
-"summary": "1 post · DGM (Incident Response) · BE/BTech/MCA/MTech + 15+ yrs experience · apply by 31 Dec 2026",
-"education": "BE/BTech/ME/MTech/MSc in CS, IT, Cybersecurity, Electronics, or MCA",
-"experience": "15+ years in Information Security, including 8-10 years in Incident Response or related field",
-"age": "Max 50 years as on 2026-11-30",
-"relaxation": "As per Govt. of India guidelines for PwBD-VI candidates",
+"summary": "1 post · DGM (Incident Response) · Engineering Degree/MCA/M.Tech + 15+ years experience · Apply by 31 Dec 2026",
+"education": "BE/BTech or ME/MTech/MSc (CS/CSE/IT/Information Security/Cybersecurity/Electronics/ECE/Software Engg) or MCA",
+"experience": "15+ years in Information Security, with 8-10 years proven experience in Incident Response or related field",
+"age": "Max 50 years (as on 2026-11-30)",
+"relaxation": "Upper age relaxation available to PwBD-VI candidates as per GoI guidelines",
 "posting": "Navi Mumbai or as decided by the Bank",
 "fee": "₹750 for General/EWS/OBC; Nil for SC/ST/PwBD",
-"pay": "Negotiable CTC (bifurcated into 90% Fixed and 10% Variable pay)",
-"selection": "Shortlisting, Interview (100 marks), and CTC Negotiation",
-"type": "contract (3+2 years, max 5 years)",
-"apply": "Apply online at https://sbi.bank.in/web/careers/current-openings and pay the fee. Upload photograph, signature, resume, ID, DOB proof, degree, experience certificates, and CTC forms.",
+"pay": "Annual CTC negotiable based on industry standards, experience, and last drawn salary (90% fixed, 10% variable)",
+"selection": "Shortlisting and Interview (100 marks) followed by CTC Negotiation",
+"type": "contract (5 years: 3+2 years)",
+"apply": "Candidates must apply online via the Bank's website https://sbi.bank.in/web/careers/current-openings. Upload photograph, signature, resume, ID/DOB proof, educational and experience certificates, CTC negotiation form, and biodata form.",
 "checks": {
 "dates": true,
 "total": true,
 "dropped": []
 },
-"hash": "d15802b46065",
-"at": "2026-12-15",
+"hash": "c78d4016f55c",
+"at": "2026-12-20",
 "src": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238"
 },
 "bob-3088536": {
@@ -214,7 +272,7 @@
 },
 {
 "name": "Deputy Manager – PeopleSoft Technical Developer – HRMS",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 3
 },
 {
@@ -229,135 +287,142 @@
 },
 {
 "name": "Deputy Vice President – Deputy SOC Head",
-"scale": "Deputy Vice Presiden",
+"scale": "Dy. Vice President",
 "n": 1
 },
 {
 "name": "Deputy Manager – Digital Support",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 13
 },
 {
 "name": "Deputy Manager – Debit Card Support",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 13
 },
 {
-"name": "Deputy Manager - Digital Sales",
-"scale": "Deputy Manager",
+"name": "Deputy Manager- Digital Sales",
+"scale": "Dy. Manager",
 "n": 14
 },
 {
 "name": "Deputy Manager – ATM/KIOSK Business Unit Manager",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 7
 },
 {
 "name": "Deputy Manager: Business Manager – Payment Aggregator",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 4
 },
 {
 "name": "Deputy Manager – Digital Fraud Prevention Specialist",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 5
 },
 {
 "name": "Deputy Manager – Digital Marketing Specialist for Analytic Management Platforms",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 2
 },
 {
 "name": "Deputy Manager – Digital Marketing Specialist for Personalization Management Pla",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 2
 },
 {
 "name": "Deputy Manager – Digital Marketing Specialist for Campaign Management Platforms",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 2
 },
 {
-"name": "Dy. Vice President - Digital Partnership Lead – Fintechs",
-"scale": "Deputy Vice Presiden",
+"name": "Dy. Vice President - Digital Partnership Lead – Fintechs’",
+"scale": "Dy. Vice President",
 "n": 1
 },
 {
 "name": "Deputy Manager – Digital Payment - International",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 3
 },
 {
 "name": "Dy. Vice President – Head - Merchant Business Acquiring",
-"scale": "Deputy Vice Presiden",
+"scale": "Dy. Vice President",
 "n": 1
 },
 {
 "name": "Deputy Manager – Merchant Acquiring Ops Team",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 10
 },
 {
 "name": "Deputy Manager – New Age Mobile Banking App Product Manager",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 10
 },
 {
 "name": "Deputy Manager – Project Manager",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 4
 },
 {
 "name": "Deputy Manager – Start Up Business Lead - Late-Stage Startups/Fintech Engagement",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 5
 },
 {
 "name": "Deputy Manager – Testing Specialist",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 3
 },
 {
 "name": "Deputy Manager – Testing Specialist for Digital Products",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 4
 },
 {
 "name": "Deputy Manager: Product - ONDC",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 1
 },
 {
 "name": "Deputy Manager: Digital Product - CBDC",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 1
 },
 {
 "name": "Deputy Manager: Product - Mobile Business Application",
-"scale": "Deputy Manager",
+"scale": "Dy. Manager",
 "n": 1
 }
 ],
-"dept": "Various Departments",
+"cats": {
+"SC": 15,
+"ST": 5,
+"OBC": 31,
+"EWS": 13,
+"UR": 74,
+"PwBD": 5
+},
+"dept": "Information Technology, Baroda Cash Management Services, Human Resource Management, Information Security, Digital Banking",
 "advt": "BOB/HRM/REC/ADVT/2026/21",
-"summary": "138 posts · Deputy Manager, AVP I & Dy. Vice President · Degree/B.E./B.Tech/MCA/M.Tech + experience · Apply by 28-12-2026",
-"education": "Graduation in any discipline, or B.E./B.Tech/M.E./M.Tech/MCA/M.Sc in relevant fields depending on the post.",
-"experience": "Minimum 3 to 12 years of relevant post-qualification experience depending on the position.",
-"age": "23–50 years (varies by post as on 2026-12-01)",
-"relaxation": "SC/ST: 5 years; OBC (NCL): 3 years; PwBD: 10–15 years; Ex-Servicemen: 5–10 years",
-"posting": "Anywhere in India",
-"fee": "Rs. 850 (UR/EWS/OBC); Rs. 175 (SC/ST/PWD/ESM/DESM & Women)",
-"pay": "Market-linked, based on qualifications, experience, suitability, and last drawn salary",
-"selection": "Application Scrutiny, Online Test / Psychometric Test (if conducted), followed by Personal Interview",
-"type": "Contract (3 years for DVP, 5 years for Dy. Manager & AVP I; renewable up to max 5–10 years)",
-"apply": "Apply online via www.bankofbaroda.bank.in under Careers -> Current Opportunities. Upload bio-data, photo, signature, and eligibility documents along with online payment of application fee.",
+"summary": "138 posts · Scale Dy. Manager, AVP, DVP · Graduate/B.E./B.Tech/MCA + experience · apply by 28-12-2026",
+"education": "Graduation, B.E., B.Tech, M.Tech, M.E., MCA, M.Sc, MBA, or Post Graduate Degree/Diploma depending on the post.",
+"experience": "Minimum 3 to 12 years of relevant post qualification experience depending on the post.",
+"age": "Min 23 to Max 50 years depending on the post as on 01-12-2026.",
+"relaxation": "SC/ST: 5 years, OBC: 3 years, PwBD: 10-15 years, Ex-servicemen: 5-10 years.",
+"posting": "Anywhere in India.",
+"fee": "Rs. 850/- for UR, EWS & OBC; Rs. 175/- for SC, ST, PWD, ESM/DESM & Women.",
+"selection": "Application Scrutiny, online test, psychometric test or any other test followed by Interview.",
+"type": "contract (3 to 5 years)",
+"apply": "Candidates are required to apply Online through the Bank's website www.bankofbaroda.bank.in under Career section -> Current Opportunities. Upload bio-data, scanned photograph, signature, and required eligibility documents.",
 "checks": {
 "dates": true,
 "total": true,
 "dropped": []
 },
-"hash": "fcd0f22ac351",
-"at": "2026-12-15",
+"hash": "7bdf9a887787",
+"at": "2026-12-20",
 "src": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf"
 },
 "uco-3087003": {
@@ -376,28 +441,28 @@
 ],
 "dept": "Human Resources Management Department",
 "advt": "HO/HRM/RECR/2026-27/COM-03",
-"summary": "1 post · Chief Risk Officer · Graduate with FRM/PRM or CRO exp + 5 yrs exp · Apply by 24 Dec 2026",
-"education": "Graduation degree with FRM (GARP) / PRM (PRMIA) or 2 years' exp as CRO in a regulated lender requiring Board-approved CRO. Desirable: CFA, CA, or CMA.",
-"experience": "5 years' experience in corporate credit and risk management at AGM level or above in PSBs or regulated lending entities (min. 1 yr corporate credit and 1 yr risk management).",
-"age": "40–57 years (as on 2026-12-01)",
-"posting": "Head Office or as per the requirement of Bank",
-"fee": "Rs. 500/- for SC/ST/PWBD; Rs. 1000/- for all others",
-"pay": "Based on qualification, suitability, and market benchmarks (not a limiting factor)",
-"selection": "Shortlisting and Personal Interview and/or other selection method",
-"type": "contract (3 years)",
-"apply": "Apply online at https://uco.bank.in under Career -> Recruitment Opportunities from 03-12-2026 to 24-12-2026. Upload scanned photograph, signature, identity/address proof, birth proof, educational certificates, and experience documents.",
+"summary": "1 post · Chief Risk Officer · Graduate with FRM/PRM/CRO experience · Apply by 24 Dec 2026",
+"education": "Graduation degree with FRM (GARP) or PRM (PRMIA) or 2 years' CRO experience in regulated lender; CFA/CA/CMA desirable",
+"experience": "5 years in corporate credit and risk management at AGM level or above (min 1 year in corporate credit and 1 year in risk management)",
+"age": "40-57 years (as on 2026-12-01)",
+"posting": "Head Office or as per Bank requirement",
+"fee": "₹500 for SC/ST/PWBD; ₹1000 for all others",
+"pay": "Based on qualification, suitability, and market benchmarks",
+"selection": "Shortlisting and Personal Interview",
+"type": "contract (3 years, extendable)",
+"apply": "Apply online through the link on the Bank's website (uco.bank.in -> Career -> Recruitment Opportunities). Upload scanned photograph, signature, identity/address proof, birth proof, education, and experience certificates.",
 "checks": {
 "dates": true,
 "total": true,
 "dropped": []
 },
-"hash": "82ce8cfb7477",
-"at": "2026-12-15",
+"hash": "b0448e2a4217",
+"at": "2026-12-20",
 "src": "https://www.uco.bank.in/documents/20120/1431577/Advertisement+Chief+Risk+Officer+%28CRO%29+dated+03.12.2026.pdf/f7dfd1d5-3746-5d5b-7462-e11b37d18047?t=1796225452827"
 },
 "rbi-3086126": {
-"fail_hash": "700fd94c5180",
-"tries": 3
+"fail_hash": "283ef8052ad0",
+"tries": 1
 },
 "ubi-3086104": {
 "dates": {
@@ -431,15 +496,23 @@
 },
 "hash": "9b1b63ae5e3d",
 "at": "2026-12-15",
-"src": "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf"
+"src": "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf",
+"fail_hash": "b8fdd9029006",
+"tries": 1
 },
 "ibps-crp-rrbs-xiv-scale-1-2-3": {
-"fail_hash": "bcfc3a95d0ad",
-"tries": 3
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "69acd202e71d",
+"at": "2026-12-20",
+"src": "https://www.ibps.in"
 },
 "boi-so-2026-27-02": {
-"fail_hash": "08fa72efc889",
-"tries": 3
+"fail_hash": "405be45a2732",
+"tries": 1
 },
 "pnb-lbo-final-2026-06": {
 "dates": {
@@ -464,7 +537,9 @@
 },
 "hash": "8e89ca9f0a9d",
 "at": "2026-12-15",
-"src": "https://pnb.bank.in/Recruitments.aspx"
+"src": "https://pnb.bank.in/Recruitments.aspx",
+"fail_hash": "811196ab4b10",
+"tries": 1
 },
 "pnb-so-hrp-2026-27": {
 "dates": {
@@ -489,25 +564,27 @@
 },
 "hash": "1ba0a367a1f8",
 "at": "2026-12-15",
-"src": "https://pnb.bank.in/Recruitments.aspx"
+"src": "https://pnb.bank.in/Recruitments.aspx",
+"fail_hash": "18f9db848e75",
+"tries": 1
 },
 "sbi-cbo-2025-26-18": {
 "posts": [
 {
-"name": "Circle Based Officers",
+"name": "Circle Based Officer",
 "scale": "",
 "n": null
 }
 ],
 "advt": "CRPD/CBO/2025-26/18",
-"summary": "Circle Based Officers recruitment notice",
+"summary": "Recruitment of Circle Based Officer · Final result and marks secured by candidates announced",
 "checks": {
 "dates": false,
 "total": false,
 "dropped": []
 },
-"hash": "af6b2b2701fd",
-"at": "2026-12-15",
+"hash": "0391a8344a42",
+"at": "2026-12-20",
 "src": "https://sbi.bank.in/web/careers/current-openings"
 },
 "sbi-3078308": {
@@ -892,23 +969,40 @@
 "n": 1
 }
 ],
-"dept": "Human Resource Management Department",
-"summary": "2 posts · Scale V & VII · Graduate/MBA + experience · apply by 02 Feb 2027",
-"education": "B. Tech / BE in Computer Science / IT for GM-IT; MBA (HR) / PGDM (HR) for AGM-HR",
-"experience": "Minimum 12 years post qualification experience in IT Department for GM-IT; minimum 5 years experience in HR Department for AGM-HR",
-"posting": "New Delhi",
-"pay": "IBA payscale as applicable in Public Sector Banks",
-"selection": "Shortlisting and personal interview",
+"summary": "2 posts · Scale V & VII · Graduate/Postgraduate + experience · apply by 02 Feb 2027",
+"education": "B. Tech / BE in Computer Science / Information Technology for GM-IT; MBA (HR) / PGDM (HR) for AGM-HR.",
+"experience": "Officers in the Rank of DGM [TEG Scale VI] and above in Public Sector Banks with minimum 12 years’ post qualification experience in IT Department for GM-IT; Officers in Scale IV in Public Sector Banks with minimum 5 years' experience in HR Department for AGM-HR.",
+"pay": "IBA payscale as applicable in Public Sector Banks (TEG Scale VII / SMG Scale V or parent organization salary plus deputation allowance).",
+"selection": "Shortlisting and interview",
 "type": "contract (3 years)",
-"apply": "Candidates have to fill in the application form enclosed as Annexure-1 and attach self-attested copies of documents, ACRs/APARs for the last 3 years, NOC, and Vigilance Clearance Certificate. The application must be forwarded through proper channel to the Deputy General Manager, Human Resource Management Department, National Housing Bank, Core 5A, India Habitat Centre, Lodhi Road, New Delhi - 110003 so as to reach…",
+"apply": "Candidates have to fill in the application form and attach self-attested copies of credentials, ACRs/APARs for the last 3 years, NOC and Vigilance Clearance Certificate. The application must be forwarded through proper channel to reach NHB on or before 2nd February 2027.",
 "checks": {
 "dates": true,
 "total": true,
 "dropped": []
 },
-"hash": "262809297b63",
-"at": "2026-12-19",
+"hash": "d940579456ff",
+"at": "2026-12-20",
 "src": "https://www.nhb.org.in/wp-content/uploads/2026/12/Advertisement-on-deputation.docx.pdf"
+},
+"sbi-sr-sbi-sco-rajbhasha-adhikari-2026": {
+"posts": [
+{
+"name": "Rajbhasha Adhikari",
+"scale": "",
+"n": null
+}
+],
+"dept": "Rajbhasha",
+"summary": "SBI SCO Rajbhasha Adhikari recruitment notice",
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "48425790fce5",
+"at": "2026-12-20",
+"src": "https://sbi.bank.in/web/careers/current-openings"
 }
 }
 }
