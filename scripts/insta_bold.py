@@ -222,6 +222,17 @@ async def shoot_poster(h, f):
         await b.close()
 
 
+async def shoot_file(page, f, w=1080, h=1350):
+    from playwright.async_api import async_playwright
+    async with async_playwright() as p:
+        b = await p.chromium.launch(executable_path=os.environ.get("CHROME", "/usr/bin/google-chrome"))
+        pg = await b.new_page(viewport={"width": w, "height": h})
+        await pg.goto(Path(page).as_uri())
+        await pg.wait_for_timeout(600)
+        await pg.screenshot(path=str(f), type="jpeg", quality=92)
+        await b.close()
+
+
 async def shoot_reel(h, folder, fps=30, secs=15):  # also used for the 3 s ending
     from playwright.async_api import async_playwright
     page = Path(folder) / "reel.html"
@@ -288,6 +299,11 @@ def caption(j, L, kind):
                  ("Selection", L["select"]), ("Posting", L["posting"])):
         if v:
             lines.append(f"✅ {h}: {v}")
+    cats, ex = j["card"].get("cats"), j["card"].get("exam")
+    if kind == "detail" and cats:
+        lines.append("📊 Vacancies: " + " · ".join(f"{k} {v}" for k, v in cats.items()))
+    if kind == "detail" and ex:
+        lines.append(f"📝 Online test: {sum(t['q'] for t in ex['tests'])} questions, {ex['marks']} marks")
     lines += ["", f"📅 Last date: {last}", "Apply only on the bank's official website. Check the full notice before applying.", "",
               ip.cta(), "", ("Save this and share it with a banker friend 🔁\n\n" if kind == "reel" else "") + ip.TAGS["jobs"]]
     return "\n".join(lines)
@@ -311,6 +327,13 @@ def render(kind, job_id=None):
     if kind == "poster":
         f = OUT / f"{day.isoformat()}-poster-{j['id']}.jpg"
         asyncio.run(shoot_poster(poster_html(j, L), f))
+    elif kind == "detail":
+        import insta_detail
+        f = OUT / f"{day.isoformat()}-detail-{j['id']}.jpg"
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "d.html"
+            page.write_text(insta_detail.detail_html(j, L))
+            asyncio.run(shoot_file(page, f))
     else:
         f = OUT / f"{day.isoformat()}-reel-{j['id']}.mp4"
         with tempfile.TemporaryDirectory() as tmp:
@@ -328,6 +351,6 @@ def render(kind, job_id=None):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if len(a) < 2 or a[0] != "render" or a[1] not in ("poster", "reel"):
+    if len(a) < 2 or a[0] != "render" or a[1] not in ("poster", "reel", "detail"):
         sys.exit(__doc__)
     render(a[1], a[a.index("--job") + 1] if "--job" in a else None)

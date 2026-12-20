@@ -17,6 +17,7 @@ on:
     - cron: "30 15 * * 0"    # Sun 21:00 IST answer
     - cron: "30 5 * * *"     # 11:00 IST bold poster, only when a new vacancy came in
     - cron: "0 14 * * *"     # 19:30 IST animated Reel with music, only for a new vacancy
+    - cron: "0 10 * * *"     # 15:30 IST full vacancy detail graphic (new vacancy, else one older live vacancy)
     - cron: "5 8 * * 1-6"    # 13:35 IST Story: today's question, reply A-D
     - cron: "20 8 * * 0"     # Sun 13:50 IST Story
   workflow_dispatch:
@@ -60,6 +61,7 @@ jobs:
             "0 16 * * 1-6"|"30 15 * * 0") s=answer ;;
             "30 5 * * *") s=poster ;;
             "0 14 * * *") s=reel ;;
+            "0 10 * * *") s=detail ;;
             "5 8 * * 1-6"|"20 8 * * 0") s=story ;;
             *) s="${{ inputs.slot }}" ;;
           esac
@@ -84,7 +86,7 @@ jobs:
             python scripts/insta_countdown.py render
           elif [ "$s" = quiz ] || [ "$s" = story ]; then
             python scripts/insta_quizreel.py render $s
-          elif [ "$s" = poster ] || [ "$s" = reel ]; then
+          elif [ "$s" = poster ] || [ "$s" = reel ] || [ "$s" = detail ]; then
             python scripts/insta_bold.py render $s ${{ inputs.job && format('--job {0}', inputs.job) || '' }}
           else
             python scripts/insta_post.py render $s
