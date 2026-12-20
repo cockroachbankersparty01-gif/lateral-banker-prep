@@ -142,6 +142,12 @@
    "slot": "manual",
    "id": "18103670357662140",
    "link": "https://www.instagram.com/p/DhJBCRfCfS3/"
+  },
+  {
+   "at": "2026-12-20T08:34+05:30",
+   "slot": "countdown",
+   "id": "18084370661400934",
+   "link": "https://www.instagram.com/reel/DhJ5SL3Bsr-/"
   }
  ],
  "rbi_done": [
@@ -177,5 +183,6 @@
  "last_done": {
   "psb-3086094": "2026-12-19",
   "psb-3086094@today": "2026-12-19"
- }
+ },
+ "countdown_done": "2026-12-20"
 }
