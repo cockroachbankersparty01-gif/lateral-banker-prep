@@ -29,11 +29,30 @@ def pay_range(p):
     n=[int(x) for x in re.findall(r"\d{5,7}",(p or "").replace(",",""))]
     return f"₹{inr(min(n))} – ₹{inr(max(n))}" if len(n)>1 else (f"₹{inr(n[0])}" if n else "")
 def fees(f):
-    rows=[]
-    for part in (f or "").split(";"):
-        m=re.match(r"\s*(.+?):\s*₹?\s*([\d,]+)\s*(?:\(₹?\s*([\d,]+)\s*\+\s*₹?\s*([\d,]+)\s*GST\))?",part)
-        if m: rows.append((m[1].strip(),m[3] or m[2],m[4] or "–",m[2]))
+    """Parse the fee text from the notice into (category, base fee, GST, total). Handles the usual wordings."""
+    f = (f or "").replace("/-", "").strip().rstrip(".")
+    parts = [x for x in re.split(r";\s*|\s+and\s+(?=no fee|nil\b)", f, flags=re.I) if x.strip()]
+    if len(parts) == 1:
+        parts = [x for x in re.split(r",\s*(?=[A-Za-z][A-Za-z/ &()-]{1,40}:\s*(?:Rs|₹|INR|Nil))", f) if x.strip()]
+    rows = []
+    for part in parts:
+        amt = re.search(r"(?:Rs\.?|₹|INR)\s*([\d,]+)", part)
+        nil = re.search(r"\b(nil|no fee|exempt)", part, re.I)
+        if not amt and not nil:
+            continue
+        total = amt.group(1).replace(",", "") if amt else "0"
+        br = re.search(r"(?:fee:?\s*)?(?:Rs\.?|₹)?\s*([\d,]+)\s*\+\s*(?:GST:?\s*)?(?:Rs\.?|₹)?\s*([\d,]+)", part, re.I)
+        base, gst = (br.group(1).replace(",", ""), br.group(2).replace(",", "")) if br and br.group(1).replace(",", "") != total else ("", "")
+        m = re.match(r"\s*([^:]{2,60}?):", part)
+        cat = (m.group(1) if m and not re.search(r"(Rs|₹|\d)", m.group(1)) else None) or \
+              (re.search(r"\bfor\s+(.+?)(?:\s+candidates)?\s*$", part, re.I) or [None, None])[1] or \
+              (re.search(r"\(([^)]+)\)", part) or [None, None])[1]
+        if cat:
+            cat = re.sub(r"\s+candidates$", "", cat.strip(" ,."), flags=re.I)
+            rows.append((cat[:1].upper() + cat[1:], base, gst, total))
     return rows
+
+
 def detail_html(j,L,cats=None,exam=None):
     c=j["card"];cats=cats if cats is not None else c.get('cats');exam=exam if exam is not None else c.get('exam');p0=(c.get("posts") or [{}])[0]
     n=j["n"];scale=L.get("badge") or p0.get("scale","")
@@ -46,13 +65,13 @@ def detail_html(j,L,cats=None,exam=None):
         cat_h="".join(f"<th>{E(k)}</th>" for k in cats);cat_r="".join(f"<td>{E(str(v))}</td>" for v in cats.values())
     ptable=f"""<table class='t'><tr><th>Post</th><th>Scale</th><th>Type</th>{cat_h}<th>Total</th></tr>
 <tr><td>{E(L['post'])}</td><td>{E(scale.replace('Scale ',''))}</td><td>{'Permanent' if c.get('type')=='regular' else 'Contract' if c.get('type') else '–'}</td>{cat_r}<td class='tot'>{E(total)}</td></tr></table>"""+(f"<div style='margin:4px 30px 0;font:600 20px Inter;color:#5b6680'>Includes {pw} posts for PwBD</div>" if pw else "")
-    rows=[("🎓","Qualification",L["qual"]),("💼","Experience",L["exp"]),("🎂","Age limit",L["age"]),("💰","Pay scale",pay_range(c.get("pay"))),("✅","Selection",L["select"]),("📍","Posting",L["posting"])]
+    rows=[("🎓","Qualification",L["qual"]),("💼","Experience",L["exp"]),("🎂","Age limit",L["age"]),("💰","Pay scale",pay_range(c.get("pay"))),("✅","Selection",(c.get("selection") if len(c.get("selection",""))<=44 else L["select"])),("📍","Posting",L["posting"])]
     rows=[r for r in rows if r[2]]
     info="".join(f"<div class='row'><span class='ic'>{a}</span><span class='k'>{E(b)}</span><span class='v'>{E(v)}</span></div>" for a,b,v in rows)
     last=dt.date.fromisoformat(j["last"]).strftime("%d.%m.%Y")
     fr=fees(c.get("fee"))
     ftable=("<div class='fh'>Application fee (non-refundable)</div><table class='t f'><tr><th>Category</th><th>Total</th></tr>"+
-            "".join(f"<tr><td>{E(a)}</td><td><b>₹{E(t)}</b><br><small>₹{E(b)}{' + ₹'+E(g)+' GST' if g!='–' else ''}</small></td></tr>" for a,b,g,t in fr)+"</table>") if fr else ""
+            "".join(f"<tr><td>{E(a)}</td><td><b>{'₹'+E(t) if t!='0' else 'Nil'}</b>{('<br><small>₹'+E(b)+' + ₹'+E(g)+' GST</small>') if b and g else ''}</td></tr>" for a,b,g,t in fr)+"</table>") if fr else ""
     ex=""
     if exam:
         tests=[(t["name"],t["q"],t["min"]) if isinstance(t,dict) else t for t in exam["tests"]];tq=sum(int(b) for a,b,t in tests);tt=sum(int(t) for a,b,t in tests)
