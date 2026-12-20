@@ -172,6 +172,12 @@
    "slot": "poster",
    "id": "18148720549615144",
    "link": "https://www.instagram.com/p/DhKM3HNDQbn/"
+  },
+  {
+   "at": "2026-12-20T14:06+05:30",
+   "slot": "quiz",
+   "id": "18216314011365563",
+   "link": "https://www.instagram.com/reel/DhKfNqth9mF/"
   }
  ],
  "rbi_done": [
@@ -181,12 +187,13 @@
  ],
  "q_done": [
   "ai-2448384a6a7a",
-  "ai-84e46f9af24f"
+  "ai-84e46f9af24f",
+  "ai-0997150ec608"
  ],
  "quiz": {
-  "date": "2026-12-19",
-  "id": "ai-84e46f9af24f",
-  "answered": true
+  "date": "2026-12-20",
+  "id": "ai-0997150ec608",
+  "reel": true
  },
  "bold_done": {
   "reel": [
