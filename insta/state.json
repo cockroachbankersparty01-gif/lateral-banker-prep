@@ -196,6 +196,12 @@
    "slot": "answer",
    "id": "17969998860231100",
    "link": "https://www.instagram.com/p/DhLR7VFDzm_/"
+  },
+  {
+   "at": "2026-12-20T21:39+05:30",
+   "slot": "detail",
+   "id": "17973534945246645",
+   "link": "https://www.instagram.com/p/DhLTEQQFw3z/"
   }
  ],
  "rbi_done": [
@@ -230,6 +236,9 @@
   ],
   "poster": [
    "nhb-3092077",
+   "bom-3090465"
+  ],
+  "detail": [
    "bom-3090465"
   ]
  },
