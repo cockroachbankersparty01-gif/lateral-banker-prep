@@ -166,6 +166,12 @@
    "slot": "weekly",
    "id": "18359323963251919",
    "link": "https://www.instagram.com/p/DhKJtwQGtcx/"
+  },
+  {
+   "at": "2026-12-20T11:25+05:30",
+   "slot": "poster",
+   "id": "18148720549615144",
+   "link": "https://www.instagram.com/p/DhKM3HNDQbn/"
   }
  ],
  "rbi_done": [
@@ -196,7 +202,8 @@
    "nhb-3092077"
   ],
   "poster": [
-   "nhb-3092077"
+   "nhb-3092077",
+   "bom-3090465"
   ]
  },
  "last_done": {
