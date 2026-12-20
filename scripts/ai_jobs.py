@@ -24,12 +24,16 @@ MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "ju
 
 PROMPT = """You extract facts from an Indian bank recruitment notice. Use ONLY the notice text below; never guess.
 If something is not stated, leave it out (use null or omit the key). Dates as YYYY-MM-DD. Keep each value short.
+"cats": category-wise vacancies added up across all posts, only if the notice gives a reservation table (PwBD is horizontal, inside the others).
+"exam": the online/written test pattern (each test's name, number of questions, minutes, and the total marks), only if the notice states it.
 Return JSON only:
 {{"dept":"department / wing, e.g. Wealth Management","advt":"advertisement number",
  "summary":"one line, e.g. 837 posts · Scale II-V · Graduate + experience · apply by 07 Dec",
  "dates":{{"notified":"","start":"","last":"","fee_last":"","exam":"","interview":""}},
  "posts":[{{"name":"","scale":"","n":0}}],
  "education":"","experience":"","age":"","relaxation":"","posting":"","fee":"","pay":"","selection":"","type":"regular or contract (years)",
+ "cats":{{"SC":0,"ST":0,"OBC":0,"EWS":0,"UR":0,"PwBD":0}},
+ "exam":{{"marks":0,"tests":[{{"name":"","q":0,"min":0}}]}},
  "apply":"how to apply and documents, max 2 sentences"}}
 Bank: {bank}
 Post(s) as listed: {post}
@@ -131,6 +135,20 @@ def clean(ai, text, job):
     checks["total"] = bool(total) and (str(total) == want if want else str(total) in nums)
     if posts:
         card["posts"] = posts[:30]
+    cats = ai.get("cats") if isinstance(ai.get("cats"), dict) else {}
+    cats = {k: int(v) for k, v in cats.items() if k in ("SC", "ST", "OBC", "EWS", "UR", "PwBD")
+            and isinstance(v, (int, float)) and v > 0 and str(int(v)) in nums}
+    vert = sum(cats.get(k, 0) for k in ("SC", "ST", "OBC", "EWS", "UR"))
+    if cats and total and vert == total:            # category split must add up to the total posts
+        card["cats"] = cats
+    ex = ai.get("exam") if isinstance(ai.get("exam"), dict) else {}
+    tests = [{"name": str(t.get("name", "")).strip()[:40], "q": int(t["q"]), "min": int(t.get("min") or 0)}
+             for t in (ex.get("tests") or []) if isinstance(t, dict) and str(t.get("name", "")).strip()
+             and isinstance(t.get("q"), (int, float)) and str(int(t["q"])) in nums
+             and (not t.get("min") or str(int(t["min"])) in nums)]
+    mk = ex.get("marks")
+    if len(tests) >= 2 and isinstance(mk, (int, float)) and str(int(mk)) in nums:
+        card["exam"] = {"marks": int(mk), "tests": tests}
     dropped = []
     for k in ["dept", "advt", "summary", "education", "experience", "age", "relaxation", "posting", "fee", "pay", "selection", "type", "apply"]:
         v = ai.get(k)
@@ -171,7 +189,7 @@ def main():
     for j in jobs:
         if not j.get("link") or j.get("live"):
             continue
-        h = hashlib.sha1(f"{j['link']}|{j.get('lastDate', '')}|{j.get('post', '')}".encode()).hexdigest()[:12]
+        h = hashlib.sha1(f"{j['link']}|{j.get('lastDate', '')}|{j.get('post', '')}|v2".encode()).hexdigest()[:12]
         if cards.get(j["id"], {}).get("hash") == h:
             continue
         if cards.get(j["id"], {}).get("fail_hash") == h and cards[j["id"]].get("tries", 0) >= 3:
@@ -179,6 +197,8 @@ def main():
         open_ = not j.get("lastDate") or j["lastDate"] >= today
         todo.append((0 if open_ else 1, j.get("addedAt", ""), j, h))
     todo.sort(key=lambda x: (x[0], [-ord(c) for c in x[1]]))
+    first = [i for i in os.environ.get("FIRST_IDS", "").split(",") if i]
+    todo.sort(key=lambda x: x[2]["id"] not in first)            # stable: requested ids first
     done = 0
     for _, _, j, h in todo[:MAX_PER_RUN]:
         try:

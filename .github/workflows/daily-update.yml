@@ -7,6 +7,10 @@ on:
     - cron: '20 2 * * *'    # 07:50 IST
     - cron: '20 10 * * *'   # 15:50 IST
   workflow_dispatch:
+    inputs:
+      first_ids:
+        description: "Job ids to refresh first (comma-separated)"
+        default: ""
 
 permissions:
   contents: write
@@ -35,6 +39,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '20 2 * * *'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FIRST_IDS: ${{ inputs.first_ids }}
         run: python -u scripts/ai_jobs.py || echo "AI cards skipped today; plain cards still shown"
       - name: Check the file is valid
         run: python -c "import json; json.load(open('data/jobs.json')); print('ok')"
