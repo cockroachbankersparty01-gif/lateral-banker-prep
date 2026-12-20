@@ -58,6 +58,12 @@ def script(topic, facts):
         good.append({"say": say, "show": show, "emoji": str(s.get("emoji", ""))[:4]})
     if len(good) < 5:
         raise RuntimeError("script too short")
+    good[0].update(say="Banker's quick lesson.", show="Quick lesson")
+    short = topic if len(topic) <= 16 else topic.split()[0]
+    if not good[1]["say"].lower().startswith("what is"):
+        good.insert(1, {"say": f"What is {topic}?", "show": short + "?", "emoji": ""})
+    else:
+        good[1]["show"] = short + "?"
     return good
 
 
