@@ -1,0 +1,162 @@
+[
+ {
+  "t": "DSCR",
+  "f": "Debt Service Coverage Ratio = (PAT + depreciation + interest on term loan) ÷ (term-loan instalment + interest on term loan). Shows if a business can repay its term loan. Average about 1.5 to 2 is comfortable; banks rarely accept below 1.2 to 1.25."
+ },
+ {
+  "t": "Current ratio",
+  "f": "Current ratio = current assets ÷ current liabilities. The classic comfort level is 1.33, the level under Tandon Method II. Below 1 means short-term funds are financing long-term assets."
+ },
+ {
+  "t": "Quick ratio",
+  "f": "Quick (acid-test) ratio = (current assets − inventory) ÷ current liabilities. About 1 is comfortable. It shows liquidity without depending on selling stock."
+ },
+ {
+  "t": "TOL/TNW",
+  "f": "TOL/TNW = total outside liabilities ÷ tangible net worth. Usually up to 3 to 4 for manufacturing units. Rising TOL/TNW with flat profits is a stress sign."
+ },
+ {
+  "t": "Tangible Net Worth",
+  "f": "TNW = paid-up capital + free reserves − intangible assets such as goodwill, accumulated losses and deferred revenue expenditure. Banks usually exclude revaluation reserves."
+ },
+ {
+  "t": "Tandon Method I",
+  "f": "Under Tandon Method I, Maximum Permissible Bank Finance = 75% of the working capital gap. The borrower brings 25% of the working capital gap. Working capital gap = current assets − current liabilities other than bank borrowings."
+ },
+ {
+  "t": "Tandon Method II",
+  "f": "Under Tandon Method II, MPBF = 75% of current assets − current liabilities other than bank borrowings. The borrower brings 25% of current assets, so the current ratio becomes 1.33."
+ },
+ {
+  "t": "Turnover method",
+  "f": "Under the turnover (Nayak Committee) method, working capital requirement = 25% of projected annual turnover; bank finance = 20% of turnover and the borrower's margin = 5%. Commonly used for MSME limits up to 5 crore rupees."
+ },
+ {
+  "t": "Drawing power",
+  "f": "Drawing power = paid stock minus margin, plus eligible debtors minus margin. Paid stock = stock − unpaid creditors. A borrower can draw only up to the lower of drawing power and the sanctioned limit."
+ },
+ {
+  "t": "Interest coverage ratio",
+  "f": "Interest coverage ratio = EBIT ÷ interest. Below 1.5 is weak; below 1 means operating profit does not even cover interest."
+ },
+ {
+  "t": "Debt-equity ratio",
+  "f": "Debt-equity ratio = long-term debt ÷ tangible net worth. Often up to 2:1 is acceptable for term loans; capital-intensive projects may go higher."
+ },
+ {
+  "t": "DuPont analysis",
+  "f": "DuPont analysis: ROE = net profit margin × asset turnover × equity multiplier. It shows whether return on equity comes from margins, efficiency or leverage."
+ },
+ {
+  "t": "Cash conversion cycle",
+  "f": "Cash conversion cycle = inventory days + debtor days − creditor days. The longer the cycle, the more working capital a business needs."
+ },
+ {
+  "t": "Break-even point",
+  "f": "Break-even sales = fixed costs ÷ P/V ratio, where P/V ratio = contribution ÷ sales. Cash break-even leaves out depreciation and other non-cash costs."
+ },
+ {
+  "t": "Altman Z-score",
+  "f": "Altman Z-score = 1.2 X1 + 1.4 X2 + 3.3 X3 + 0.6 X4 + 1.0 X5. Above 2.99 is the safe zone, 1.81 to 2.99 the grey zone, and below 1.81 the distress zone."
+ },
+ {
+  "t": "LC limit",
+  "f": "Purchase LC limit = (annual purchases under LC ÷ 12) × (lead time + transit time + usance period, in months)."
+ },
+ {
+  "t": "CRAR",
+  "f": "CRAR = capital ÷ risk-weighted assets. RBI minimum total capital is 9% plus a 2.5% capital conservation buffer, a total of 11.5%."
+ },
+ {
+  "t": "Net Interest Margin",
+  "f": "Net interest margin = net interest income ÷ average earning assets. Net interest income = interest earned − interest expended."
+ },
+ {
+  "t": "Provision Coverage Ratio",
+  "f": "Provision coverage ratio = provisions held ÷ gross NPAs × 100. A higher PCR means the bank is better cushioned against bad loans."
+ },
+ {
+  "t": "Gross NPA vs Net NPA",
+  "f": "Gross NPA ratio = gross NPAs ÷ gross advances. Net NPA ratio = (gross NPAs − provisions) ÷ net advances. A loan becomes an NPA when interest or instalment is overdue for more than 90 days."
+ },
+ {
+  "t": "SMA classification",
+  "f": "Special Mention Accounts: SMA-0 overdue 1 to 30 days, SMA-1 31 to 60 days, SMA-2 61 to 90 days. After 90 days the loan becomes an NPA."
+ },
+ {
+  "t": "CASA ratio",
+  "f": "CASA ratio = current and savings deposits ÷ total deposits. A higher CASA ratio means cheaper funds for the bank."
+ },
+ {
+  "t": "Slippage ratio",
+  "f": "Slippage ratio = fresh NPAs during the year ÷ standard advances at the start of the year. It shows how fast good loans are turning bad."
+ },
+ {
+  "t": "Leverage ratio",
+  "f": "Basel III leverage ratio = Tier 1 capital ÷ total exposure. RBI's minimum is 4% for D-SIBs and 3.5% for other banks."
+ },
+ {
+  "t": "LCR",
+  "f": "Liquidity Coverage Ratio = high-quality liquid assets ÷ total net cash outflows over the next 30 days. The minimum is 100%."
+ },
+ {
+  "t": "NSFR",
+  "f": "Net Stable Funding Ratio = available stable funding ÷ required stable funding. The minimum is 100%."
+ },
+ {
+  "t": "Repo rate",
+  "f": "The repo rate is the rate at which RBI lends to banks against government securities. After the 4 December 2026 MPC meeting, the repo rate is 6.00%, SDF 5.75% and MSF 6.25%."
+ },
+ {
+  "t": "SDF and MSF",
+  "f": "The Standing Deposit Facility (SDF) is the floor of the policy corridor and the Marginal Standing Facility (MSF) is the ceiling. After the 4 December 2026 MPC meeting, SDF is 5.75% and MSF is 6.25%; the Bank Rate equals the MSF rate."
+ },
+ {
+  "t": "CRR and SLR",
+  "f": "CRR is the share of deposits banks keep as cash with RBI; SLR is kept in cash, gold or approved securities. CRR is 3% of NDTL and SLR is 18% of NDTL."
+ },
+ {
+  "t": "Cash flow statement",
+  "f": "A cash flow statement has three parts: operating, investing and financing activities. Negative operating cash flow year after year while profits look good is a red flag."
+ },
+ {
+  "t": "Funds flow and diversion",
+  "f": "If long-term uses of funds exceed long-term sources, net working capital falls, which means short-term bank money went into long-term uses. That is a classic sign of diversion of funds."
+ },
+ {
+  "t": "Ind AS 116",
+  "f": "Under Ind AS 116, most leases come onto the balance sheet as a right-of-use asset and a lease liability. Debt rises and EBITDA rises, because rent is replaced by depreciation and interest."
+ },
+ {
+  "t": "CMA data",
+  "f": "CMA data has six forms: Form I existing and proposed limits, Form II operating statement, Form III analysis of balance sheet, Form IV current assets and liabilities, Form V MPBF computation, Form VI funds flow statement."
+ },
+ {
+  "t": "Margin of safety",
+  "f": "Margin of safety = (actual sales − break-even sales) ÷ actual sales. Banks like a cushion of around 30% or more at the projected level."
+ },
+ {
+  "t": "Operating leverage",
+  "f": "Degree of operating leverage = contribution ÷ EBIT. A DOL of 3 means a 10% fall in sales cuts EBIT by about 30%."
+ },
+ {
+  "t": "FACR",
+  "f": "Fixed asset coverage ratio = net fixed assets charged to the bank ÷ term loan outstanding. Banks often look for 1.25 to 1.5 or more."
+ },
+ {
+  "t": "Credit-deposit ratio",
+  "f": "Credit-deposit ratio = advances ÷ deposits. It shows how much of its deposits a bank has lent out."
+ },
+ {
+  "t": "Cost-to-income ratio",
+  "f": "Cost-to-income ratio = operating expenses ÷ (net interest income + other income). Lower means a more efficient bank."
+ },
+ {
+  "t": "CRILC",
+  "f": "CRILC is RBI's Central Repository of Information on Large Credits. Banks report borrowers with aggregate exposure of 5 crore rupees and above, including their SMA status."
+ },
+ {
+  "t": "Sustainable growth rate",
+  "f": "Sustainable growth rate = ROE × retention ratio. A firm growing faster than this must borrow more or raise equity."
+ }
+]

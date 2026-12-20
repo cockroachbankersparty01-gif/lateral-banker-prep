@@ -9,9 +9,7 @@ import requests
 MODELS = os.environ.get("GEMINI_TTS_MODELS", "gemini-2.5-flash-preview-tts,gemini-2.5-flash-tts,gemini-2.5-pro-preview-tts").split(",")
 
 
-STYLE = ("You are a warm, experienced Indian bank officer in your thirties, chatting with junior colleagues over a cup of tea. "
-         "Speak naturally in Indian English, conversational and relaxed, with a light smile in your voice, natural pauses and varied pitch. "
-         "Sound like a real person talking, not an announcer or a narrator. Say the following: ")
+STYLE = "Read this as a friendly, confident Indian banker explaining to young colleagues, clear and energetic, at a brisk pace: "
 
 
 def tts(text, out, voice="Kore", style=None):

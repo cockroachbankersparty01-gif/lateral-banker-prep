@@ -188,7 +188,9 @@ def s_jobs(day, st, label):
             f"<p class='sub'>{total} openings live · dates checked against each official notice</p>"
             + "".join(job_html(j) for j in pick))
     lines = "\n".join(f"• {j['bank']} – {cut(j['post'], 80)}{' – ' + j['n'] + (' post' if j['n']=='1' else ' posts') if j['n'] else ''} – apply by {fdate(j['last'])}" for j in pick)
-    cap = (f"Bank officer jobs open now 👇\n\n{lines}\n\n"
+    soon = sorted([j for j in jobs if (dt.date.fromisoformat(j["last"]) - day).days <= 3], key=lambda j: j["last"])
+    closing = ("\n\n⏰ Closing soon: " + "; ".join(f"{j['bank']} – {cut(j['post'], 50)} (last date {fdate(j['last'])})" for j in soon[:3])) if soon else ""
+    cap = (f"Bank officer jobs open now 👇\n\n{lines}{closing}\n\n"
            f"{total} bank openings are live right now. Dates are checked against each bank's official notice. {cta()}\n\n{TAGS['jobs']}")
     return [page(label, body)], cap
 
