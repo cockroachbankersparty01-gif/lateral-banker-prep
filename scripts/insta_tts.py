@@ -9,7 +9,13 @@ import requests
 MODELS = os.environ.get("GEMINI_TTS_MODELS", "gemini-2.5-flash-preview-tts,gemini-2.5-flash-tts,gemini-2.5-pro-preview-tts").split(",")
 
 
-def tts(text, out, voice="Kore", style="Read this as a friendly, confident Indian banker explaining to young colleagues, clear and energetic, at a brisk pace: "):
+STYLE = ("You are a warm, experienced Indian bank officer in your thirties, chatting with junior colleagues over a cup of tea. "
+         "Speak naturally in Indian English, conversational and relaxed, with a light smile in your voice, natural pauses and varied pitch. "
+         "Sound like a real person talking, not an announcer or a narrator. Say the following: ")
+
+
+def tts(text, out, voice="Kore", style=None):
+    style = style if style is not None else os.environ.get("TTS_STYLE", STYLE)
     last = ""
     for attempt in range(3):
         for m in MODELS:
