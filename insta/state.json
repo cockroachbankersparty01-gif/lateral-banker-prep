@@ -202,6 +202,12 @@
    "slot": "detail",
    "id": "17973534945246645",
    "link": "https://www.instagram.com/p/DhLTEQQFw3z/"
+  },
+  {
+   "at": "2026-12-20T21:45+05:30",
+   "slot": "detail",
+   "id": "18133745488847815",
+   "link": "https://www.instagram.com/p/DhLTxYinH1B/"
   }
  ],
  "rbi_done": [
@@ -239,6 +245,7 @@
    "bom-3090465"
   ],
   "detail": [
+   "bom-3090465",
    "bom-3090465"
   ]
  },
