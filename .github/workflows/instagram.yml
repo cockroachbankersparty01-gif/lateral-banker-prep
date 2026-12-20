@@ -19,7 +19,6 @@ on:
     - cron: "0 14 * * *"     # 19:30 IST animated Reel with music, only for a new vacancy
     - cron: "5 8 * * 1-6"    # 13:35 IST Story: today's question, reply A-D
     - cron: "20 8 * * 0"     # Sun 13:50 IST Story
-    - cron: "30 3 20 12 *"   # one-off: 20 Dec 09:00 IST Red Book teaser Reel (insta/manual)
   workflow_dispatch:
     inputs:
       slot:
@@ -62,7 +61,6 @@ jobs:
             "30 5 * * *") s=poster ;;
             "0 14 * * *") s=reel ;;
             "5 8 * * 1-6"|"20 8 * * 0") s=story ;;
-            "30 3 20 12 *") s=manual ;;
             *) s="${{ inputs.slot }}" ;;
           esac
           echo "slot=$s" >> "$GITHUB_OUTPUT"
