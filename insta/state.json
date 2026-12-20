@@ -148,11 +148,18 @@
    "slot": "countdown",
    "id": "18084370661400934",
    "link": "https://www.instagram.com/reel/DhJ5SL3Bsr-/"
+  },
+  {
+   "at": "2026-12-20T09:05+05:30",
+   "slot": "rbi",
+   "id": "18139394485736517",
+   "link": "https://www.instagram.com/p/DhJ8yCOGtWb/"
   }
  ],
  "rbi_done": [
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201",
-  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64220",
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187"
  ],
  "q_done": [
   "ai-2448384a6a7a",
