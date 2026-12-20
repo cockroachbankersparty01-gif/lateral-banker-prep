@@ -1,0 +1,16 @@
+name: Instagram check
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List latest posts
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          curl -s -G "https://graph.facebook.com/v23.0/$IG_USER_ID/media" --data-urlencode "fields=media_type,media_product_type,timestamp,permalink,caption" --data-urlencode "limit=8" --data-urlencode "access_token=$IG_TOKEN" | python3 -c "
+          import json,sys;d=json.load(sys.stdin)
+          if 'error' in d: print('ERROR',d['error'].get('message'));sys.exit(1)
+          for m in d.get('data',[]): print(m['timestamp'],m.get('media_product_type'),m['media_type'],m['permalink'],(m.get('caption') or '')[:50].replace(chr(10),' '))"
+          curl -s -G "https://graph.facebook.com/v23.0/$IG_USER_ID" --data-urlencode "fields=username,followers_count,media_count" --data-urlencode "access_token=$IG_TOKEN"; echo
