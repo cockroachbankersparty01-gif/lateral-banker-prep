@@ -184,6 +184,12 @@
    "slot": "story",
    "id": "18346067566261042",
    "link": ""
+  },
+  {
+   "at": "2026-12-20T18:03+05:30",
+   "slot": "lesson",
+   "id": "18659163673013749",
+   "link": "https://www.instagram.com/reel/DhK6TEKhlLx/"
   }
  ],
  "rbi_done": [
@@ -224,5 +230,7 @@
   "psb-3086094": "2026-12-19",
   "psb-3086094@today": "2026-12-19"
  },
- "countdown_done": "2026-12-20"
+ "countdown_done": "2026-12-20",
+ "lesson_next": 1,
+ "lesson_done": "2026-12-20"
 }
