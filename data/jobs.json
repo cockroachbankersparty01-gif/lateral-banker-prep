@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:06:39Z",
+ "updated": "2026-12-21T11:12:56Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -197,6 +197,20 @@
    "stage": "Final result – provisional selection list published (exam 31.05.2026)",
    "stageType": "final",
    "vacancies": "354 (as reported)"
+  },
+  {
+   "id": "nabard-3092379",
+   "addedAt": "2026-12-21T11:06:30Z",
+   "bank": "NABARD",
+   "post": "Assistant Manager Grade A",
+   "scale": "Grade A",
+   "notified": "2026-12-21",
+   "lastDate": "2027-01-11",
+   "dateFrom": "notice",
+   "link": "https://img2.freejobalert.com/news/2026/12/786541-6b28a2e3b0d9659772784.pdf",
+   "src": "https://www.freejobalert.com/articles/nabard-grade-a-assistant-manager-recruitment-2026-3092379",
+   "note": "Official notification linked above. Apply / details: https://www.nabard.org/",
+   "vacancies": "158"
   },
   {
    "id": "nhb-3081171",
@@ -460,7 +474,12 @@
    "lastDate": "2026-12-11",
    "examDate": "2026-12-27",
    "link": "https://www.sidbi.in",
-   "note": "Apply online 21.11.2026 to 11.12.2026. Phase I & II online exam on 27.12.2026 (tentative); interviews Feb 2027."
+   "note": "Apply online 21.11.2026 to 11.12.2026. Phase I & II online exam on 27.12.2026 (tentative); interviews Feb 2027.",
+   "stage": "Admit Card out – see the official site",
+   "stageType": "in-process",
+   "resultDate": "2026-12-21",
+   "resultLink": "https://ibpsreg.ibps.in/sidbimay26/oecla_dec26/login.php?appid=8c519b9da0c60b7ed57dfad22972e80a",
+   "stageLead": "https://sarkariresult.com.cm/sidbi-bank-grade-a-b-2026/"
   },
   {
    "id": "ubi-3086104",
