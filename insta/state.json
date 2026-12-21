@@ -2,13 +2,14 @@
  "job_count": {
   "psb-3086094": 1,
   "exim-3080153": 1,
-  "ubi-3086104": 1,
-  "rbi-3086126": 1,
+  "ubi-3086104": 2,
+  "rbi-3086126": 2,
   "uco-3087003": 1,
   "bob-3088536": 1,
   "bom-3090465": 1,
   "pnb-so-hrp-2026-27": 1,
-  "sbi-3089384": 1
+  "sbi-3089384": 1,
+  "nhb-3092077": 1
  },
  "log": [
   {
@@ -208,6 +209,12 @@
    "slot": "detail",
    "id": "18133745488847815",
    "link": "https://www.instagram.com/p/DhLTxYinH1B/"
+  },
+  {
+   "at": "2026-12-21T08:11+05:30",
+   "slot": "jobs",
+   "id": "18137921782683076",
+   "link": "https://www.instagram.com/p/DhMbcVCCRxx/"
   }
  ],
  "rbi_done": [
