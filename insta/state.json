@@ -307,7 +307,10 @@
  "fact_done": [
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
  ],
- "replied": [],
+ "replied": [
+  "17975920020198931",
+  "18387461488300423"
+ ],
  "rel_next": 1,
  "engage_done": "2026-12-21"
 }
