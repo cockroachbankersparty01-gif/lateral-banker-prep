@@ -215,6 +215,15 @@
    "slot": "jobs",
    "id": "18137921782683076",
    "link": "https://www.instagram.com/p/DhMbcVCCRxx/"
+  },
+  {
+   "at": "2026-12-21T14:16+05:30",
+   "slot": "quiz",
+   "id": "17960237301339098",
+   "link": "https://www.instagram.com/reel/DhNFIXvuQEx/",
+   "meta": {
+    "ans": "C"
+   }
   }
  ],
  "rbi_done": [
@@ -226,13 +235,13 @@
  "q_done": [
   "ai-2448384a6a7a",
   "ai-84e46f9af24f",
-  "ai-0997150ec608"
+  "ai-0997150ec608",
+  "ai-3bce5956295e"
  ],
  "quiz": {
-  "date": "2026-12-20",
-  "id": "ai-0997150ec608",
-  "reel": true,
-  "story": true
+  "date": "2026-12-21",
+  "id": "ai-3bce5956295e",
+  "reel": true
  },
  "bold_done": {
   "reel": [
