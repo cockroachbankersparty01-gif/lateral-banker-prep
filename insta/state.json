@@ -242,6 +242,12 @@
    "slot": "lesson",
    "id": "18208316542383521",
    "link": "https://www.instagram.com/reel/DhNoIXXBPYs/"
+  },
+  {
+   "at": "2026-12-21T20:44+05:30",
+   "slot": "engage",
+   "id": "18141302014709717",
+   "link": "https://www.instagram.com/p/DhNxkfyIdf6/"
   }
  ],
  "rbi_done": [
@@ -295,5 +301,7 @@
  "fact_done": [
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
  ],
- "replied": []
+ "replied": [],
+ "rel_next": 1,
+ "engage_done": "2026-12-21"
 }
