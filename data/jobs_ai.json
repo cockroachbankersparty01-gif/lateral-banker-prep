@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T16:07:59Z",
+"updated": "2026-12-21T03:19:46Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -211,7 +211,7 @@
 },
 "exim-3080153": {
 "fail_hash": "fe0ef2fb2909",
-"tries": 1
+"tries": 2
 },
 "sbi-3089384": {
 "dates": {
@@ -462,7 +462,7 @@
 },
 "rbi-3086126": {
 "fail_hash": "283ef8052ad0",
-"tries": 1
+"tries": 2
 },
 "ubi-3086104": {
 "dates": {
@@ -473,32 +473,32 @@
 },
 "posts": [
 {
-"name": "Chief Risk Officer",
+"name": "Chief Risk Officer (CRO)",
 "scale": "Chief General Manage",
 "n": 1
 }
 ],
+"cats": {
+"UR": 1
+},
 "dept": "Human Resources Vertical",
-"summary": "1 post · Chief Risk Officer · Graduate with FRM/PRM · Apply by 21 Dec 2026",
-"education": "Graduate Degree with FRM from GARP / PRM from PRMIA Institute / 2 years' CRO experience in regulated lender; Desirable: CFA / CA / CMA",
-"experience": "5 years in corporate credit and risk management at AGM level or above in PSBs/regulated lending entities (min 1 year in corporate credit and 1 year in risk management)",
-"age": "35 - 55 years (as of 2026-12-01)",
-"posting": "Central Office, Mumbai (or any other Office as per Bank's requirement)",
-"fee": "Rs. 1180 (UR/EWS/OBC); Rs. 177 (SC/ST/PwBD)",
-"pay": "Negotiable on CTC basis",
+"summary": "1 post · Chief Risk Officer · Graduate + 5 years experience · apply by 21 Dec 2026",
+"education": "Graduate Degree along with professional certification in Financial Risk Management (GARP) or Professional Risk Management Certification (PRMIA Institute) or two years’ experience as CRO.",
+"experience": "Five years’ experience in corporate credit and risk management at AGM or above in PSBs or regulated lending entities.",
+"age": "35 - 55 years",
+"posting": "Central office, Mumbai or as per Bank’s requirement",
+"fee": "Rs. 1180/- for UR/EWS/OBC, Rs. 177/- for SC/ST/PwBD",
 "selection": "Shortlisting and/or Personal Interview",
-"type": "Contract (3 years, extendable up to 5 years)",
-"apply": "Apply online via https://ekam.unionbankofindia.bank.in/career. Upload photo, signature, CV/Resume, and relevant educational and experience certificates before paying the application fee online.",
+"type": "contract (3 years)",
+"apply": "Candidates are required to apply online through 'https://ekam.unionbankofindia.bank.in/career' and upload required documents including photo, signature, resume, and educational certificates.",
 "checks": {
 "dates": true,
 "total": true,
 "dropped": []
 },
-"hash": "9b1b63ae5e3d",
-"at": "2026-12-15",
-"src": "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf",
-"fail_hash": "b8fdd9029006",
-"tries": 1
+"hash": "b8fdd9029006",
+"at": "2026-12-21",
+"src": "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf"
 },
 "ibps-crp-rrbs-xiv-scale-1-2-3": {
 "checks": {
@@ -512,34 +512,22 @@
 },
 "boi-so-2026-27-02": {
 "fail_hash": "405be45a2732",
-"tries": 1
+"tries": 2
 },
 "pnb-lbo-final-2026-06": {
 "dates": {
-"notified": "2025-11-03",
 "exam": "2026-01-04"
 },
-"posts": [
-{
-"name": "Local Bank Officer",
-"scale": "",
-"n": 750
-}
-],
-"advt": "HRP 2026-27",
-"summary": "750 posts · Local Bank Officers under HRP 2026-27 · Online written test held on 04 Jan 2026",
-"selection": "Online written test, Local Language Proficiency Test (LLPT), and interview",
-"apply": "Applications were submitted online through the IBPS portal link provided on the bank's website.",
+"summary": "Punjab National Bank recruitment and career notices including Local Bank Officers, Management Trainees, Specialist Officers, and Customer Service Associates.",
+"apply": "Apply online through the respective links provided on the Punjab National Bank careers portal. Ensure all required documents are submitted as specified in the detailed advertisements.",
 "checks": {
 "dates": true,
-"total": true,
+"total": false,
 "dropped": []
 },
-"hash": "8e89ca9f0a9d",
-"at": "2026-12-15",
-"src": "https://pnb.bank.in/Recruitments.aspx",
-"fail_hash": "811196ab4b10",
-"tries": 1
+"hash": "811196ab4b10",
+"at": "2026-12-21",
+"src": "https://pnb.bank.in/Recruitments.aspx"
 },
 "pnb-so-hrp-2026-27": {
 "dates": {
@@ -555,18 +543,17 @@
 "n": 30
 }
 ],
+"dept": "Specialist Officers",
 "summary": "30 Specialist Officers under HRP 2026-27 · apply by 31 Dec 2026",
-"apply": "Apply online through the link provided on the Punjab National Bank careers page.",
+"apply": "Apply online through the link provided on the official website before the closing date.",
 "checks": {
 "dates": true,
 "total": true,
 "dropped": []
 },
-"hash": "1ba0a367a1f8",
-"at": "2026-12-15",
-"src": "https://pnb.bank.in/Recruitments.aspx",
-"fail_hash": "18f9db848e75",
-"tries": 1
+"hash": "18f9db848e75",
+"at": "2026-12-21",
+"src": "https://pnb.bank.in/Recruitments.aspx"
 },
 "sbi-cbo-2025-26-18": {
 "posts": [
@@ -597,38 +584,61 @@
 {
 "name": "Manager (Security)",
 "scale": "MMGS III",
-"n": null
+"n": 60
 },
 {
 "name": "Deputy Manager (Security)",
 "scale": "MMGS II",
-"n": null
+"n": 60
 }
 ],
+"exam": {
+"marks": 200,
+"tests": [
+{
+"name": "Reasoning Ability",
+"q": 50,
+"min": 30
+},
+{
+"name": "English Language",
+"q": 50,
+"min": 30
+},
+{
+"name": "General Awareness",
+"q": 50,
+"min": 25
+},
+{
+"name": "Professional Knowledge",
+"q": 50,
+"min": 35
+}
+]
+},
 "dept": "Central Recruitment & Promotion Department",
 "advt": "CRPD/SCO/2026-27/28",
-"summary": "60 posts · Manager/Deputy Manager (Security) · Graduate + military/paramilitary experience · apply by 25 Nov 2026",
-"education": "Graduate (any discipline from Government recognized University or Institution.)",
-"experience": "Manager (Security): Officer not below Rank of Major in Indian Army or equivalent in Navy/Air Force with min 10 years commissioned service OR Deputy Commandant in Para-military with min 10 years service. Deputy Manager (Security): Officer not below Rank of Captain in Indian Army or equivalent in Navy",
-"age": "Minimum 25 Years, Maximum 40 Years (As on 31.10.2026)",
+"summary": "60 posts · Scale II-III · Graduate + experience · apply by 25.11.2026",
+"education": "Graduate (any discipline) from Government recognized University or Institution",
+"experience": "Minimum 10 years for Manager (Security) or minimum 5 years for Deputy Manager (Security) as a commissioned officer in Indian Army/Navy/Airforce or as an officer in Para-military forces",
+"age": "Minimum: 25 Years, Maximum: 40 Years as on 31.10.2026",
 "relaxation": "As per Govt. of India guidelines",
 "posting": "Anywhere in India",
-"fee": "Rs 750/- for UR/EWS/OBC candidates and no fee for SC/ST candidates.",
-"pay": "Manager (Security): Rs 85920-2680/5-99320-2980/2-105820. Deputy Manager (Security): Rs 64820-2340/1-67160-2680/10-93960.",
-"selection": "Through Online Written Test followed by Personal Interview.",
+"fee": "Rs 750/- for UR/EWS/OBC candidates, No fee for SC/ST candidates",
+"pay": "Rs 85920-2680/5-99320-2980/2-105820 for MMGS-III, Rs 64820-2340/1-67160-2680/10-93960 for MMGS-II",
+"selection": "Written Test followed by Personal Interview",
 "type": "regular",
-"apply": "Candidates are required to register online through the link available on SBI website https://sbi.bank.in/web/careers/current-openings and pay the application fee using Internet Banking/ Debit Card/ Credit Card/ UPI etc. Upload scanned photograph, signature, left-hand thumb impression, hand-written d",
+"apply": "Candidates are required to register online through the link available on SBI website https://sbi.bank.in/web/careers/current-openings and pay the application fee using Internet Banking/ Debit Card/ Credit Card/ UPI etc. Upload scanned photograph, signature, left-hand thumb impression, hand-written declaration, and required PDF documents.",
 "checks": {
 "dates": false,
 "total": false,
 "dropped": [
-"exam",
-"interview",
 "last≠list"
 ]
 },
-"hash": "a4441a48848c",
-"at": "2026-12-15",
+"hash": "9cd0bce7df4d",
+"at": "2026-12-21",
 "src": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818"
 },
 "sbi-3083829": {
@@ -644,19 +654,41 @@
 "n": 17
 }
 ],
-"dept": "Central Recruitment & Promotion Department, Corporate Centre, Mumbai",
+"cats": {
+"SC": 2,
+"ST": 2,
+"OBC": 1,
+"EWS": 1,
+"UR": 11
+},
+"exam": {
+"marks": 125,
+"tests": [
+{
+"name": "English Language",
+"q": 50,
+"min": 40
+},
+{
+"name": "Professional Knowledge",
+"q": 75,
+"min": 80
+}
+]
+},
+"dept": "Central Recruitment & Promotion Department",
 "advt": "CRPD/SCO/2026-27/29",
-"summary": "17 posts · Assistant Manager - Engineer (Fire) · JMGS-I · Graduate/Diploma + experience · apply by 25 Nov 2026",
-"education": "B.E. (Fire) from NFSC or B.E./B.Tech. (Safety & Fire Engineering) or B.E./B.Tech. (Fire Technology & Safety Engineering) or 4-year degree in Fire Safety from UGC recognized university/AICTE approved institution, OR Graduate Member of Institution of Fire Engineers (India/UK), OR Divisional Officers C",
-"experience": "Minimum 2 to 3 years of post-qualification experience in fire safety depending on educational qualification as of 31.10.2026.",
-"age": "Min 21 years, Max 40 years as of 31.10.2026",
-"relaxation": "Relaxation in upper age limit for reserved categories as per Govt. of India guidelines.",
+"summary": "17 posts · JMGS-I · BE/B.Tech (Fire/Safety) or equivalent + 2-3 yrs exp · Apply by 25 Nov 2026",
+"education": "BE (Fire) from NFSC / B.E. or B.Tech (Safety & Fire Engg / Fire Tech & Safety Engg) / 4-yr equivalent Fire Safety degree, OR Graduate Member of IFE (India/UK), OR Divisional Officers Course from NFSC",
+"experience": "Min. 2 yrs Fire Safety experience for BE/B.Tech; Min. 3 yrs as Station Officer/Fire Officer for IFE/Divisional Officers Course (as on 31.10.2026)",
+"age": "21-40 years (as on 31.10.2026)",
+"relaxation": "Upper age relaxation for reserved categories as per Government of India guidelines",
 "posting": "Anywhere in India",
-"fee": "Rs. 750/- for General/EWS/OBC; Nil for SC/ST",
-"pay": "Rs. 48480-2000/7-62480-2340/2- 67160-2680/7-85920",
-"selection": "Online Written Test and Interview",
+"fee": "₹750 for General/EWS/OBC; Nil for SC/ST",
+"pay": "₹48480-2000/7-62480-2340/2-67160-2680/7-85920",
+"selection": "Online Written Test (125 marks) and Interview (100 marks)",
 "type": "regular",
-"apply": "Apply online through the official website https://sbi.bank.in/web/careers/current-openings by uploading required documents like resume, photo, signature, left-hand thumb impression, and handwritten declaration. No hard copies need to be sent.",
+"apply": "Apply online at https://sbi.bank.in/web/careers/current-openings from 04.11.2026 to 25.11.2026. Upload photograph, live photo, signature, left-hand thumb impression, handwritten declaration, and eligibility documents in prescribed formats.",
 "checks": {
 "dates": false,
 "total": true,
@@ -664,47 +696,73 @@
 "last≠list"
 ]
 },
-"hash": "707acf31d28a",
-"at": "2026-12-15",
+"hash": "c8b6d82a4e00",
+"at": "2026-12-21",
 "src": "https://sbi.bank.in/documents/77530/57941334/HN+FIRE+SBI+-+CRPD-SCO-2026-27_29+-+Hindi.pdf/a2c40cd3-10f7-bd2b-c63b-60dfa80be788?t=1795419039741"
 },
 "bob-3078340": {
 "dates": {
-"notified": "2026-11-24",
+"notified": "2026-11-04",
 "last": "2026-12-07",
 "fee_last": "2026-12-07"
 },
-"dept": "Wealth Management Services (WMS) Department",
+"posts": [
+{
+"name": "Group Head",
+"scale": "",
+"n": null
+},
+{
+"name": "Head Investment",
+"scale": "",
+"n": null
+},
+{
+"name": "Territory Head",
+"scale": "",
+"n": null
+},
+{
+"name": "Investment Product Manager",
+"scale": "",
+"n": null
+},
+{
+"name": "Senior Relationship Manager",
+"scale": "",
+"n": null
+}
+],
+"dept": "Wealth Management Services (WMS)",
 "advt": "BOB/HRM/REC/ADVT/2026/20",
-"summary": "Professionals on Contractual Basis · Last date extended to 07 Dec 2026",
+"summary": "Recruitment of Professionals · Contractual Basis · apply by 07 Dec 2026",
 "type": "contract",
-"apply": "Fill online application and make fee payment online on or before 07.12.2026 (23:59 hours).",
 "checks": {
 "dates": true,
 "total": false,
 "dropped": []
 },
-"hash": "64caf586bdf3",
-"at": "2026-12-15",
+"hash": "1e4d4a61b814",
+"at": "2026-12-21",
 "src": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/shareholders-corner2/2026/26-11/Online-Application-Payment-of-Fees-24-01.pdf"
 },
 "exim-3080961": {
-"fail_hash": "ca7ce3fd5179",
-"tries": 3
+"fail_hash": "1348643ddc8c",
+"tries": 1
 },
 "nhb-3081171": {
-"fail_hash": "2feb1d988985",
-"tries": 3
+"fail_hash": "3e13f38b4979",
+"tries": 1
 },
 "pfrda-grade-a-2026-03": {
 "posts": [
 {
 "name": "Officer Grade A (Assistant Manager)",
-"scale": "Grade A",
-"n": null
+"scale": "",
+"n": 0
 }
 ],
-"summary": "Recruitment of Grade A (Assistant Manager) 2026",
+"summary": "Officer Grade A (Assistant Manager) – Advt. 03/2026",
 "checks": {
 "dates": false,
 "total": false,
@@ -712,46 +770,57 @@
 "advt"
 ]
 },
-"hash": "668f1728c595",
-"at": "2026-12-15",
+"hash": "e27fb4866256",
+"at": "2026-12-21",
 "src": "https://www.pfrda.org.in"
 },
 "rbi-grade-b-py2026": {
+"posts": [
+{
+"name": "Officers in Grade B (DR) – General / DEPR / DSIM",
+"scale": "Grade B",
+"n": null
+}
+],
 "checks": {
 "dates": false,
 "total": false,
-"dropped": []
+"dropped": [
+"advt",
+"summary"
+]
 },
-"hash": "166531bbaaf6",
-"at": "2026-12-15",
+"hash": "471ce0b66d87",
+"at": "2026-12-21",
 "src": "https://opportunities.rbi.org.in"
 },
 "sidbi-grade-ab-2026-27-08": {
 "posts": [
 {
-"name": "Officers in Grade 'A' – General and Specialist Stream",
+"name": "Officers in Grade ‘A’ – General and Specialist Stream",
 "scale": "Grade A",
-"n": null
+"n": 0
 },
 {
-"name": "Officers in Grade 'B' – General and Specialist Stream",
+"name": "Officers in Grade ‘B’ – General and Specialist Stream",
 "scale": "Grade B",
-"n": null
+"n": 0
 }
 ],
-"summary": "Recruitment of Officers in Grade 'A' and Grade 'B' (General and Specialist Stream) 2026-27",
+"advt": "8/Grade A and B/2026-27",
+"summary": "Officers in Grade A (Assistant Manager) & Grade B (Manager) – General and Specialist streams",
 "checks": {
 "dates": false,
 "total": false,
 "dropped": []
 },
-"hash": "292924a8967e",
-"at": "2026-12-15",
+"hash": "633389486a28",
+"at": "2026-12-21",
 "src": "https://www.sidbi.in"
 },
 "ibps-crp-rrbs-xv-scale-2-3": {
-"fail_hash": "051b01a24ec4",
-"tries": 3
+"fail_hash": "b2bf739fa900",
+"tries": 1
 },
 "ibps-crp-spl-xvi": {
 "fail_hash": "04d520ba2d70",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:42:15Z",
+ "updated": "2026-12-21T03:06:39Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -434,6 +434,21 @@
    "scale": "Specialist cadre"
   },
   {
+   "id": "sbi-sr-sbi-sco-rajbhasha-adhikari-2026",
+   "addedAt": "2026-12-20T15:42:15Z",
+   "bank": "State Bank of India",
+   "post": "SBI SCO Rajbhasha Adhikari",
+   "scale": "Specialist",
+   "notified": "",
+   "lastDate": "2026-12-20",
+   "dateFrom": "official",
+   "link": "https://sbi.bank.in/web/careers/current-openings",
+   "official": "https://sbi.bank.in/web/careers/current-openings",
+   "lead": "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/",
+   "note": "Verified against the official notice. Official site: https://sbi.bank.in/web/careers/current-openings",
+   "vacancies": "21"
+  },
+  {
    "id": "sidbi-grade-ab-2026-27-08",
    "addedAt": "2026-11-23T00:30:00Z",
    "bank": "SIDBI",
@@ -486,21 +501,6 @@
    "src": "https://www.freejobalert.com/articles/uco-bank-chief-risk-officer-cro-recruitment-2026-3087003",
    "note": "Official notification linked above. Apply / details: https://uco.bank.in",
    "vacancies": "1"
-  },
-  {
-   "id": "sbi-sr-sbi-sco-rajbhasha-adhikari-2026",
-   "addedAt": "2026-12-20T15:42:15Z",
-   "bank": "State Bank of India",
-   "post": "SBI SCO Rajbhasha Adhikari",
-   "scale": "Specialist",
-   "notified": "",
-   "lastDate": "2026-12-20",
-   "dateFrom": "official",
-   "link": "https://sbi.bank.in/web/careers/current-openings",
-   "official": "https://sbi.bank.in/web/careers/current-openings",
-   "lead": "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/",
-   "note": "Verified against the official notice. Official site: https://sbi.bank.in/web/careers/current-openings",
-   "vacancies": "21"
   }
  ]
 }
