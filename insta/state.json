@@ -236,6 +236,12 @@
    "slot": "detail",
    "id": "18117895679166320",
    "link": "https://www.instagram.com/p/DhNTIyymmJL/"
+  },
+  {
+   "at": "2026-12-21T19:22+05:30",
+   "slot": "lesson",
+   "id": "18208316542383521",
+   "link": "https://www.instagram.com/reel/DhNoIXXBPYs/"
   }
  ],
  "rbi_done": [
@@ -284,8 +290,8 @@
   "psb-3086094@today": "2026-12-19"
  },
  "countdown_done": "2026-12-20",
- "lesson_next": 1,
- "lesson_done": "2026-12-20",
+ "lesson_next": 2,
+ "lesson_done": "2026-12-21",
  "fact_done": [
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64025"
  ],
