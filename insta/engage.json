@@ -1,0 +1,485 @@
+{
+ "relatable": [
+  {
+   "title": "Every banker at 3:58 PM 😅",
+   "l_lab": "Customer at 11 AM",
+   "l_em": "🧍",
+   "l_txt": "\"I'll come later, not urgent.\"",
+   "r_lab": "Same customer at 3:58 PM",
+   "r_em": "🏃‍♂️",
+   "r_txt": "\"Just one small work… 15 DDs, KYC update and a new FD.\"",
+   "cta": "Tag the colleague who always gets this customer 👇"
+  },
+  {
+   "title": "Month-end in every branch 📊",
+   "l_lab": "Branch manager on the 1st",
+   "l_em": "😌",
+   "l_txt": "\"Relax, we have the whole month.\"",
+   "r_lab": "Same manager on the 29th",
+   "r_em": "😤",
+   "r_txt": "\"Why is the CASA target still pending?!\"",
+   "cta": "Tag your branch manager 😂👇"
+  },
+  {
+   "title": "Audit season be like 🗂️",
+   "l_lab": "A week before audit",
+   "l_em": "😎",
+   "l_txt": "\"All files are perfect.\"",
+   "r_lab": "Day 1 of audit",
+   "r_em": "🫠",
+   "r_txt": "\"Where is the sanction letter of 2019?\"",
+   "cta": "Tag the colleague who handles audit 👇"
+  },
+  {
+   "title": "Promotion exam prep 📚",
+   "l_lab": "In January",
+   "l_em": "💪",
+   "l_txt": "\"This year I'll prepare from day one.\"",
+   "r_lab": "One week before the exam",
+   "r_em": "😰",
+   "r_txt": "\"Is there any one-day crash course?\"",
+   "cta": "Tag your exam buddy 👇"
+  },
+  {
+   "title": "Applying for leave 🏖️",
+   "l_lab": "Me on Monday",
+   "l_em": "🙂",
+   "l_txt": "\"Leave on Friday, everything planned.\"",
+   "r_lab": "Thursday, 6 PM",
+   "r_em": "📞",
+   "r_txt": "\"Inspection tomorrow. Can you come?\"",
+   "cta": "Tag someone whose leave got cancelled 😭"
+  },
+  {
+   "title": "Cash tally at 5 PM 💸",
+   "l_lab": "Cash is short by ₹10",
+   "l_em": "😐",
+   "l_txt": "Whole branch stops everything.",
+   "r_lab": "Next 40 minutes",
+   "r_em": "🕵️",
+   "r_txt": "Everyone becomes a detective.",
+   "cta": "Tag the cashier who has lived this 👇"
+  },
+  {
+   "title": "Server down at 11 AM 🖥️",
+   "l_lab": "40 customers in the queue",
+   "l_em": "👥",
+   "l_txt": "\"When will the server come?\"",
+   "r_lab": "Me",
+   "r_em": "🤷",
+   "r_txt": "\"I'm asking the same question, sir.\"",
+   "cta": "Tag a colleague who has said this 😂"
+  },
+  {
+   "title": "KYC conversations 🪪",
+   "l_lab": "Customer",
+   "l_em": "😤",
+   "l_txt": "\"But I gave KYC five years ago!\"",
+   "r_lab": "Every banker ever",
+   "r_em": "🙏",
+   "r_txt": "\"Sir, it needs periodic updating…\"",
+   "cta": "Tag someone who explains this daily 👇"
+  },
+  {
+   "title": "Transfer list night 🌙",
+   "l_lab": "11 PM",
+   "l_em": "📱",
+   "l_txt": "Refreshing HRMS every 2 minutes.",
+   "r_lab": "2 AM",
+   "r_em": "😵",
+   "r_txt": "Still refreshing. Still no list.",
+   "cta": "Tag a colleague waiting for transfer 👇"
+  },
+  {
+   "title": "The lateral entry glow-up 🚀",
+   "l_lab": "Scale I me",
+   "l_em": "😴",
+   "l_txt": "\"I'll just do my job.\"",
+   "r_lab": "After seeing lateral-entry pay for senior roles",
+   "r_em": "📚",
+   "r_txt": "Opens the JAIIB book at midnight.",
+   "cta": "Tag someone preparing for lateral entry 👇"
+  },
+  {
+   "title": "Loan customers 🏠",
+   "l_lab": "Before sanction",
+   "l_em": "📞",
+   "l_txt": "Calls 5 times a day.",
+   "r_lab": "After disbursement",
+   "r_em": "📵",
+   "r_txt": "Phone switched off.",
+   "cta": "Tag your recovery officer 😂👇"
+  },
+  {
+   "title": "A circular arrives 📄",
+   "l_lab": "6:05 PM",
+   "l_em": "📩",
+   "l_txt": "New circular received.",
+   "r_lab": "Effective date",
+   "r_em": "😶",
+   "r_txt": "\"With immediate effect.\"",
+   "cta": "Tag someone who reads circulars at night 👇"
+  },
+  {
+   "title": "Second Saturday plans 🗓️",
+   "l_lab": "Friday night",
+   "l_em": "🎬",
+   "l_txt": "Movie, family lunch, long sleep.",
+   "r_lab": "Saturday 8 AM",
+   "r_em": "📣",
+   "r_txt": "\"NPA recovery camp today, all must attend.\"",
+   "cta": "Tag someone whose weekend got cancelled 👇"
+  },
+  {
+   "title": "When people say bank job is easy 🙃",
+   "l_lab": "What they think",
+   "l_em": "🕘",
+   "l_txt": "9 to 5, AC office, tea breaks.",
+   "r_lab": "Reality",
+   "r_em": "🕖",
+   "r_txt": "9 to \"whenever the cash tallies\".",
+   "cta": "Tag a friend who thinks it's easy 😂"
+  },
+  {
+   "title": "JAIIB result day 🎯",
+   "l_lab": "Marks needed to pass",
+   "l_em": "📝",
+   "l_txt": "50",
+   "r_lab": "Marks I got",
+   "r_em": "🥹",
+   "r_txt": "50. Exactly. Best day of my life.",
+   "cta": "Tag someone who passed by 1 mark 👇"
+  },
+  {
+   "title": "CIBIL check 📉",
+   "l_lab": "Customer",
+   "l_em": "😎",
+   "l_txt": "\"My CIBIL is excellent.\"",
+   "r_lab": "The CIBIL report",
+   "r_em": "😬",
+   "r_txt": "580.",
+   "cta": "Tag your loan officer friend 👇"
+  },
+  {
+   "title": "Locker room timings 🔐",
+   "l_lab": "Customer at 3:55 PM",
+   "l_em": "🏃",
+   "l_txt": "\"Just 2 minutes for the locker.\"",
+   "r_lab": "The locker",
+   "r_em": "⏳",
+   "r_txt": "45 minutes and 3 bags later…",
+   "cta": "Tag the colleague with locker keys 👇"
+  },
+  {
+   "title": "Insurance & MF targets 🎯",
+   "l_lab": "Me in my first year",
+   "l_em": "😇",
+   "l_txt": "\"I'll never sell insurance to anyone.\"",
+   "r_lab": "Me at quarter-end",
+   "r_em": "🤝",
+   "r_txt": "Offers a policy to my own relatives.",
+   "cta": "Tag someone chasing cross-sell targets 😂"
+  },
+  {
+   "title": "New joinee vs 10 years in 🏦",
+   "l_lab": "New joinee",
+   "l_em": "🤓",
+   "l_txt": "Reads every circular fully.",
+   "r_lab": "10 years in",
+   "r_em": "😌",
+   "r_txt": "Knows which line actually matters.",
+   "cta": "Tag your senior who knows everything 👇"
+  },
+  {
+   "title": "Passbook printer moods 🖨️",
+   "l_lab": "Normal day",
+   "l_em": "🙂",
+   "l_txt": "Prints perfectly.",
+   "r_lab": "When 20 people are in queue",
+   "r_em": "💥",
+   "r_txt": "Paper jam. Every single time.",
+   "cta": "Tag the colleague who fixes the printer 👇"
+  }
+ ],
+ "sheets": [
+  {
+   "title": "8 ratios every <em>credit officer</em> must know",
+   "rows": [
+    [
+     "Current ratio",
+     "Current assets ÷ current liabilities",
+     "Comfort: 1.33+"
+    ],
+    [
+     "Quick ratio",
+     "(CA − inventory) ÷ CL",
+     "Comfort: about 1"
+    ],
+    [
+     "TOL / TNW",
+     "Outside liabilities ÷ tangible net worth",
+     "Usually up to 3–4"
+    ],
+    [
+     "Debt-equity",
+     "Long-term debt ÷ TNW",
+     "Often up to 2 : 1"
+    ],
+    [
+     "DSCR",
+     "(PAT + dep. + TL interest) ÷ (instalment + TL interest)",
+     "Average 1.5–2; rarely below 1.2"
+    ],
+    [
+     "Interest cover",
+     "EBIT ÷ interest",
+     "Below 1.5 is weak"
+    ],
+    [
+     "FACR",
+     "Net fixed assets ÷ term loan",
+     "Often 1.25–1.5+"
+    ],
+    [
+     "ROE (DuPont)",
+     "Margin × asset turnover × equity multiplier",
+     "Shows where returns come from"
+    ]
+   ]
+  },
+  {
+   "title": "RBI policy rates <em>right now</em>",
+   "rows": "RATES"
+  },
+  {
+   "title": "NPA journey <em>& provisioning</em>",
+   "rows": [
+    [
+     "SMA-0",
+     "Overdue 1–30 days",
+     "Early warning"
+    ],
+    [
+     "SMA-1",
+     "Overdue 31–60 days",
+     "Watch closely"
+    ],
+    [
+     "SMA-2",
+     "Overdue 61–90 days",
+     "Last stop before NPA"
+    ],
+    [
+     "NPA",
+     "Overdue more than 90 days",
+     "Becomes sub-standard"
+    ],
+    [
+     "Sub-standard",
+     "NPA for up to 12 months",
+     "Provision 15%"
+    ],
+    [
+     "Doubtful D1 / D2 / D3",
+     "Up to 1 yr / 1–3 yrs / over 3 yrs as doubtful",
+     "Secured part: 25% / 40% / 100%"
+    ],
+    [
+     "Loss asset",
+     "Identified as loss, not written off",
+     "Provision 100%"
+    ],
+    [
+     "Standard",
+     "Not overdue beyond norms",
+     "General provision (e.g. 0.40%)"
+    ]
+   ]
+  },
+  {
+   "title": "Working capital <em>assessment</em>",
+   "rows": [
+    [
+     "Tandon I",
+     "MPBF = 75% of working capital gap",
+     "Borrower brings 25% of WCG"
+    ],
+    [
+     "Tandon II",
+     "MPBF = 75% of CA − other CL",
+     "Current ratio becomes 1.33"
+    ],
+    [
+     "Tandon III",
+     "Core current assets funded long-term first",
+     "Rarely used now"
+    ],
+    [
+     "Turnover (Nayak)",
+     "WC need = 25% of turnover",
+     "Bank 20%, borrower 5%"
+    ]
+   ]
+  },
+  {
+   "title": "Basel III <em>numbers to remember</em>",
+   "rows": [
+    [
+     "CET1",
+     "Minimum 5.5% of RWA",
+     "+ 2.5% CCB = 8%"
+    ],
+    [
+     "Tier 1",
+     "Minimum 7% of RWA",
+     "Includes AT1"
+    ],
+    [
+     "Total capital (CRAR)",
+     "Minimum 9% of RWA",
+     "+ 2.5% CCB = 11.5%"
+    ],
+    [
+     "Leverage ratio",
+     "Tier 1 ÷ total exposure",
+     "4% D-SIBs, 3.5% others"
+    ],
+    [
+     "LCR",
+     "HQLA ÷ 30-day net outflows",
+     "Minimum 100%"
+    ],
+    [
+     "NSFR",
+     "Available ÷ required stable funding",
+     "Minimum 100%"
+    ]
+   ]
+  },
+  {
+   "title": "NI Act sections <em>bankers must know</em>",
+   "rows": [
+    [
+     "Section 4",
+     "Promissory note",
+     "Promise to pay"
+    ],
+    [
+     "Section 5",
+     "Bill of exchange",
+     "Order to pay"
+    ],
+    [
+     "Section 6",
+     "Cheque",
+     "Bill drawn on a banker, payable on demand"
+    ],
+    [
+     "Section 9",
+     "Holder in due course",
+     "For value, in good faith, before due"
+    ],
+    [
+     "Section 13",
+     "Negotiable instrument",
+     "Note, bill or cheque"
+    ],
+    [
+     "Section 87",
+     "Material alteration",
+     "Makes the instrument void"
+    ],
+    [
+     "Section 131",
+     "Protection to collecting banker",
+     "In good faith, without negligence"
+    ],
+    [
+     "Section 138",
+     "Dishonour of cheque",
+     "For insufficient funds"
+    ]
+   ]
+  },
+  {
+   "title": "Working capital <em>products</em>",
+   "rows": [
+    [
+     "Cash credit (CC)",
+     "Running limit against stock and debtors",
+     "Drawn up to drawing power"
+    ],
+    [
+     "Overdraft (OD)",
+     "Running limit, often against deposits or property",
+     "Interest on amount used"
+    ],
+    [
+     "WCDL",
+     "Working capital demand loan",
+     "Fixed amount, short tenor"
+    ],
+    [
+     "Bill discounting",
+     "Bank pays early against a trade bill",
+     "Interest deducted upfront"
+    ],
+    [
+     "Letter of credit",
+     "Bank promises payment to the seller",
+     "Non-fund based"
+    ],
+    [
+     "Bank guarantee",
+     "Bank pays if the client fails to perform",
+     "Non-fund based"
+    ]
+   ]
+  },
+  {
+   "title": "Committees <em>every banker must know</em>",
+   "rows": [
+    [
+     "Tandon (1974)",
+     "Working capital finance",
+     "MPBF methods"
+    ],
+    [
+     "Chore (1979)",
+     "Review of cash credit system",
+     "Reduce CC dependence"
+    ],
+    [
+     "Narasimham (1991, 1998)",
+     "Banking sector reforms",
+     "Prudential norms, NPAs"
+    ],
+    [
+     "Nayak (1992)",
+     "SSI credit",
+     "Turnover method"
+    ],
+    [
+     "Raghuram Rajan (2008)",
+     "Financial sector reforms",
+     "Next generation reforms"
+    ],
+    [
+     "Nachiket Mor (2013)",
+     "Financial inclusion",
+     "Payments and small banks"
+    ],
+    [
+     "P J Nayak (2014)",
+     "Governance of bank boards",
+     "PSB board reforms"
+    ],
+    [
+     "K V Kamath (2020)",
+     "Covid-19 restructuring",
+     "Sector-wise parameters"
+    ]
+   ]
+  }
+ ]
+}

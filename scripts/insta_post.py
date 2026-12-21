@@ -457,7 +457,7 @@ def publish(sha, dry=False):
     print("Published:", link)
     st = plan["state"]
     st.setdefault("log", []).append({"at": dt.datetime.now(IST).isoformat(timespec="minutes"),
-                                     "slot": plan["slot"], "id": mid, "link": link})
+                                     "slot": plan["slot"], "id": mid, "link": link, **({"meta": plan["meta"]} if plan.get("meta") else {})})
     st["log"] = st["log"][-200:]
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
 

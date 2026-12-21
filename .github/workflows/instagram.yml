@@ -15,6 +15,7 @@ on:
     - cron: "0 12 * * 0"     # Sun 17:30 IST last date
     - cron: "30 15 * * 0"    # Sun 21:00 IST answer
     - cron: "0 10 * * *"     # 15:30 IST full vacancy detail graphic, only when a new vacancy came in
+    - cron: "30 14 * * *"    # 20:00 IST share-and-save post: relatable (Mon/Wed/Fri/Sun) or cheat sheet (Tue/Thu/Sat)
     - cron: "5 8 * * 1-6"    # 13:35 IST Story: today's question, reply A-D
     - cron: "20 8 * * 0"     # Sun 13:50 IST Story
   workflow_dispatch:
@@ -59,6 +60,7 @@ jobs:
             "30 5 * * *") s=poster ;;
             "0 14 * * *") s=reel ;;
             "0 10 * * *") s=detail ;;
+            "30 14 * * *") s=engage ;;
             "5 8 * * 1-6"|"20 8 * * 0") s=story ;;
             *) s="${{ inputs.slot }}" ;;
           esac
@@ -75,7 +77,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           s=${{ steps.slot.outputs.slot }}
-          if [ "$s" = manual ]; then
+          if [ "$s" = engage ]; then
+            python scripts/insta_engage.py render
+          elif [ "$s" = manual ]; then
             python scripts/insta_post.py manual
           elif [ "$s" = lastdate ]; then
             python scripts/insta_lesson.py render

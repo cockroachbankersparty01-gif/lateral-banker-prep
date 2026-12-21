@@ -146,7 +146,7 @@ def render(kind):
            f"Comment your answer BEFORE the reveal 👇 Then send this to a banker friend and see if they get it right.\n\n"
            f"A new question every day at 1:15 PM. Follow @lateral_banker_prep so you don't miss one.\n\n{ip.TAGS['quiz']}")
     cap = ip.hing(cap, "quiz")
-    PLAN.write_text(json.dumps({"slot": "quiz", "date": day.isoformat(), "caption": cap[:2150],
+    PLAN.write_text(json.dumps({"slot": "quiz", "date": day.isoformat(), "caption": cap[:2150], "meta": {"ans": "ABCD"[q["a"]]},
                                 "files": [str(f.relative_to(ROOT))], "state": st}, ensure_ascii=False, indent=1))
     print(cap)
 
