@@ -41,6 +41,38 @@ def tts(text, out, voice="Kore", style=None):
     raise SystemExit("TTS failed: " + last)
 
 
+def tts_dialog(lines, out, voices):
+    """Two-speaker dialogue in one call. lines = [(speaker, text)], voices = {speaker: voice name}."""
+    text = "Read this conversation between two friends at a bank, natural and lively, in Indian English:\n" + \
+           "\n".join(f"{s}: {t}" for s, t in lines)
+    cfg = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+        {"speaker": s, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for s, v in voices.items()]}}
+    last = ""
+    for attempt in range(3):
+        for m in MODELS:
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"},
+                                  json={"contents": [{"parts": [{"text": text}]}],
+                                        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg}}, timeout=180)
+                if r.status_code != 200:
+                    last = f"{m}: HTTP {r.status_code} {r.text[:200]}"; print(last); continue
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                pcm = b"".join(base64.b64decode(p["inlineData"]["data"]) for p in parts if "inlineData" in p)
+                with wave.open(out, "wb") as w:
+                    w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+                print("voice ok:", m, round(len(pcm) / 48000, 1), "s"); return out
+            except Exception as e:
+                last = f"{m}: {e}"; print(last)
+        time.sleep(20)
+    raise SystemExit("TTS failed: " + last)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    tts(open(a[0]).read().strip(), a[1], a[2] if len(a) > 2 else "Kore")
+    if a[0].endswith(".dialog.txt"):   # lines "Speaker: text"; voices from DIALOG_VOICES="Chintu=Puck,Banker=Kore"
+        lines = [tuple(x.split(":", 1)) for x in open(a[0]).read().splitlines() if ":" in x]
+        voices = dict(v.split("=") for v in os.environ.get("DIALOG_VOICES", "Chintu=Puck,Banker=Kore").split(","))
+        tts_dialog([(s.strip(), t.strip()) for s, t in lines], a[1], voices)
+    else:
+        tts(open(a[0]).read().strip(), a[1], a[2] if len(a) > 2 else "Kore")
