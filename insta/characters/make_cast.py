@@ -22,6 +22,11 @@ SCENES = [
         ("doc_pen", "Save this 🔖", "")]),
 ]
 GAP = 0.8  # pause between scenes
+LIGHT_BG = """const cv=document.getElementById('neo'),cx=cv.getContext('2d');
+const BL=[[180,420,260,'#cfe3ff'],[900,700,300,'#ffe2c7'],[250,1250,280,'#d9f2e6'],[860,1550,260,'#e6dcff'],[540,980,220,'#fff1b8']];
+function neo(t){const g=cx.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#f7f9fd');g.addColorStop(1,'#e8eff8');cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
+ BL.forEach(([x,y,r,c],i)=>{const X=x+Math.sin(t*.5+i)*60,Y=y+Math.cos(t*.4+i*1.7)*50;const rg=cx.createRadialGradient(X,Y,0,X,Y,r);rg.addColorStop(0,c);rg.addColorStop(1,'rgba(255,255,255,0)');cx.fillStyle=rg;cx.fillRect(0,0,1080,1920)});
+ cx.strokeStyle='rgba(18,48,107,.06)';cx.lineWidth=2;for(let k=0;k<6;k++){cx.beginPath();for(let x=0;x<=1080;x+=20){const y=300+k*260+Math.sin(x/160+t*.8+k)*30;x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()}}"""
 
 
 def build(out):
@@ -45,21 +50,21 @@ def build(out):
             if int(s * 30) + k < len(env): env[int(s * 30) + k] = v
 
     css = (ROOT / 'scripts/insta_reel.css').read_text().replace('FONTURL', ib.FONT).replace('ICONURL', ib.ICON)
-    fd = (ROOT / 'insta/assets/fonts').as_uri(); bg = (ROOT / 'scripts/insta_bg_silk.js').read_text()
+    fd = (ROOT / 'insta/assets/fonts').as_uri(); bg = LIGHT_BG
     poses = sorted({s['pose'] for s in segs} | {"vikram_point", "tara_stand", "doc_pen", "rohan_hold"})
     imgs = "".join(f"<img class='pz' id='p_{p}' src='{CAST}/{p}.png'>" for p in poses)
     H = f"""<!doctype html><html><head><meta charset='utf-8'><style>{css}
 @font-face{{font-family:Inter;src:url('{fd}/Inter-ExtraBold.otf');font-weight:800}}
-#bg,.blob{{display:none}}#neo{{position:absolute;inset:0}}
+#bg,.blob{{display:none}}.brand{{box-shadow:0 6px 20px rgba(18,48,107,.18)}}#bar{{background:#d7261e}}#neo{{position:absolute;inset:0}}
 .tagl{{position:absolute;top:150px;left:0;right:0;text-align:center}}.tagl span{{display:inline-block;background:#d7261e;border-radius:30px;padding:8px 26px;font:800 34px Inter;letter-spacing:.08em}}
-.card{{position:absolute;left:80px;right:80px;top:240px;height:330px;background:rgba(10,14,40,.74);border:4px solid rgba(255,255,255,.25);border-radius:40px;text-align:center;padding-top:28px}}
+.card{{position:absolute;left:80px;right:80px;top:240px;height:330px;background:#12306b;border:4px solid #ffd21f;box-shadow:0 18px 40px rgba(18,48,107,.25);border-radius:40px;text-align:center;padding-top:28px}}
 .card .em{{font-size:120px;line-height:1;height:120px}}.card .sh{{font-family:Anton;text-transform:uppercase;line-height:1.05;margin-top:22px;color:#ffd21f}}
 .stage{{position:absolute;left:0;right:0;top:600px;height:720px}}
-.floor{{position:absolute;left:60px;right:60px;top:1250px;height:60px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.35),transparent 70%)}}
+.floor{{position:absolute;left:60px;right:60px;top:1250px;height:60px;border-radius:50%;background:radial-gradient(rgba(18,48,107,.18),transparent 70%)}}
 .pz{{position:absolute;bottom:0;max-height:660px;display:none;transform-origin:50% 100%}}
 .nm{{position:absolute;top:1300px;font:800 36px Inter;padding:6px 22px;border-radius:30px;background:#12306b;border:3px solid #ffd21f}}
-#nL{{left:110px}}#nR{{right:110px}}
-.cap{{position:absolute;left:50px;right:50px;top:1390px;text-align:center;font:800 50px/1.25 Inter;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.9)}}.cap b{{color:#ffd21f}}.who{{color:#ffd21f}}
+#nL{{left:110px;color:#fff}}#nR{{color:#fff}}#nR{{right:110px}}
+.cap{{position:absolute;left:50px;right:50px;top:1390px;text-align:center;font:800 50px/1.25 Inter;color:#12306b;text-shadow:none}}.cap b{{color:#d7261e}}.who{{color:#d7261e}}
 #ttl{{position:absolute;inset:0;z-index:20;white-space:nowrap;display:flex;align-items:center;justify-content:center;font:64px Anton;color:#fff;letter-spacing:.04em;background:rgba(8,12,36,.0);opacity:0}}
 #ttl span{{background:#d7261e;padding:18px 40px;border-radius:24px}}
 </style></head><body><canvas id='neo' width='1080' height='1920'></canvas><div id='bg'></div><div id='bar' style='animation-duration:{total:.2f}s'></div>
@@ -85,7 +90,7 @@ window.setT=t=>{{neo(t);document.getAnimations().forEach(a=>{{a.pause();a.curren
    const slide=Math.max(0,1-inS/0.5);const off=(side=='L'?-1:1)*700*slide*slide;
    const sc=talk?1.04+e*0.03:0.9, bob=Math.sin(t*3+(side=='L'?0:1.6))*5-(talk?e*10:0);
    el.style.left=x+'px';el.style.transform=`translate(${{off}}px,${{bob}}px) scale(${{sc}})`;
-   el.style.filter=talk?'drop-shadow(0 0 22px rgba(255,210,31,.55))':'brightness(.7)';el.style.zIndex=talk?2:1;
+   el.style.filter=talk?'drop-shadow(0 10px 24px rgba(18,48,107,.35))':'opacity(.6) saturate(.7)';el.style.zIndex=talk?2:1;
    $('n'+side).textContent=nm(who);$('n'+side).style.opacity=talk?1:.55;}});
  const pop=Math.min(1,since/0.25);$('card').style.transform=`scale(${{0.85+0.15*pop}})`;$('card').style.opacity=pop;
  $('em').textContent=s.em;$('sh').textContent=s.card;$('sh').style.fontSize=(s.card.length<=12?100:s.card.length<=18?80:64)+'px';
