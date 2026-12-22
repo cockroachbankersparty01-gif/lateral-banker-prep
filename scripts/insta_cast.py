@@ -17,12 +17,13 @@ VOICES = {"Vikram": "Puck", "Tara": "Kore", "Doc": "Charon", "Rohan": "Fenrir", 
 NAMES = {"Doc": "Sir Doc"}
 GAP = 0.8
 FIX = [("U C P six hundred", "UCP 600"), ("U R C five twenty two", "URC 522"), ("U R D G seven five eight", "URDG 758"),
-       ("I S P ninety eight", "ISP98"), ("I C C", "ICC"), ("L C", "LC"), ("D P", "D/P"), ("D A", "D/A"),
+       ("I S P ninety eight", "ISP98"), ("I C C", "ICC"), ("U R D G", "URDG"), ("U R C", "URC"), ("U C P", "UCP"), ("I S P", "ISP"), ("L C", "LC"), ("D P", "D/P"), ("D A", "D/A"),
        ("F O B", "FOB"), ("C I F", "CIF"), ("C I P", "CIP"), ("E X W", "EXW"), ("D D P", "DDP"),
        ("twenty twenty", "2020"), ("July twenty ten", "July 2010"), ("publication five ninety", "Publication 590"),
        ("eleven rules", "11 rules"), ("about ten thousand dollars", "about USD 10,000"), ("eleven thousand dollars", "USD 11,000"),
        ("one hundred and ten percent", "110%"), ("ten percent", "10%"), ("five percent", "5%"),
-       ("Five business days", "5 business days"), ("three business days", "3 business days"), ("seven business days", "7 business days"),
+       ("Five business days", "5 business days"), ("three business days", "3 business days"), ("seven business days", "7 business days"), ("Seven business days", "7 business days"),
+       ("five business days", "5 business days"), ("three se seven", "3 se 7"),
        ("two year", "2-year"), ("fifty lakh rupees", "₹50 lakh"), ("twenty-one", "21"), ("back to back", "back-to-back")]
 LIGHT_BG = """const cv=document.getElementById('neo'),cx=cv.getContext('2d');
 const BL=[[180,420,260,'#cfe3ff'],[900,700,300,'#ffe2c7'],[250,1250,280,'#d9f2e6'],[860,1550,260,'#e6dcff'],[540,980,220,'#fff1b8']];
@@ -46,7 +47,8 @@ def voice(ep):
     for sc, w in zip(ep['scenes'], wavs_for(ep)):
         if w.exists():
             continue
-        T.tts_dialog([(l['sp'], l['say']) for l in sc['lines']], str(w), {n: VOICES[n] for n in (sc['left'], sc['right'])})
+        T.tts_dialog([(l['sp'], l['say']) for l in sc['lines']], str(w), {n: VOICES[n] for n in (sc['left'], sc['right'])},
+                     ", spoken in natural Hinglish (everyday Hindi mixed with English banking terms) with a friendly Indian accent" if ep.get('lang') == 'hinglish' else "")
     return all(w.exists() for w in wavs_for(ep))
 
 

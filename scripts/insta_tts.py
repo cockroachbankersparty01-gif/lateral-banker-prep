@@ -41,10 +41,10 @@ def tts(text, out, voice="Kore", style=None):
     raise SystemExit("TTS failed: " + last)
 
 
-def tts_dialog(lines, out, voices):
+def tts_dialog(lines, out, voices, how=""):
     """Two-speaker dialogue in one call. lines = [(speaker, text)], voices = {speaker: voice name}."""
     names = " and ".join(voices)
-    text = f"TTS the following conversation between {names}:\n" + "\n".join(f"{s}: {t}" for s, t in lines)
+    text = f"TTS the following conversation between {names}{how}:\n" + "\n".join(f"{s}: {t}" for s, t in lines)
     cfg = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
         {"speaker": s, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for s, v in voices.items()]}}
     last = ""
