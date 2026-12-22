@@ -1,0 +1,29 @@
+name: Cast voices
+# Makes the two-voice dialogue audio for the next "Trade Finance" cast Reel a day ahead (Gemini free TTS quota).
+on:
+  schedule:
+    - cron: "10 9 * * 2,5"    # Tue & Fri 14:40 IST
+    - cron: "40 11 * * 2,3,5,6"  # retry; also Wed & Sat before the 8 PM post
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cast-voice
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests numpy playwright
+      - name: Make voices
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/insta_cast.py voice || true
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add insta/tts/cast 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Cast voices"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

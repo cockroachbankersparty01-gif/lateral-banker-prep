@@ -1,27 +1,29 @@
-"""Two-scene dialogue Reel with the illustrated cast (Vikram, Tara, Sir Doc, Rohan)."""
-import sys, asyncio, subprocess, json, datetime as dt
+"""Trade-finance dialogue Reels with the illustrated cast (Vikram, Tara, Sir Doc, Rohan, Meera).
+
+  python scripts/insta_cast.py voice    make the dialogue voices for the next episode (if missing)
+  python scripts/insta_cast.py render   build the next episode's Reel and write insta/plan.json
+Episodes: insta/cast/episodes.json (pre-written and fact-checked). Voices: insta/tts/cast/<id>-<scene>.wav
+"""
+import sys, os, re, asyncio, subprocess, json, datetime as dt
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-import insta_lesson as L, insta_bold as ib
+import insta_post as ip, insta_lesson as L, insta_bold as ib, insta_tts as T  # noqa: E402
 
+EPS = ROOT / 'insta/cast/episodes.json'
+VDIR = ROOT / 'insta/tts/cast'
 CAST = (ROOT / 'insta/characters/cast').as_uri()
-FIX = [("U C P six hundred", "UCP 600"), ("I C C's", "ICC's"), ("fifty lakh rupees", "₹50 lakh"),
-       ("Thirty-nine", "39"), ("twenty-one", "21"), ("five banking", "5 banking")]
+VOICES = {"Vikram": "Puck", "Tara": "Kore", "Doc": "Charon", "Rohan": "Fenrir", "Meera": "Leda"}
 NAMES = {"Doc": "Sir Doc"}
-
-# scene: (dialog file, left speaker, right speaker, title, [(pose, card text, emoji) per line])
-SCENES = [
-    ("ucp-a", "Vikram", "Tara", "PART 1 · THE EXPORTER", [
-        ("vikram_point", "Will I get paid?", "🚢"), ("tara_present", "Letter of Credit", "📜"),
-        ("vikram_thumbs", "UCP 600?", "❓"), ("tara_stand", "39 articles · Irrevocable", "🔒"),
-        ("vikram_point", "Check my rice?", "🍚"), ("tara_present", "Documents, not goods · 21 days", "📄")]),
-    ("ucp-b", "Doc", "Rohan", "PART 2 · THE EXAMINER", [
-        ("doc_pen", "5 banking days", "⏱️"), ("rohan_point", "Basmati vs Sona Masoori", "🔍"),
-        ("doc_check", "Discrepancy! One notice", "❌"), ("rohan_hold", "Complying presentation", "✅"),
-        ("doc_pen", "Save this 🔖", "")]),
-]
-GAP = 0.8  # pause between scenes
+GAP = 0.8
+FIX = [("U C P six hundred", "UCP 600"), ("U R C five twenty two", "URC 522"), ("U R D G seven five eight", "URDG 758"),
+       ("I S P ninety eight", "ISP98"), ("I C C", "ICC"), ("L C", "LC"), ("D P", "D/P"), ("D A", "D/A"),
+       ("F O B", "FOB"), ("C I F", "CIF"), ("C I P", "CIP"), ("E X W", "EXW"), ("D D P", "DDP"),
+       ("twenty twenty", "2020"), ("July twenty ten", "July 2010"), ("publication five ninety", "Publication 590"),
+       ("eleven rules", "11 rules"), ("about ten thousand dollars", "about USD 10,000"), ("eleven thousand dollars", "USD 11,000"),
+       ("one hundred and ten percent", "110%"), ("ten percent", "10%"), ("five percent", "5%"),
+       ("Five business days", "5 business days"), ("three business days", "3 business days"), ("seven business days", "7 business days"),
+       ("two year", "2-year"), ("fifty lakh rupees", "₹50 lakh"), ("twenty-one", "21"), ("back to back", "back-to-back")]
 LIGHT_BG = """const cv=document.getElementById('neo'),cx=cv.getContext('2d');
 const BL=[[180,420,260,'#cfe3ff'],[900,700,300,'#ffe2c7'],[250,1250,280,'#d9f2e6'],[860,1550,260,'#e6dcff'],[540,980,220,'#fff1b8']];
 function neo(t){const g=cx.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#f7f9fd');g.addColorStop(1,'#e8eff8');cx.fillStyle=g;cx.fillRect(0,0,1080,1920);
@@ -29,26 +31,43 @@ function neo(t){const g=cx.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#f
  cx.strokeStyle='rgba(18,48,107,.06)';cx.lineWidth=2;for(let k=0;k<6;k++){cx.beginPath();for(let x=0;x<=1080;x+=20){const y=300+k*260+Math.sin(x/160+t*.8+k)*30;x?cx.lineTo(x,y):cx.moveTo(x,y)}cx.stroke()}}"""
 
 
-def build(out):
+def show(t):
+    for a, b in FIX:
+        t = re.sub(r"\b" + re.escape(a) + r"\b", b, t)
+    return t
+
+
+def wavs_for(ep):
+    return [VDIR / f"{ep['id']}-{k}.wav" for k in range(len(ep['scenes']))]
+
+
+def voice(ep):
+    VDIR.mkdir(parents=True, exist_ok=True)
+    for sc, w in zip(ep['scenes'], wavs_for(ep)):
+        if w.exists():
+            continue
+        T.tts_dialog([(l['sp'], l['say']) for l in sc['lines']], str(w), {n: VOICES[n] for n in (sc['left'], sc['right'])})
+    return all(w.exists() for w in wavs_for(ep))
+
+
+def build(ep, out):
+    keys = ep.get('keys', []) + ["Lateral Banker Prep"]
+    KRE = "(" + "|".join(re.escape(k) for k in keys) + ")"
     wavs, segs, t0 = [], [], 0.0
-    for name, left, right, title, plan in SCENES:
-        txt = (ROOT / f'insta/tts/{name}.dialog.txt').read_text().splitlines()
-        lines = [tuple(s.strip() for s in x.split(":", 1)) for x in txt if ":" in x]
-        wav = ROOT / f'insta/tts/{name}.dialog-Duo.wav'
+    for sc, wav in zip(ep['scenes'], wavs_for(ep)):
+        lines = sc['lines']
         dur, gl, env = L.gaps(wav)
-        B = L.timing([{"say": t} for _, t in lines], dur, gl)
-        for i, ((sp, say), (pose, card, em)) in enumerate(zip(lines, plan)):
-            for a, b in FIX: say = say.replace(a, b)
-            segs.append(dict(a=t0 + B[i], b=t0 + (B[i + 1] if i < len(lines) - 1 else dur + GAP),
-                             sp=sp, left=left, right=right, side='L' if sp == left else 'R',
-                             say=say, pose=pose, card=card, em=em, title=title))
+        B = L.timing([{"say": l['say']} for l in lines], dur, gl)
+        for i, l in enumerate(lines):
+            segs.append(dict(a=t0 + B[i], b=t0 + (B[i + 1] if i < len(lines) - 1 else dur + GAP), sp=l['sp'],
+                             left=sc['left'], right=sc['right'], say=show(l['say']), pose=l['pose'], card=l['card'],
+                             em=l['em'], title=sc['title']))
         wavs.append((wav, env, t0, dur)); t0 += dur + GAP
     total = t0 - GAP
     env = [0.0] * int(total * 30 + 2)
     for _, e, s, _d in wavs:
         for k, v in enumerate(e):
             if int(s * 30) + k < len(env): env[int(s * 30) + k] = v
-
     css = (ROOT / 'scripts/insta_reel.css').read_text().replace('FONTURL', ib.FONT).replace('ICONURL', ib.ICON)
     fd = (ROOT / 'insta/assets/fonts').as_uri(); bg = LIGHT_BG
     poses = sorted({s['pose'] for s in segs} | {"vikram_point", "tara_stand", "doc_pen", "rohan_hold"})
@@ -68,12 +87,12 @@ def build(out):
 #ttl{{position:absolute;inset:0;z-index:20;white-space:nowrap;display:flex;align-items:center;justify-content:center;font:64px Anton;color:#fff;letter-spacing:.04em;background:rgba(8,12,36,.0);opacity:0}}
 #ttl span{{background:#d7261e;padding:18px 40px;border-radius:24px}}
 </style></head><body><canvas id='neo' width='1080' height='1920'></canvas><div id='bg'></div><div id='bar' style='animation-duration:{total:.2f}s'></div>
-<div class='brand'>LATERAL BANKER <b>PREP</b></div><div class='tagl'><span>🚢 TRADE FINANCE · UCP 600</span></div>
+<div class='brand'>LATERAL BANKER <b>PREP</b></div><div class='tagl'><span>🚢 {ep['tag']}</span></div>
 <div class='card' id='card'><div class='em' id='em'></div><div class='sh' id='sh'></div></div>
 <div class='floor'></div><div class='stage'>{imgs}</div>
 <div class='nm' id='nL'></div><div class='nm' id='nR'></div><div class='cap' id='cap'></div><div id='ttl'><span id='tt'></span></div>
 <script>{bg}</script><script>const ENV={json.dumps([round(x,3) for x in env])},S={json.dumps(segs)},N={json.dumps(NAMES)};
-const K=/(UCP 600|letter of credit|irrevocable|documents, not goods|21 days|5 banking days|discrepancy|complying presentation|get paid|Lateral Banker Prep)/gi;
+const K=new RegExp({json.dumps(KRE)},'gi');
 const $=id=>document.getElementById(id);const nm=x=>N[x]||x;
 function poseOf(who,k){{for(let j=k;j>=0;j--)if(S[j].sp==who&&S[j].left==S[k].left)return S[j].pose;
  for(let j=k;j<S.length;j++)if(S[j].sp==who)return S[j].pose;return null}}
@@ -100,20 +119,66 @@ window.setT=t=>{{neo(t);document.getAnimations().forEach(a=>{{a.pause();a.curren
     fr = Path('/tmp/castfr'); fr.mkdir(exist_ok=True)
     for p in fr.glob('*.jpg'): p.unlink()
     asyncio.run(ib.shoot_reel(H, str(fr), secs=round(total, 2)))
-    # audio: scene A, gap, scene B
-    a = subprocess.run
-    parts = []
-    for i, (w, _, s, d) in enumerate(wavs):
-        parts += ["-i", str(w)]
-    fc = (f"[1:a]aresample=44100,apad=pad_dur={GAP}[a0];[2:a]aresample=44100[a1];[a0][a1]concat=n=2:v=0:a=1[v];"
-          "[3:a]aresample=44100,volume=0.10[m];[v][m]amix=inputs=2:duration=first:dropout_transition=0,aformat=channel_layouts=stereo[a]")
-    a(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", f"{fr}/%04d.jpg", *parts, "-stream_loop", "-1", "-i", str(ROOT / "insta/assets/beat1.m4a"),
-       "-filter_complex", fc,
-       "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
-       "-t", f"{total:.2f}", "-movflags", "+faststart", str(out)], check=True)
-    ib.add_outro(Path(out), dt.date.today())
-    print('ok', round(total, 1), [round(s['a'], 1) for s in segs])
+    ins, chain = [], ""
+    for k, (w, _, _s, _d) in enumerate(wavs):
+        ins += ["-i", str(w)]
+        chain += f"[{k+1}:a]aresample=44100" + (f",apad=pad_dur={GAP}" if k < len(wavs) - 1 else "") + f"[s{k}];"
+    n = len(wavs)
+    fc = chain + "".join(f"[s{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[v];[{n+1}:a]aresample=44100,volume=0.10[m];" \
+         "[v][m]amix=inputs=2:duration=first:dropout_transition=0,aformat=channel_layouts=stereo[a]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", "30", "-i", f"{fr}/%04d.jpg", *ins, "-stream_loop", "-1",
+                    "-i", str(ROOT / "insta/assets/beat1.m4a"), "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                    "-t", f"{total:.2f}", "-movflags", "+faststart", str(out)], check=True)
+    ib.add_outro(Path(out), ip.today())
+    return total
 
 
-if __name__ == '__main__':
-    build(sys.argv[1] if len(sys.argv) > 1 else '/tmp/ucp600-cast.mp4')
+def next_ep(st):
+    eps = json.loads(EPS.read_text())
+    k = st.get("cast_next", 0)
+    return (k, eps[k]) if k < len(eps) else (k, None)
+
+
+def cta():
+    c = ip.cfg()
+    if c.get("app_live"):
+        return "Practise more on the Lateral Banker Prep app (link in bio) 📲"
+    try:
+        return "App launches on Play Store " + dt.date.fromisoformat(c.get("launch_date", "")).strftime("%-d %b %Y") + " 🚀"
+    except ValueError:
+        return "Follow for daily bank exam prep 🚀"
+
+
+def render():
+    st = ip.load(ip.STATE, {})
+    k, ep = next_ep(st)
+    if not ep:
+        print("No cast episode left."); return
+    if not voice(ep):
+        print("Voices missing; skipping."); return
+    day = ip.today()
+    out = ROOT / f"insta/out/{day.isoformat()}-cast-{ep['id']}.mp4"
+    out.parent.mkdir(exist_ok=True)
+    build(ep, out)
+    st["cast_next"] = k + 1
+    cap = (ep['caption'] + "\n\n🔖 Save it for your trade finance / JAIIB / lateral exam and share with a banker friend.\n"
+           f"Follow @lateral_banker_prep for daily bank exam prep. {cta()}\n\nVoices made with AI.\n\n" + ep['tags'])
+    ip.PLAN.write_text(json.dumps({"slot": "cast", "date": day.isoformat(), "caption": cap[:2150],
+                                   "files": [str(out.relative_to(ROOT))], "meta": {"ep": ep['id']}, "state": st},
+                                  ensure_ascii=False, indent=1))
+    print(cap)
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:2]
+    if a == ["voice"]:
+        st = ip.load(ip.STATE, {})
+        k, ep = next_ep(st)
+        print("voice", ep and ep['id'], ep and voice(ep))
+    elif a == ["render"]:
+        render()
+    elif a == ["build"]:   # local test: build <id> <out>
+        ep = next(e for e in json.loads(EPS.read_text()) if e['id'] == sys.argv[2]); print(build(ep, sys.argv[3]))
+    else:
+        sys.exit(__doc__)

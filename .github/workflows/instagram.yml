@@ -55,7 +55,7 @@ jobs:
         run: |
           pip install -q playwright requests numpy
           sudo apt-get install -y -q fonts-noto-core fonts-noto-color-emoji >/dev/null 2>&1 || true
-          if { [ "${{ steps.slot.outputs.slot }}" = reel ] || [ "${{ steps.slot.outputs.slot }}" = quiz ] || [ "${{ steps.slot.outputs.slot }}" = answer ] || [ "${{ steps.slot.outputs.slot }}" = countdown ] || [ "${{ steps.slot.outputs.slot }}" = lastdate ]; } && ! command -v ffmpeg >/dev/null; then sudo apt-get install -y -q ffmpeg >/dev/null; fi
+          if { [ "${{ steps.slot.outputs.slot }}" = reel ] || [ "${{ steps.slot.outputs.slot }}" = quiz ] || [ "${{ steps.slot.outputs.slot }}" = answer ] || [ "${{ steps.slot.outputs.slot }}" = countdown ] || [ "${{ steps.slot.outputs.slot }}" = lastdate ] || [ "${{ steps.slot.outputs.slot }}" = cast ]; } && ! command -v ffmpeg >/dev/null; then sudo apt-get install -y -q ffmpeg >/dev/null; fi
       - name: Make the image or Reel
         id: render
         if: steps.slot.outputs.slot != 'none'
@@ -67,6 +67,8 @@ jobs:
             python scripts/insta_engage.py render
           elif [ "$s" = manual ]; then
             python scripts/insta_post.py manual
+          elif [ "$s" = cast ]; then
+            python scripts/insta_cast.py render
           elif [ "$s" = lastdate ]; then
             python scripts/insta_lesson.py render
           elif [ "$s" = answer ] || [ "$s" = countdown ]; then
@@ -85,7 +87,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A insta/out insta/manual
+          git add -A insta/out insta/manual insta/tts/cast
           git commit -q -m "Instagram image ${{ steps.slot.outputs.slot }} $(date -u +%F)" || true
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

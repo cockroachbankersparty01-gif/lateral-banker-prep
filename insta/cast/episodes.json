@@ -1,0 +1,729 @@
+[
+ {
+  "id": "urc522",
+  "tag": "TRADE FINANCE · URC 522",
+  "keys": [
+   "URC 522",
+   "D/P",
+   "D/A",
+   "no bank promises payment",
+   "appear as listed",
+   "without delay",
+   "protest"
+  ],
+  "scenes": [
+   {
+    "left": "Vikram",
+    "right": "Tara",
+    "title": "PART 1 · NO LC?",
+    "lines": [
+     {
+      "sp": "Vikram",
+      "say": "Tara, my new buyer in Germany refuses to open a letter of credit. Now what?",
+      "card": "No LC?",
+      "em": "🤷",
+      "pose": "vikram_point"
+     },
+     {
+      "sp": "Tara",
+      "say": "Then use a documentary collection under U R C five twenty two. Your bank sends the documents, but no bank promises payment.",
+      "card": "URC 522",
+      "em": "📨",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Vikram",
+      "say": "So how does my buyer get the goods?",
+      "card": "Release how?",
+      "em": "❓",
+      "pose": "vikram_thumbs"
+     },
+     {
+      "sp": "Tara",
+      "say": "With D P, documents against payment, he pays first. With D A, documents against acceptance, he just signs the bill of exchange.",
+      "card": "D/P vs D/A",
+      "em": "✍️",
+      "pose": "tara_stand"
+     },
+     {
+      "sp": "Vikram",
+      "say": "D A sounds risky for me!",
+      "card": "D/A = more risk",
+      "em": "⚠️",
+      "pose": "vikram_point"
+     },
+     {
+      "sp": "Tara",
+      "say": "Exactly. Under D A you are giving him credit. Collections are cheaper than an L C, but riskier.",
+      "card": "Cheaper, riskier",
+      "em": "⚖️",
+      "pose": "tara_present"
+     }
+    ]
+   },
+   {
+    "left": "Doc",
+    "right": "Rohan",
+    "title": "PART 2 · THE BANK'S JOB",
+    "lines": [
+     {
+      "sp": "Doc",
+      "say": "Rohan, a collection has arrived. What must we check?",
+      "card": "What to check?",
+      "em": "🔍",
+      "pose": "doc_pen"
+     },
+     {
+      "sp": "Rohan",
+      "say": "Every document in detail, sir? Like an L C?",
+      "card": "Examine all?",
+      "em": "🤔",
+      "pose": "rohan_hold"
+     },
+     {
+      "sp": "Doc",
+      "say": "No. Under U R C, we only check that the documents received appear as listed in the collection instruction.",
+      "card": "Appear as listed",
+      "em": "📋",
+      "pose": "doc_check"
+     },
+     {
+      "sp": "Rohan",
+      "say": "And if the buyer refuses to pay?",
+      "card": "Dishonour?",
+      "em": "❌",
+      "pose": "rohan_point"
+     },
+     {
+      "sp": "Doc",
+      "say": "We inform the remitting bank without delay, and protest only if the instruction says so. Save this, and follow Lateral Banker Prep.",
+      "card": "Inform · Protest only if told",
+      "em": "📣",
+      "pose": "doc_pen"
+     }
+    ]
+   }
+  ],
+  "caption": "No letter of credit? Then it's a documentary collection 📨\n\n📜 URC 522: ICC rules for collections\n💵 D/P: documents released against payment\n✍️ D/A: documents released against acceptance of the bill\n⚠️ No bank promises payment, so cheaper but riskier than an LC\n📋 Banks only check documents appear as listed in the collection instruction\n📣 Non-payment: inform without delay; protest only if instructed\n\nQuiz: Which is riskier for the exporter, D/P or D/A? Comment 👇",
+  "tags": "#URC522 #DocumentaryCollection #TradeFinance #BankingExam #JAIIB #CAIIB #LateralEntry #ForexBanking"
+ },
+ {
+  "id": "incoterms",
+  "tag": "TRADE FINANCE · INCOTERMS",
+  "keys": [
+   "Incoterms 2020",
+   "11 rules",
+   "FOB",
+   "CIF",
+   "on board",
+   "EXW",
+   "DDP"
+  ],
+  "scenes": [
+   {
+    "left": "Meera",
+    "right": "Doc",
+    "title": "PART 1 · FOB OR CIF?",
+    "lines": [
+     {
+      "sp": "Meera",
+      "say": "Sir, Incoterms are in the exam again. I always mix up F O B and C I F!",
+      "card": "FOB vs CIF?",
+      "em": "😩",
+      "pose": "meera_rush"
+     },
+     {
+      "sp": "Doc",
+      "say": "Relax, Meera. Incoterms twenty twenty has eleven rules, published by the I C C.",
+      "card": "11 rules · ICC",
+      "em": "📘",
+      "pose": "doc_pen"
+     },
+     {
+      "sp": "Meera",
+      "say": "Under F O B, when does the risk pass to the buyer?",
+      "card": "FOB risk?",
+      "em": "🚢",
+      "pose": "meera_stand"
+     },
+     {
+      "sp": "Doc",
+      "say": "When the goods are on board the vessel at the port of shipment. The buyer pays the main freight.",
+      "card": "On board",
+      "em": "⚓",
+      "pose": "doc_check"
+     },
+     {
+      "sp": "Meera",
+      "say": "And under C I F?",
+      "card": "CIF?",
+      "em": "🤔",
+      "pose": "meera_stand"
+     },
+     {
+      "sp": "Doc",
+      "say": "The seller pays cost, insurance and freight to the destination port, but the risk still passes on board at the port of shipment.",
+      "card": "Pays more, same risk point",
+      "em": "🛡️",
+      "pose": "doc_pen"
+     }
+    ]
+   },
+   {
+    "left": "Vikram",
+    "right": "Tara",
+    "title": "PART 2 · EASIEST & HARDEST",
+    "lines": [
+     {
+      "sp": "Vikram",
+      "say": "Tara, which term is easiest for me as a seller?",
+      "card": "Easiest for seller?",
+      "em": "😄",
+      "pose": "vikram_point"
+     },
+     {
+      "sp": "Tara",
+      "say": "E X W, ex works. The buyer collects the goods from your factory. Minimum duty for you.",
+      "card": "EXW",
+      "em": "🏭",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Vikram",
+      "say": "And the hardest?",
+      "card": "Hardest?",
+      "em": "😬",
+      "pose": "vikram_thumbs"
+     },
+     {
+      "sp": "Tara",
+      "say": "D D P, delivered duty paid. You even clear import customs and pay the duties. Save this, and follow Lateral Banker Prep.",
+      "card": "DDP",
+      "em": "📦",
+      "pose": "tara_stand"
+     }
+    ]
+   }
+  ],
+  "caption": "FOB or CIF? Never mix them up again 🚢\n\n📘 Incoterms 2020: 11 rules by the ICC\n⚓ FOB: risk passes when goods are on board at the port of shipment\n🛡️ CIF: seller pays cost, insurance & freight to destination, but risk still passes on board at shipment\n🏭 EXW: minimum obligation for the seller\n📦 DDP: maximum obligation, seller even pays import duties\n\nQuiz: Under CIF, who bears the risk once goods are on board? Comment 👇",
+  "tags": "#Incoterms #Incoterms2020 #FOB #CIF #TradeFinance #BankingExam #JAIIB #LateralEntry"
+ },
+ {
+  "id": "urdg758",
+  "tag": "TRADE FINANCE · URDG 758",
+  "keys": [
+   "URDG 758",
+   "July 2010",
+   "independent",
+   "statement",
+   "breach",
+   "5 business days",
+   "demand guarantee"
+  ],
+  "scenes": [
+   {
+    "left": "Vikram",
+    "right": "Tara",
+    "title": "PART 1 · THE GUARANTEE",
+    "lines": [
+     {
+      "sp": "Vikram",
+      "say": "Tara, my buyer wants a performance guarantee before giving me the contract.",
+      "card": "Performance guarantee",
+      "em": "🤝",
+      "pose": "vikram_point"
+     },
+     {
+      "sp": "Tara",
+      "say": "Your bank can issue a demand guarantee under U R D G seven five eight, the I C C rules in force since July twenty ten.",
+      "card": "URDG 758",
+      "em": "📜",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Vikram",
+      "say": "If the buyer claims, will the bank first check whether I really failed?",
+      "card": "Check the dispute?",
+      "em": "🤔",
+      "pose": "vikram_thumbs"
+     },
+     {
+      "sp": "Tara",
+      "say": "No. A demand guarantee is independent of your contract. The bank looks only at the demand and the documents.",
+      "card": "Independent",
+      "em": "🔗",
+      "pose": "tara_stand"
+     }
+    ]
+   },
+   {
+    "left": "Doc",
+    "right": "Rohan",
+    "title": "PART 2 · THE DEMAND",
+    "lines": [
+     {
+      "sp": "Rohan",
+      "say": "Sir, the beneficiary has sent a demand. What must it contain?",
+      "card": "Valid demand?",
+      "em": "📨",
+      "pose": "rohan_hold"
+     },
+     {
+      "sp": "Doc",
+      "say": "Under U R D G, it must come with a statement saying in what respect the applicant is in breach, unless the guarantee excludes this.",
+      "card": "Statement of breach",
+      "em": "✍️",
+      "pose": "doc_check"
+     },
+     {
+      "sp": "Rohan",
+      "say": "How long do we get to examine it?",
+      "card": "Time to examine?",
+      "em": "⏱️",
+      "pose": "rohan_point"
+     },
+     {
+      "sp": "Doc",
+      "say": "Five business days after the day of presentation. Save this, and follow Lateral Banker Prep.",
+      "card": "5 business days",
+      "em": "✅",
+      "pose": "doc_pen"
+     }
+    ]
+   }
+  ],
+  "caption": "Bank guarantees, the exam way 🤝\n\n📜 URDG 758: ICC rules for demand guarantees, in force from 1 July 2010\n🔗 A demand guarantee is independent of the underlying contract\n✍️ A demand needs a statement of the applicant's breach (unless excluded)\n⏱️ Examination: 5 business days after the day of presentation\n\nQuiz: Does the bank check whether the applicant really breached the contract? Comment 👇",
+  "tags": "#BankGuarantee #URDG758 #TradeFinance #BankingExam #JAIIB #CAIIB #LateralEntry #CreditOfficer"
+ },
+ {
+  "id": "isp98",
+  "tag": "TRADE FINANCE · ISP98",
+  "keys": [
+   "standby",
+   "ISP98",
+   "Publication 590",
+   "UCP 600",
+   "3 business days",
+   "7 business days",
+   "reasonable"
+  ],
+  "scenes": [
+   {
+    "left": "Meera",
+    "right": "Tara",
+    "title": "PART 1 · WHAT IS A STANDBY?",
+    "lines": [
+     {
+      "sp": "Meera",
+      "say": "Tara, what is a standby letter of credit? It sounds like a normal L C.",
+      "card": "Standby LC?",
+      "em": "🤔",
+      "pose": "meera_stand"
+     },
+     {
+      "sp": "Tara",
+      "say": "A normal L C pays when the seller performs. A standby pays when the applicant fails. It is a backup.",
+      "card": "Pays on failure",
+      "em": "🛟",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Meera",
+      "say": "Which rules apply to it?",
+      "card": "Which rules?",
+      "em": "📚",
+      "pose": "meera_rush"
+     },
+     {
+      "sp": "Tara",
+      "say": "Usually I S P ninety eight, the International Standby Practices, I C C publication five ninety. U C P six hundred can also apply.",
+      "card": "ISP98",
+      "em": "📘",
+      "pose": "tara_stand"
+     }
+    ]
+   },
+   {
+    "left": "Doc",
+    "right": "Rohan",
+    "title": "PART 2 · DISHONOUR",
+    "lines": [
+     {
+      "sp": "Rohan",
+      "say": "Sir, under I S P ninety eight, how fast must we give notice of dishonour?",
+      "card": "Notice of dishonour",
+      "em": "⏳",
+      "pose": "rohan_point"
+     },
+     {
+      "sp": "Doc",
+      "say": "Within three business days is deemed not unreasonable. More than seven business days is deemed unreasonable.",
+      "card": "3 OK · 7+ too late",
+      "em": "📅",
+      "pose": "doc_check"
+     },
+     {
+      "sp": "Rohan",
+      "say": "And between three and seven?",
+      "card": "3 to 7?",
+      "em": "🤷",
+      "pose": "rohan_hold"
+     },
+     {
+      "sp": "Doc",
+      "say": "Then it must be reasonable in the circumstances. Save this, and follow Lateral Banker Prep.",
+      "card": "Reasonable time",
+      "em": "✅",
+      "pose": "doc_pen"
+     }
+    ]
+   }
+  ],
+  "caption": "Standby LC in under a minute 🛟\n\n🛟 A standby LC pays when the applicant FAILS (a backup)\n📘 Rules: ISP98 (ICC Publication 590); UCP 600 can also apply\n📅 Notice of dishonour: within 3 business days is not unreasonable; beyond 7 business days is unreasonable\n\nQuiz: A normal LC pays on performance. A standby pays on…? Comment 👇",
+  "tags": "#StandbyLC #ISP98 #SBLC #TradeFinance #BankingExam #JAIIB #CAIIB #LateralEntry"
+ },
+ {
+  "id": "forfaiting",
+  "tag": "TRADE FINANCE · FORFAITING",
+  "keys": [
+   "forfaiting",
+   "without recourse",
+   "avalised",
+   "factoring",
+   "short-term",
+   "medium term"
+  ],
+  "scenes": [
+   {
+    "left": "Vikram",
+    "right": "Tara",
+    "title": "PART 1 · MONEY NOW",
+    "lines": [
+     {
+      "sp": "Vikram",
+      "say": "Tara, I sold machines abroad on two year credit. Can I get my money now?",
+      "card": "2-year credit",
+      "em": "⏳",
+      "pose": "vikram_point"
+     },
+     {
+      "sp": "Tara",
+      "say": "Yes, through forfaiting. A forfaiter buys your bills or promissory notes at a discount, without recourse to you.",
+      "card": "Forfaiting",
+      "em": "💰",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Vikram",
+      "say": "Without recourse? So if the buyer never pays?",
+      "card": "Buyer defaults?",
+      "em": "😟",
+      "pose": "vikram_thumbs"
+     },
+     {
+      "sp": "Tara",
+      "say": "That's the forfaiter's loss, not yours. The bills are usually guaranteed or avalised by the buyer's bank.",
+      "card": "Not your risk",
+      "em": "🛡️",
+      "pose": "tara_stand"
+     }
+    ]
+   },
+   {
+    "left": "Meera",
+    "right": "Doc",
+    "title": "PART 2 · VS FACTORING",
+    "lines": [
+     {
+      "sp": "Meera",
+      "say": "Sir, then what is the difference between forfaiting and factoring?",
+      "card": "Forfaiting vs factoring",
+      "em": "🤯",
+      "pose": "meera_rush"
+     },
+     {
+      "sp": "Doc",
+      "say": "Factoring is for short-term receivables, with or without recourse, and works for domestic sales too.",
+      "card": "Factoring: short-term",
+      "em": "📆",
+      "pose": "doc_pen"
+     },
+     {
+      "sp": "Meera",
+      "say": "And forfaiting?",
+      "card": "Forfaiting?",
+      "em": "🤔",
+      "pose": "meera_stand"
+     },
+     {
+      "sp": "Doc",
+      "say": "Medium term, mainly for exports, and always without recourse. Save this, and follow Lateral Banker Prep.",
+      "card": "Medium-term · no recourse",
+      "em": "✅",
+      "pose": "doc_check"
+     }
+    ]
+   }
+  ],
+  "caption": "Forfaiting vs factoring 💰\n\n💰 Forfaiting: forfaiter buys export bills/notes at a discount, WITHOUT recourse\n🛡️ Usually guaranteed or avalised by the importer's bank\n📆 Factoring: short-term receivables, with or without recourse, domestic or export\n⏳ Forfaiting: medium-term, mainly exports, always without recourse\n\nQuiz: Which one is always without recourse? Comment 👇",
+  "tags": "#Forfaiting #Factoring #ExportFinance #TradeFinance #BankingExam #JAIIB #CAIIB #LateralEntry"
+ },
+ {
+  "id": "ucpnumbers",
+  "tag": "TRADE FINANCE · UCP 600 NUMBERS",
+  "keys": [
+   "10%",
+   "5%",
+   "110%",
+   "CIF or CIP",
+   "partial shipments",
+   "allowed",
+   "USD 11,000"
+  ],
+  "scenes": [
+   {
+    "left": "Doc",
+    "right": "Rohan",
+    "title": "PART 1 · TOLERANCES",
+    "lines": [
+     {
+      "sp": "Doc",
+      "say": "Rohan, the credit says about ten thousand dollars. How much can the seller draw?",
+      "card": "“About” USD 10,000",
+      "em": "💵",
+      "pose": "doc_pen"
+     },
+     {
+      "sp": "Rohan",
+      "say": "Up to ten percent more or less, sir. So eleven thousand dollars at most.",
+      "card": "±10%",
+      "em": "↕️",
+      "pose": "rohan_point"
+     },
+     {
+      "sp": "Doc",
+      "say": "Correct. And without 'about', for goods not counted in units?",
+      "card": "No “about”?",
+      "em": "⚖️",
+      "pose": "doc_check"
+     },
+     {
+      "sp": "Rohan",
+      "say": "The quantity can vary by five percent, as long as the drawing does not exceed the amount.",
+      "card": "±5% quantity",
+      "em": "📦",
+      "pose": "rohan_hold"
+     }
+    ]
+   },
+   {
+    "left": "Meera",
+    "right": "Tara",
+    "title": "PART 2 · INSURANCE",
+    "lines": [
+     {
+      "sp": "Meera",
+      "say": "Tara, what minimum insurance cover does U C P six hundred need?",
+      "card": "Insurance cover?",
+      "em": "🛡️",
+      "pose": "meera_stand"
+     },
+     {
+      "sp": "Tara",
+      "say": "If the credit says nothing, at least one hundred and ten percent of the C I F or C I P value.",
+      "card": "110% of CIF/CIP",
+      "em": "📄",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Meera",
+      "say": "And partial shipments?",
+      "card": "Partial shipments?",
+      "em": "🚢",
+      "pose": "meera_rush"
+     },
+     {
+      "sp": "Tara",
+      "say": "They are allowed unless the credit prohibits them. Save this, and follow Lateral Banker Prep.",
+      "card": "Allowed",
+      "em": "✅",
+      "pose": "tara_stand"
+     }
+    ]
+   }
+  ],
+  "caption": "UCP 600 numbers every banker must know 🔢\n\n↕️ “About” before amount/quantity/price: ±10%\n📦 Quantity (not in units, no “about”): ±5%, drawings within the credit amount\n🛡️ Insurance (if not stated): at least 110% of CIF or CIP value\n🚢 Partial shipments: allowed unless prohibited\n\nQuiz: Credit says “about USD 50,000”. Maximum drawing? Comment 👇",
+  "tags": "#UCP600 #LetterOfCredit #TradeFinance #BankingExam #JAIIB #CAIIB #LateralEntry #ForexBanking"
+ },
+ {
+  "id": "transferable",
+  "tag": "TRADE FINANCE · TRANSFERABLE LC",
+  "keys": [
+   "transferable",
+   "only once",
+   "back to back",
+   "two separate credits",
+   "risk"
+  ],
+  "scenes": [
+   {
+    "left": "Vikram",
+    "right": "Tara",
+    "title": "PART 1 · THE TRADER",
+    "lines": [
+     {
+      "sp": "Vikram",
+      "say": "Tara, I buy fabric from a mill in Surat and sell it abroad. Can my buyer's L C pay the mill?",
+      "card": "Trader's LC",
+      "em": "🧵",
+      "pose": "vikram_point"
+     },
+     {
+      "sp": "Tara",
+      "say": "If the credit is expressly marked transferable, your bank can transfer it to the mill.",
+      "card": "Transferable",
+      "em": "🔁",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Vikram",
+      "say": "Can the mill transfer it on to someone else?",
+      "card": "Transfer again?",
+      "em": "🤔",
+      "pose": "vikram_thumbs"
+     },
+     {
+      "sp": "Tara",
+      "say": "No. A credit can be transferred only once. The second beneficiary cannot pass it on.",
+      "card": "Only once",
+      "em": "1️⃣",
+      "pose": "tara_stand"
+     }
+    ]
+   },
+   {
+    "left": "Doc",
+    "right": "Rohan",
+    "title": "PART 2 · NOT TRANSFERABLE?",
+    "lines": [
+     {
+      "sp": "Rohan",
+      "say": "Sir, what if the buyer's credit is not transferable?",
+      "card": "Not transferable?",
+      "em": "❓",
+      "pose": "rohan_hold"
+     },
+     {
+      "sp": "Doc",
+      "say": "Then the trader's bank may open a fresh credit for the mill, backed by the original one. That is a back to back credit.",
+      "card": "Back-to-back LC",
+      "em": "🔙",
+      "pose": "doc_pen"
+     },
+     {
+      "sp": "Rohan",
+      "say": "So there are two separate credits?",
+      "card": "Two credits",
+      "em": "✌️",
+      "pose": "rohan_point"
+     },
+     {
+      "sp": "Doc",
+      "say": "Yes, and the bank opening the second one carries its own risk. Save this, and follow Lateral Banker Prep.",
+      "card": "Bank's own risk",
+      "em": "⚠️",
+      "pose": "doc_check"
+     }
+    ]
+   }
+  ],
+  "caption": "Transferable vs back-to-back LC 🔁\n\n🔁 Transferable: only if expressly designated “transferable”\n1️⃣ Transferred only once; the second beneficiary can't transfer it further\n🔙 Back-to-back: a separate new LC opened on the strength of the original\n⚠️ The bank opening the second LC takes its own risk\n\nQuiz: How many separate credits in a back-to-back arrangement? Comment 👇",
+  "tags": "#TransferableLC #BackToBackLC #LetterOfCredit #TradeFinance #BankingExam #JAIIB #LateralEntry"
+ },
+ {
+  "id": "confirmed",
+  "tag": "TRADE FINANCE · LC TYPES",
+  "keys": [
+   "confirmed",
+   "definite undertaking",
+   "country",
+   "red clause",
+   "before shipment",
+   "red ink"
+  ],
+  "scenes": [
+   {
+    "left": "Meera",
+    "right": "Doc",
+    "title": "PART 1 · CONFIRMED LC",
+    "lines": [
+     {
+      "sp": "Meera",
+      "say": "Sir, what does a confirmed letter of credit mean?",
+      "card": "Confirmed LC?",
+      "em": "🤔",
+      "pose": "meera_stand"
+     },
+     {
+      "sp": "Doc",
+      "say": "Another bank, usually in the seller's country, adds its own definite undertaking to pay, on top of the issuing bank's.",
+      "card": "Second promise",
+      "em": "🤝",
+      "pose": "doc_pen"
+     },
+     {
+      "sp": "Meera",
+      "say": "Why would the seller want that?",
+      "card": "Why?",
+      "em": "💭",
+      "pose": "meera_rush"
+     },
+     {
+      "sp": "Doc",
+      "say": "To cover the risk of the issuing bank, or its country, failing to pay.",
+      "card": "Bank & country risk",
+      "em": "🌍",
+      "pose": "doc_check"
+     }
+    ]
+   },
+   {
+    "left": "Vikram",
+    "right": "Tara",
+    "title": "PART 2 · RED CLAUSE",
+    "lines": [
+     {
+      "sp": "Vikram",
+      "say": "Tara, I need cash to buy rice before I can ship. Is there an L C for that?",
+      "card": "Cash before shipment",
+      "em": "💸",
+      "pose": "vikram_point"
+     },
+     {
+      "sp": "Tara",
+      "say": "Ask for a red clause credit. It lets the bank advance money to you before shipment.",
+      "card": "Red clause LC",
+      "em": "🟥",
+      "pose": "tara_present"
+     },
+     {
+      "sp": "Vikram",
+      "say": "Why is it called red?",
+      "card": "Why red?",
+      "em": "😄",
+      "pose": "vikram_thumbs"
+     },
+     {
+      "sp": "Tara",
+      "say": "The clause was traditionally printed in red ink. Save this, and follow Lateral Banker Prep.",
+      "card": "Red ink!",
+      "em": "✅",
+      "pose": "tara_stand"
+     }
+    ]
+   }
+  ],
+  "caption": "Confirmed LC & red clause LC 🟥\n\n🤝 Confirmed LC: a second bank (usually in the seller's country) adds its own definite undertaking\n🌍 Protects against issuing-bank and country risk\n💸 Red clause LC: advance to the beneficiary before shipment\n🟥 Named after the clause traditionally printed in red ink\n\nQuiz: Which LC gives the exporter money before shipment? Comment 👇",
+  "tags": "#ConfirmedLC #RedClauseLC #LetterOfCredit #TradeFinance #BankingExam #JAIIB #LateralEntry"
+ }
+]

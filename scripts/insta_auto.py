@@ -2,7 +2,8 @@
 
 Prints the slot name (or "none"). Each slot posts at most once a day, is tried at most twice, waits until its start time,
 gives up after its end time, and keeps at least 25 minutes between two posts. The try count is saved in insta/state.json.
-Times are IST. Sunday uses the second set of times.
+Times are IST. Sunday uses the second set of times. On Wednesday and Saturday the 8 PM slot is a cast Reel
+(scripts/insta_cast.py) while episodes remain; the engage post is the fallback if it fails twice.
 """
 import datetime as dt, json, sys
 from pathlib import Path
@@ -17,8 +18,16 @@ SLOTS = [("jobs",      "07:15", "11:30",      None, None,          {"jobs"}),
          ("story",     "13:35", "18:30",      "13:50", "18:30",    {"story"}),
          ("detail",    "15:30", "18:00",      "15:30", "18:00",    {"detail"}),
          ("lastdate",  "18:30", "21:00",      "17:30", "21:00",    {"lesson"}),
+         ("cast",      "20:00", "22:30",      None, None,          {"cast"}),
          ("engage",    "20:00", "22:30",      "20:00", "22:30",    {"engage"}),
          ("answer",    "21:30", "23:59",      "21:00", "23:59",    {"countdown", "answer", "fact"})]
+
+
+def cast_left(st):
+    try:
+        return st.get("cast_next", 0) < len(json.loads((ip.ROOT / "insta/cast/episodes.json").read_text()))
+    except (OSError, ValueError):
+        return False
 
 
 def main():
@@ -39,6 +48,11 @@ def main():
         if posted & names or auto["tries"].get(slot, 0) >= 2:
             continue
         if slot == "story" and "quiz" not in posted:
+            continue
+        cast_day = now.weekday() in (2, 5) and cast_left(st)
+        if slot == "cast" and not cast_day:
+            continue
+        if slot == "engage" and ("cast" in posted or (cast_day and auto["tries"].get("cast", 0) < 2)):
             continue
         if "--peek" not in sys.argv:
             auto["tries"][slot] = auto["tries"].get(slot, 0) + 1
