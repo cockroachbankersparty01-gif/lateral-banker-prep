@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: instagram-posts
+  group: instagram-comments
   cancel-in-progress: false
 jobs:
   reply:

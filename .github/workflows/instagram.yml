@@ -1,23 +1,11 @@
 name: Instagram posts
 
 # Instagram posting for working professionals (all times IST).
-# Feed, 4 a day (Mon-Sat): 7:15 jobs, 1:15 quiz Reel, 6:30 Banker's quick lesson Reel, 9:30 launch countdown Reel.
-# Plus a 1:35 quiz Story, and a 3:30 detail graphic only on days a new vacancy appears.
-# Sunday: 10:30 weekly jobs carousel, 1:30 quiz Reel, 1:50 Story, 5:30 lesson Reel, 9:00 countdown Reel.
+# Slot times live in scripts/insta_auto.py. Mon-Sat: 7:15 jobs, 1:15 quiz Reel, 1:35 Story, 3:30 detail (new vacancy only),
+# 6:30 lesson Reel, 8:00 relatable / cheat sheet, 9:30 countdown Reel. Sunday: 10:30 weekly carousel, then similar times.
 on:
   schedule:
-    - cron: "45 1 * * 1-6"   # 07:15 IST jobs
-    - cron: "45 7 * * 1-6"   # 13:15 IST quiz
-    - cron: "0 13 * * 1-6"   # 18:30 IST last date
-    - cron: "0 16 * * 1-6"   # 21:30 IST answer
-    - cron: "0 5 * * 0"      # Sun 10:30 IST weekly carousel
-    - cron: "0 8 * * 0"      # Sun 13:30 IST quiz
-    - cron: "0 12 * * 0"     # Sun 17:30 IST last date
-    - cron: "30 15 * * 0"    # Sun 21:00 IST answer
-    - cron: "0 10 * * *"     # 15:30 IST full vacancy detail graphic, only when a new vacancy came in
-    - cron: "30 14 * * *"    # 20:00 IST share-and-save post: relatable (Mon/Wed/Fri/Sun) or cheat sheet (Tue/Thu/Sat)
-    - cron: "5 8 * * 1-6"    # 13:35 IST Story: today's question, reply A-D
-    - cron: "20 8 * * 0"     # Sun 13:50 IST Story
+    - cron: "7,37 * * * *"   # every 30 minutes: scripts/insta_auto.py posts whatever slot is due (catches up missed runs)
   workflow_dispatch:
     inputs:
       slot:
@@ -50,29 +38,27 @@ jobs:
       - name: Pick the slot
         id: slot
         run: |
-          case "${{ github.event.schedule }}" in
-            "45 1 * * 1-6") s=jobs ;;
-            "15 3 * * 1-6"|"0 3 * * 0") s=rbi ;;
-            "0 5 * * 0") s=weekly ;;
-            "45 7 * * 1-6"|"0 8 * * 0") s=quiz ;;
-            "0 13 * * 1-6"|"0 12 * * 0") s=lastdate ;;
-            "0 16 * * 1-6"|"30 15 * * 0") s=answer ;;
-            "30 5 * * *") s=poster ;;
-            "0 14 * * *") s=reel ;;
-            "0 10 * * *") s=detail ;;
-            "30 14 * * *") s=engage ;;
-            "5 8 * * 1-6"|"20 8 * * 0") s=story ;;
-            *) s="${{ inputs.slot }}" ;;
-          esac
+          if [ "${{ github.event_name }}" = schedule ]; then
+            s=$(python scripts/insta_auto.py)
+            if [ "$s" != none ]; then
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add insta/state.json && git commit -q -m "Instagram slot $s" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+            fi
+          else
+            s="${{ inputs.slot }}"
+          fi
           echo "slot=$s" >> "$GITHUB_OUTPUT"
           echo "Slot: $s"
       - name: Install renderer
+        if: steps.slot.outputs.slot != 'none'
         run: |
           pip install -q playwright requests numpy
           sudo apt-get install -y -q fonts-noto-core fonts-noto-color-emoji >/dev/null 2>&1 || true
           if { [ "${{ steps.slot.outputs.slot }}" = reel ] || [ "${{ steps.slot.outputs.slot }}" = quiz ] || [ "${{ steps.slot.outputs.slot }}" = answer ] || [ "${{ steps.slot.outputs.slot }}" = countdown ] || [ "${{ steps.slot.outputs.slot }}" = lastdate ]; } && ! command -v ffmpeg >/dev/null; then sudo apt-get install -y -q ffmpeg >/dev/null; fi
       - name: Make the image or Reel
         id: render
+        if: steps.slot.outputs.slot != 'none'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -95,7 +81,7 @@ jobs:
           [ -f insta/plan.json ] || echo "skip=1" >> "$GITHUB_OUTPUT"
       - name: Upload the image so Instagram can fetch it
         id: push
-        if: steps.render.outputs.skip != '1'
+        if: steps.slot.outputs.slot != 'none' && steps.render.outputs.skip != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -104,13 +90,13 @@ jobs:
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Post to Instagram
-        if: steps.render.outputs.skip != '1'
+        if: steps.slot.outputs.slot != 'none' && steps.render.outputs.skip != '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/insta_post.py publish ${{ steps.push.outputs.sha }} ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
       - name: Save what was posted
-        if: success() && steps.render.outputs.skip != '1'
+        if: success() && steps.slot.outputs.slot != 'none' && steps.render.outputs.skip != '1'
         run: |
           git add insta/state.json 2>/dev/null || true
           git add -A insta/manual 2>/dev/null || true
