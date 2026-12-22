@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T03:19:46Z",
+"updated": "2026-12-22T03:25:31Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -211,7 +211,7 @@
 },
 "exim-3080153": {
 "fail_hash": "fe0ef2fb2909",
-"tries": 2
+"tries": 3
 },
 "sbi-3089384": {
 "dates": {
@@ -462,7 +462,7 @@
 },
 "rbi-3086126": {
 "fail_hash": "283ef8052ad0",
-"tries": 2
+"tries": 3
 },
 "ubi-3086104": {
 "dates": {
@@ -512,7 +512,7 @@
 },
 "boi-so-2026-27-02": {
 "fail_hash": "405be45a2732",
-"tries": 2
+"tries": 3
 },
 "pnb-lbo-final-2026-06": {
 "dates": {
@@ -748,11 +748,11 @@
 },
 "exim-3080961": {
 "fail_hash": "1348643ddc8c",
-"tries": 1
+"tries": 2
 },
 "nhb-3081171": {
 "fail_hash": "3e13f38b4979",
-"tries": 1
+"tries": 2
 },
 "pfrda-grade-a-2026-03": {
 "posts": [
@@ -820,11 +820,25 @@
 },
 "ibps-crp-rrbs-xv-scale-2-3": {
 "fail_hash": "b2bf739fa900",
-"tries": 1
+"tries": 2
 },
 "ibps-crp-spl-xvi": {
-"fail_hash": "04d520ba2d70",
-"tries": 3
+"posts": [
+{
+"name": "Specialist Officers (IT, Agri, Law, HR, Marketing, Rajbhasha)",
+"scale": "",
+"n": null
+}
+],
+"advt": "CRP SPL-XVI",
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "476b9fbe897d",
+"at": "2026-12-22",
+"src": "https://www.ibps.in"
 },
 "indianbank-so-2026": {
 "checks": {
@@ -832,8 +846,8 @@
 "total": false,
 "dropped": []
 },
-"hash": "ea4116566d19",
-"at": "2026-12-15",
+"hash": "26225f2aa962",
+"at": "2026-12-22",
 "src": "https://www.indianbank.in"
 },
 "pnb-lbo-hrp-2026-27": {
@@ -850,40 +864,32 @@
 "n": null
 }
 ],
-"summary": "Recruitment of Local Bank Officers (LBO) under HRP 2026-27 · Online test on 06 Sep 2026 · Apply by 16 Aug 2026",
-"selection": "Online written examination, Local Language Proficiency Test (LLPT) and Interview",
-"apply": "Candidates must apply online through the bank's recruitment link on the IBPS portal between 20 July 2026 and 16 August 2026.",
+"summary": "Recruitment of Local Bank Officers under HRP 2026-27 · Online written test on 06 Sep 2026 · Apply by 16 Aug 2026",
+"selection": "Online Written Test, Local Language Proficiency Test (LLPT) & Interview",
+"apply": "Apply online through the IBPS portal link provided on the PNB website between 20-Jul-2026 and 16-Aug-2026.",
 "checks": {
 "dates": true,
 "total": false,
 "dropped": []
 },
-"hash": "960b74185b06",
-"at": "2026-12-15",
+"hash": "884b1bd8a304",
+"at": "2026-12-22",
 "src": "https://pnb.bank.in/Recruitments.aspx"
 },
 "ubi-ubrp-2026-27": {
 "dates": {
 "exam": "2026-09-06"
 },
-"posts": [
-{
-"name": "Officers with Domain expertise, General Banking Officers & Specialist Officers",
-"scale": "Scale II & III",
-"n": 45
-}
-],
-"advt": "UBRP 2026-27",
-"summary": "45 posts · Scale II & III (Officers with Domain expertise, General Banking Officers & Specialist Officers) · Selection via Online Exam & Interview",
-"selection": "Online Written Examination / Descriptive Online Assessment, Document Verification, and Personal Interview",
-"apply": "Apply online through the Bank's recruitment portal link. Shortlisted candidates must upload requisite documents via the designated upload link.",
+"summary": "Recruitment of Officers with Domain expertise, General Banking Officers & Specialist Officers (Scale II & III) for 45 posts",
+"selection": "Online written examination / descriptive online assessment test, document verification, and personal interview",
+"apply": "Apply online through the application link provided on the official website.",
 "checks": {
 "dates": true,
 "total": false,
 "dropped": []
 },
-"hash": "871ee93bfc07",
-"at": "2026-12-16",
+"hash": "05dc95c83806",
+"at": "2026-12-22",
 "src": "https://www.unionbankofindia.bank.in/english/aboutus-careers.aspx"
 },
 "indianbank-ai-cybersecurity-issd-2026-11": {
@@ -892,8 +898,8 @@
 "total": false,
 "dropped": []
 },
-"hash": "e934966250f4",
-"at": "2026-12-16",
+"hash": "c0dc9726eebe",
+"at": "2026-12-22",
 "src": "https://indianbank.bank.in/en/career"
 },
 "indianbank-it-consultant-2026-11": {
@@ -902,8 +908,8 @@
 "total": false,
 "dropped": []
 },
-"hash": "b211f48f55e6",
-"at": "2026-12-16",
+"hash": "9e9acdb668a7",
+"at": "2026-12-22",
 "src": "https://indianbank.bank.in/en/career"
 },
 "sbi-crpd-sco-2026-27-26-2026-11": {
@@ -920,17 +926,15 @@
 }
 ],
 "advt": "CRPD/SCO/2026-27/26",
-"summary": "Recruitment of Chief Manager and Manager on regular basis; interview schedule announced.",
-"selection": "Interview",
+"summary": "Specialist Cadre Officers · Chief Manager & Manager · Regular · Results announced",
 "type": "regular",
-"apply": "Apply online through the State Bank of India careers portal.",
 "checks": {
 "dates": false,
 "total": false,
 "dropped": []
 },
-"hash": "75fc6e1f57d7",
-"at": "2026-12-16",
+"hash": "55711beb622c",
+"at": "2026-12-22",
 "src": "https://sbi.bank.in/web/careers/current-openings"
 },
 "sbi-crpd-sco-2026-27-36-2026-11": {
@@ -940,23 +944,23 @@
 },
 "posts": [
 {
-"name": "GM & Head CSTRA (Cybersecurity & Tech Risk Assurance)",
-"scale": "General Manager",
+"name": "General Manager & Head, CSTRA (Cybersecurity & Tech Risk Assurance)",
+"scale": "",
 "n": null
 }
 ],
 "dept": "Cybersecurity & Tech Risk Assurance",
 "advt": "CRPD/SCO/2026-27/36",
-"summary": "Recruitment of GM & Head CSTRA on fixed term employment basis · Apply online by 03 Dec 2026",
-"type": "fixed term employment",
-"apply": "Apply online between 19.11.2026 and 03.12.2026 via SBI Careers portal. Biodata and CTC Negotiation Form formats are provided.",
+"summary": "General Manager & Head, CSTRA · Fixed-term · apply by 03 Dec 2026",
+"type": "contract",
+"apply": "Apply online through the SBI careers portal between 19.11.2026 and 03.12.2026. Submit required documents such as biodata and CTC negotiation form as applicable.",
 "checks": {
 "dates": true,
 "total": false,
 "dropped": []
 },
-"hash": "f08b2118a370",
-"at": "2026-12-16",
+"hash": "a596bce11ef2",
+"at": "2026-12-22",
 "src": "https://sbi.bank.in/web/careers/current-openings"
 },
 "bob-so-2026-11": {
@@ -1072,6 +1076,10 @@
 "hash": "48425790fce5",
 "at": "2026-12-20",
 "src": "https://sbi.bank.in/web/careers/current-openings"
+},
+"nabard-3092379": {
+"fail_hash": "edbe37b72441",
+"tries": 1
 }
 }
 }
