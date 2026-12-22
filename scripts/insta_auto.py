@@ -40,9 +40,10 @@ def main():
             continue
         if slot == "story" and "quiz" not in posted:
             continue
-        auto["tries"][slot] = auto["tries"].get(slot, 0) + 1
-        st["auto"] = auto
-        ip.STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
+        if "--peek" not in sys.argv:
+            auto["tries"][slot] = auto["tries"].get(slot, 0) + 1
+            st["auto"] = auto
+            ip.STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
         print(slot); return
     print("none")
 

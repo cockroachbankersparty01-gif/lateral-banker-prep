@@ -38,7 +38,7 @@ jobs:
       - name: Pick the slot
         id: slot
         run: |
-          if [ "${{ github.event_name }}" = schedule ]; then
+          if [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.slot }}" = auto ]; then
             s=$(python scripts/insta_auto.py)
             if [ "$s" != none ]; then
               git config user.name "github-actions[bot]"
@@ -94,7 +94,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-        run: python scripts/insta_post.py publish ${{ steps.push.outputs.sha }} ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
+        run: python scripts/insta_post.py publish ${{ steps.push.outputs.sha }} ${{ (github.event_name == 'workflow_dispatch' && inputs.dry && inputs.slot != 'auto') && '--dry' || '' }}
       - name: Save what was posted
         if: success() && steps.slot.outputs.slot != 'none' && steps.render.outputs.skip != '1'
         run: |

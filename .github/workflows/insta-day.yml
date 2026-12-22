@@ -1,0 +1,49 @@
+name: Instagram day runner
+
+# Keeps Instagram posting on time even when GitHub skips frequent scheduled runs.
+# One job stays awake for up to about 5.5 hours, checks every 10 minutes whether a post is due
+# (scripts/insta_auto.py --peek), and if so starts "Instagram posts" with slot=auto. Before it ends it starts
+# the next day-runner, so the chain keeps going by itself. The schedules below only restart the chain if it breaks.
+on:
+  schedule:
+    - cron: "20 1 * * *"    # 06:50 IST
+    - cron: "10 7 * * *"    # 12:40 IST
+    - cron: "0 13 * * *"    # 18:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: insta-day
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Watch for due posts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          end=$(( $(date +%s) + 5*3600 + 25*60 ))
+          while [ $(date +%s) -lt $end ]; do
+            git pull -q origin main || true
+            s=$(python3 scripts/insta_auto.py --peek)
+            busy=$(gh run list --workflow instagram.yml -L 3 --json status -q '[.[]|select(.status!="completed")]|length')
+            echo "$(TZ=Asia/Kolkata date +%H:%M) due=$s busy=$busy"
+            if [ "$s" != none ] && [ "$busy" = 0 ]; then
+              gh workflow run instagram.yml -f slot=auto -f dry=false
+              sleep 420
+            else
+              sleep 600
+            fi
+          done
+      - name: Start the next day-runner
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run insta-day.yml
