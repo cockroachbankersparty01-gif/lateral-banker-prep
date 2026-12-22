@@ -78,7 +78,7 @@ def gaps(wav):
             j = i
             while j < len(sil) and sil[j]:
                 j += 1
-            if (j - i) * 0.02 >= 0.15 and i > 0 and j < len(sil):
+            if (j - i) * 0.02 >= 0.10 and i > 0 and j < len(sil):
                 out.append(((i + j) / 2 * 0.02, (j - i) * 0.02))
             i = j
         else:
@@ -89,14 +89,30 @@ def gaps(wav):
 
 
 def timing(scenes, dur, gl):
-    """Scene start times: proportional to text length, snapped to the nearest pause in the voice."""
-    tot = sum(len(s["say"]) for s in scenes); acc, starts, used = 0, [0.0], set()
+    """Scene start times: each boundary goes to a pause in the voice, chosen in order so the total distance from the
+    text-length estimate is smallest (dynamic programming). Falls back to the estimate when pauses run out."""
+    tot = sum(len(s["say"]) for s in scenes); acc, est = 0, []
     for s in scenes[:-1]:
-        acc += len(s["say"]); est = dur * acc / tot
-        cand = [(abs(c - est), c) for c, _ in gl if c not in used and c > starts[-1] + 0.6 and abs(c - est) < 1.8]
-        t = min(cand)[1] if cand else est
-        used.add(t); starts.append(round(t, 2))
-    return starts + [round(dur, 2)]
+        acc += len(s["say"]); est.append(dur * acc / tot)
+    g = [c for c, _ in gl]
+    n, m = len(est), len(g)
+    if m < n:
+        return [0.0] + [round(e, 2) for e in est] + [round(dur, 2)]
+    INF = 1e9
+    D = [[INF] * (m + 1) for _ in range(n + 1)]; P = [[0] * (m + 1) for _ in range(n + 1)]
+    for j in range(m + 1):
+        D[0][j] = 0
+    for i in range(1, n + 1):
+        for j in range(i, m + 1):
+            take = D[i - 1][j - 1] + abs(g[j - 1] - est[i - 1])
+            skip = D[i][j - 1]
+            D[i][j], P[i][j] = (take, 1) if take <= skip else (skip, 0)
+    out, i, j = [], n, m
+    while i > 0:
+        if P[i][j] == 1:
+            out.append(g[j - 1]); i -= 1
+        j -= 1
+    return [0.0] + [round(t, 2) for t in reversed(out)] + [round(dur, 2)]
 
 
 def page(topic, scenes, B, env, bg):
