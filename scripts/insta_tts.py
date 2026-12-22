@@ -43,8 +43,8 @@ def tts(text, out, voice="Kore", style=None):
 
 def tts_dialog(lines, out, voices):
     """Two-speaker dialogue in one call. lines = [(speaker, text)], voices = {speaker: voice name}."""
-    text = "Read this conversation between two friends at a bank, natural and lively, in Indian English:\n" + \
-           "\n".join(f"{s}: {t}" for s, t in lines)
+    names = " and ".join(voices)
+    text = f"TTS the following conversation between {names}:\n" + "\n".join(f"{s}: {t}" for s, t in lines)
     cfg = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
         {"speaker": s, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}} for s, v in voices.items()]}}
     last = ""
@@ -57,7 +57,10 @@ def tts_dialog(lines, out, voices):
                                         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg}}, timeout=180)
                 if r.status_code != 200:
                     last = f"{m}: HTTP {r.status_code} {r.text[:200]}"; print(last); continue
-                parts = r.json()["candidates"][0]["content"]["parts"]
+                cand = (r.json().get("candidates") or [{}])[0]
+                if "content" not in cand:
+                    last = f"{m}: no audio ({cand.get('finishReason')})"; print(last); continue
+                parts = cand["content"]["parts"]
                 pcm = b"".join(base64.b64decode(p["inlineData"]["data"]) for p in parts if "inlineData" in p)
                 with wave.open(out, "wb") as w:
                     w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
