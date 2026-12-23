@@ -344,5 +344,11 @@
  ],
  "rel_next": 1,
  "engage_done": "2026-12-22",
- "sheet_next": 1
+ "sheet_next": 1,
+ "auto": {
+  "date": "2026-12-23",
+  "tries": {
+   "jobs": 1
+  }
+ }
 }
