@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T15:58:20Z",
- "checked": "2026-12-23T15:58:20Z",
+ "updated": "2026-12-23T20:09:31Z",
+ "checked": "2026-12-23T20:09:31Z",
  "rates": {
   "repo": 6.0,
   "sdf": 5.75,
@@ -9,7 +9,7 @@
   "crr": 3.0,
   "slr": 18.0
  },
- "rates_asof": "2026-12-23",
+ "rates_asof": "2026-12-24",
  "rates_source": "RBI website (Current Rates) and the latest MPC resolution",
  "mpc": {
   "title": "Resolution of the Monetary Policy Committee (MPC), December 2 to 4, 2026",
