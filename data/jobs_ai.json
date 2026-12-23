@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T03:25:31Z",
+"updated": "2026-12-23T09:09:35Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -748,11 +748,11 @@
 },
 "exim-3080961": {
 "fail_hash": "1348643ddc8c",
-"tries": 2
+"tries": 3
 },
 "nhb-3081171": {
 "fail_hash": "3e13f38b4979",
-"tries": 2
+"tries": 3
 },
 "pfrda-grade-a-2026-03": {
 "posts": [
@@ -820,7 +820,7 @@
 },
 "ibps-crp-rrbs-xv-scale-2-3": {
 "fail_hash": "b2bf739fa900",
-"tries": 2
+"tries": 3
 },
 "ibps-crp-spl-xvi": {
 "posts": [
@@ -926,15 +926,15 @@
 }
 ],
 "advt": "CRPD/SCO/2026-27/26",
-"summary": "Specialist Cadre Officers · Chief Manager & Manager · Regular · Results announced",
+"summary": "Specialist Cadre Officer · Chief Manager & Manager · provisional selection announced",
 "type": "regular",
 "checks": {
 "dates": false,
 "total": false,
 "dropped": []
 },
-"hash": "55711beb622c",
-"at": "2026-12-22",
+"hash": "f1ff6d22910c",
+"at": "2026-12-23",
 "src": "https://sbi.bank.in/web/careers/current-openings"
 },
 "sbi-crpd-sco-2026-27-36-2026-11": {
@@ -964,23 +964,41 @@
 "src": "https://sbi.bank.in/web/careers/current-openings"
 },
 "bob-so-2026-11": {
+"posts": [
+{
+"name": "Specialist Officers",
+"scale": "",
+"n": null
+}
+],
+"summary": "Specialist Officers (various departments)",
 "checks": {
 "dates": false,
 "total": false,
 "dropped": []
 },
-"hash": "b34edfa69fc1",
-"at": "2026-12-16",
+"hash": "59d74df28f95",
+"at": "2026-12-23",
 "src": "https://www.bankofbaroda.bank.in"
 },
 "indianbank-ai-specialist-2026-11": {
+"posts": [
+{
+"name": "AI Specialist Officers",
+"scale": "",
+"n": null
+}
+],
+"dept": "AI Cell",
+"summary": "AI Specialist Officers for AI Cell (contract basis)",
+"type": "contract",
 "checks": {
 "dates": false,
 "total": false,
 "dropped": []
 },
-"hash": "908d86c2743f",
-"at": "2026-12-16",
+"hash": "8cf81e44d6fa",
+"at": "2026-12-23",
 "src": "https://www.indianbank.in"
 },
 "sbi-crpd-sco-2026-27-31": {
@@ -999,7 +1017,9 @@
 },
 "hash": "414c4e9e55e3",
 "at": "2026-12-17",
-"src": "https://sbi.bank.in/web/careers/current-openings"
+"src": "https://sbi.bank.in/web/careers/current-openings",
+"fail_hash": "1e901e85c1a4",
+"tries": 1
 },
 "sbi-sco-risk-specialist-2026-11": {
 "dates": {
@@ -1013,17 +1033,18 @@
 "n": null
 }
 ],
+"dept": "Risk Specialist",
 "advt": "CRPD/SCO/2026-27/27",
-"summary": "Specialist Cadre Officer (Risk Specialist) on regular basis · Apply online by 23 Nov 2026",
+"summary": "Risk Specialist · Regular basis · apply by 23 Nov 2026",
 "type": "regular",
-"apply": "Apply online via the bank's careers portal between 02.11.2026 and 23.11.2026.",
+"apply": "Apply online through the SBI careers website from 02.11.2026 to 23.11.2026 and submit the required biodata.",
 "checks": {
 "dates": true,
 "total": false,
 "dropped": []
 },
-"hash": "a2cf9c3926a4",
-"at": "2026-12-17",
+"hash": "9fde900a5187",
+"at": "2026-12-23",
 "src": "https://sbi.bank.in/web/careers/current-openings"
 },
 "nhb-3092077": {
@@ -1079,7 +1100,7 @@
 },
 "nabard-3092379": {
 "fail_hash": "edbe37b72441",
-"tries": 1
+"tries": 2
 }
 }
 }
