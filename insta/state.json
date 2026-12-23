@@ -6,11 +6,12 @@
   "rbi-3086126": 2,
   "uco-3087003": 2,
   "bob-3088536": 2,
-  "bom-3090465": 1,
-  "pnb-so-hrp-2026-27": 1,
+  "bom-3090465": 2,
+  "pnb-so-hrp-2026-27": 2,
   "sbi-3089384": 1,
   "nhb-3092077": 1,
-  "nabard-3092379": 1
+  "nabard-3092379": 1,
+  "sbi-crpd-sco-2026-27-26-2026-11": 1
  },
  "log": [
   {
@@ -285,6 +286,12 @@
    "slot": "manual",
    "id": "18664652131035853",
    "link": "https://www.instagram.com/reel/DhQo_JPhSWY/"
+  },
+  {
+   "at": "2026-12-23T07:23+05:30",
+   "slot": "jobs",
+   "id": "17922368205263146",
+   "link": "https://www.instagram.com/p/DhRfiHcHOKs/"
   }
  ],
  "rbi_done": [
