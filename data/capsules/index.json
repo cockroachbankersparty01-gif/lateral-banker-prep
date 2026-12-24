@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-23T21:41:04Z",
+"updated": "2026-12-24T20:03:36Z",
 "capsules": [
 {
 "m": "2026-12",
 "title": "December 2026",
 "final": false,
 "upto": "2026-12-17",
-"count": 24
+"count": 27
 },
 {
 "m": "2026-11",
@@ -21,6 +21,13 @@
 "final": true,
 "upto": "2026-10-29",
 "count": 26
+},
+{
+"m": "2026-09",
+"title": "September 2026",
+"final": true,
+"upto": "2026-09-30",
+"count": 23
 }
 ]
 }
