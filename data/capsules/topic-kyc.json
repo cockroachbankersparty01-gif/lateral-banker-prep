@@ -1,0 +1,207 @@
+{
+"m": "topic-kyc",
+"title": "KYC and AML",
+"kind": "topic",
+"final": true,
+"upto": "2026-12-24",
+"updated": "2026-12-25T00:00:00Z",
+"count": 19,
+"sections": [
+{
+"h": "Legal framework",
+"items": [
+{
+"d": "2005-07-01",
+"sec": "Legal framework",
+"h": "PMLA 2002 and PML Rules 2005 – the base",
+"desc": "The Prevention of Money-Laundering Act, 2002 (in force from 1 July 2005) and the PML (Maintenance of Records) Rules, 2005 make banks 'reporting entities'. They must verify customers, keep records and report to the Financial Intelligence Unit-India (FIU-IND). Penalty for failure: ₹10,000 to ₹1 lakh for each failure (Section 13).",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2025-11-28",
+"sec": "Legal framework",
+"h": "Commercial Banks – KYC Directions, 2025 replace the 2016 Master Direction",
+"desc": "As part of RBI's consolidation of rules into entity-wise directions, commercial banks now follow the Reserve Bank of India (Commercial Banks – Know Your Customer) Directions, 2025, with separate directions for SFBs, RRBs, payments banks, LABs and co-operative banks. The content builds on the KYC Master Direction of 2016.",
+"u": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2025-12-29",
+"sec": "Legal framework",
+"h": "CKYCR responsibility clarified",
+"desc": "An amendment based on a Government office memorandum of 18 September 2025 makes clear which entity is responsible for the KYC record in the Central KYC Records Registry – the one that last uploaded or updated it – and what an entity downloading a record must still check.",
+"u": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-09-18",
+"sec": "Legal framework",
+"h": "Certified-copy route extended to Foreign Portfolio Investors",
+"desc": "Six parallel amendment directions (one per bank category) let banks accept certified copies of identification documents of FPIs under specified verification conditions, extending a facility already available for other cases.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+}
+]
+},
+{
+"h": "Customer due diligence",
+"items": [
+{
+"d": "2023-03-07",
+"sec": "Customer due diligence",
+"h": "Beneficial owner threshold cut to 10%",
+"desc": "The PML Rules were amended to treat any natural person holding 10% or more of a company's shares, capital or profits as a beneficial owner (earlier 25%). For partnerships the threshold is also 10%; for trusts, beneficiaries with 10% or more interest are identified along with the author and trustees.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2016-02-25",
+"sec": "Customer due diligence",
+"h": "Officially Valid Documents (OVDs)",
+"desc": "OVDs are the passport, driving licence, proof of possession of Aadhaar, voter ID card, NREGA job card signed by a State officer, and the National Population Register letter. Aadhaar-based e-KYC, offline Aadhaar XML and DigiLocker documents are also accepted.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2020-01-09",
+"sec": "Customer due diligence",
+"h": "Video-based Customer Identification Process (V-CIP)",
+"desc": "Banks may complete KYC through a live, consent-based video interaction with an official, with geo-tagging and liveness checks. V-CIP can be used both to open accounts and for periodic updation of KYC.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2016-02-25",
+"sec": "Customer due diligence",
+"h": "Small accounts",
+"desc": "An account can be opened with a self-attested photo and signature when no OVD is available. Limits: balance up to ₹50,000, credits up to ₹1 lakh a year and withdrawals up to ₹10,000 a month; valid for 12 months, extendable by another 12 if the customer applies for an OVD.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2016-07-15",
+"sec": "Customer due diligence",
+"h": "CKYCR and the 14-digit KYC Identifier",
+"desc": "The Central KYC Records Registry is run by CERSAI. Banks upload KYC records and the customer gets a 14-digit KYC Identification Number (KIN), so another regulated entity can download the record instead of collecting documents again.",
+"u": "",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Periodic updation (re-KYC)",
+"items": [
+{
+"d": "2016-02-25",
+"sec": "Periodic updation (re-KYC)",
+"h": "How often KYC must be updated",
+"desc": "At least once every 2 years for high-risk customers, every 8 years for medium-risk and every 10 years for low-risk customers. If there is no change in KYC information, a self-declaration is enough (through email, mobile, ATM, digital channels, letter or branch).",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2025-06-12",
+"sec": "Periodic updation (re-KYC)",
+"h": "2025 amendment: re-KYC through business correspondents and relief for low-risk customers",
+"desc": "Self-declarations of no change (or change of address only) can be given through a bank's business correspondent after biometric e-KYC. For low-risk individuals whose KYC is due, banks must allow all transactions and complete updation within one year of the due date or by 30 June 2026, whichever is later, while monitoring the account.",
+"u": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12866",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2016-02-25",
+"sec": "Periodic updation (re-KYC)",
+"h": "Inoperative accounts",
+"desc": "An account with no customer-induced transaction for over two years is classified as inoperative. It can be reactivated after KYC updation at any branch of the bank, and through V-CIP where offered.",
+"u": "",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Reporting to FIU-IND",
+"items": [
+{
+"d": "2005-07-01",
+"sec": "Reporting to FIU-IND",
+"h": "Cash Transaction Report (CTR)",
+"desc": "Cash transactions above ₹10 lakh, or a series of integrally connected cash transactions totalling more than ₹10 lakh in a month, are reported by the 15th of the following month.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2005-07-01",
+"sec": "Reporting to FIU-IND",
+"h": "Suspicious Transaction Report (STR)",
+"desc": "Any suspicious transaction, attempted or completed and of any amount, is reported within 7 working days of the Principal Officer concluding that it is suspicious. The customer must not be told (no tipping off).",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2005-07-01",
+"sec": "Reporting to FIU-IND",
+"h": "Other reports: CCR, NTR, CBWTR",
+"desc": "Counterfeit Currency Reports, Non-Profit Organisation Transaction Reports (receipts above ₹10 lakh) and Cross-Border Wire Transfer Reports (above ₹5 lakh) are filed by the 15th of the following month through FIU-IND's FINGate portal.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2005-07-01",
+"sec": "Reporting to FIU-IND",
+"h": "Records and responsibility",
+"desc": "Transaction records and identification records are kept for at least 5 years after the transaction or the end of the relationship. Every bank names a Designated Director (overall compliance) and a Principal Officer (reporting to FIU-IND).",
+"u": "",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Monitoring and enforcement",
+"items": [
+{
+"d": "2026-11-27",
+"sec": "Monitoring and enforcement",
+"h": "Debit hold SOP for highly suspicious accounts – from 1 July 2027",
+"desc": "Banks may place a debit hold on an account or amount only with a high degree of suspicion of mule activity, fraud proceeds or terror financing, approved at a senior level. The customer is told promptly with reasons and has 7 calendar days to explain; the bank decides within 7 days and reports continued holds to the police. If no authority directs otherwise within 30 days, the hold is removed on day 31 after satisfactory enhanced due diligence. Grievances are resolved within 30 days and records kept for 5 years.",
+"u": "https://taxguru.in/rbi/rbi-small-finance-banks-kyc-amendment-directions-2026-debit-hold-sop.html",
+"src": "RBI (via TaxGuru)",
+"checked": true
+},
+{
+"d": "2024-06-27",
+"sec": "Monitoring and enforcement",
+"h": "FATF: India in 'regular follow-up'",
+"desc": "FATF's mutual evaluation of India, adopted in June 2024, placed India in the 'regular follow-up' category – the best outcome – while asking for better STR quality, beneficial-ownership transparency and supervision of non-financial businesses and professions.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2016-02-25",
+"sec": "Monitoring and enforcement",
+"h": "PEPs, sanctions and enhanced due diligence",
+"desc": "Politically exposed persons need senior management approval and enhanced due diligence. Banks screen customers against UN Security Council sanctions lists and designations under Section 51A of the UAPA, and freeze funds of designated persons without delay as directed by the Government.",
+"u": "",
+"src": "RBI",
+"checked": true
+}
+]
+}
+]
+}

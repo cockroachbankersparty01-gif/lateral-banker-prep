@@ -1,0 +1,171 @@
+{
+"m": "topic-digital",
+"title": "Digital Banking",
+"kind": "topic",
+"final": true,
+"upto": "2026-12-24",
+"updated": "2026-12-25T00:00:00Z",
+"count": 15,
+"sections": [
+{
+"h": "Digital banking channels",
+"items": [
+{
+"d": "2025-11-28",
+"sec": "Digital banking channels",
+"h": "Digital Banking Channels Authorisation Directions, 2025 for commercial banks",
+"desc": "Banks need RBI's prior approval to offer transactional internet or mobile banking; one approval then covers all digital channels. Eligibility includes IPv6-ready core banking and public-facing systems, meeting minimum CRAR and the licensing net-worth floor. Banks offering only a 'view-only' facility (balance, statements) just intimate RBI through the PRAVAAH portal with a gap-assessment (GAICA) report within 30 days.",
+"u": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13163",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-01-01",
+"sec": "Digital banking channels",
+"h": "Same framework for RRBs, SFBs and payments banks from 1 January 2026",
+"desc": "Parallel directions apply to Regional Rural Banks, Small Finance Banks and Payments Banks from 1 January 2026. For RRBs, transactional digital banking needs prior RBI approval and a minimum net worth of ₹50 crore (or the Government-specified paid-up capital, whichever is higher), with a copy of submissions to NABARD.",
+"u": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13059",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2025-04-22",
+"sec": "Digital banking channels",
+"h": "'.bank.in' web domain for banks",
+"desc": "RBI asked banks to move their websites to the exclusive '.bank.in' domain (registered through IDRBT) so customers can tell genuine bank sites from fake ones; the migration deadline was 31 October 2025. A '.fin.in' domain is planned for other financial entities.",
+"u": "",
+"src": "RBI",
+"checked": true
+}
+]
+},
+{
+"h": "Payment security and authentication",
+"items": [
+{
+"d": "2025-09-25",
+"sec": "Payment security and authentication",
+"h": "Two-factor authentication for every digital payment from 1 April 2026",
+"desc": "The Authentication Mechanisms for Digital Payment Transactions Directions, 2025 require at least two factors for all domestic digital payments from 1 April 2026, with at least one factor generated dynamically. Factors can be something the user knows, has or is (biometrics). SMS OTP is not discontinued, issuers may add risk-based checks, and card issuers must validate an extra factor on non-recurring cross-border card-not-present payments when the overseas merchant asks.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61282",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-04-21",
+"sec": "Payment security and authentication",
+"h": "Digital Payments – E-mandate Framework, 2026",
+"desc": "Covers recurring payments through cards, UPI and prepaid instruments. It requires additional authentication at e-mandate registration, lets customers modify or cancel mandates and set maximum limits for variable recurring payments, and mandates pre-transaction notifications and a grievance mechanism.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+},
+{
+"d": "2026-11-27",
+"sec": "Payment security and authentication",
+"h": "Digital Payments – Card-based Transaction Directions, 2026",
+"desc": "Consolidates about 25 earlier circulars on card security, tokenisation and customer controls (such as switching channels on or off and setting limits) into a single set of directions.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+}
+]
+},
+{
+"h": "Customer protection",
+"items": [
+{
+"d": "2026-12-24",
+"sec": "Customer protection",
+"h": "₹100 a day automatic compensation for delayed reversal of failed transactions",
+"desc": "The Digital Payments – Customer Protection Directions, 2026, effective 24 December 2026, consolidate turnaround-time rules for failed UPI, IMPS, ATM, card, AePS, NACH and prepaid transactions. If a failed transaction isn't reversed within the prescribed time, the bank or operator must credit ₹100 per day of delay on its own, without a complaint. Payment system operators must run an Online Dispute Resolution system, and third-party UPI apps must accept grievances in the app.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+},
+{
+"d": "2026-12-24",
+"sec": "Customer protection",
+"h": "Two more payment-system directions issued the same day",
+"desc": "RBI also issued the Payment Systems – Operational Governance Directions, 2026 and the Payment Systems – Miscellaneous Directions, 2026, covering storage of payment data, outsourcing, fraud reporting and wider digital payment facilities such as small-value offline payments.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+},
+{
+"d": "2026-06-24",
+"sec": "Customer protection",
+"h": "Revised limits on customer liability for unauthorised electronic transactions – from 1 January 2027",
+"desc": "Customers have zero liability where the fraud is due to the bank's negligence. In specified third-party frauds, the customer must report to the bank and to the 1930 helpline or the National Cyber Crime Reporting Portal within 5 calendar days. For losses up to ₹50,000, compensation is 85% of the net loss or ₹25,000, whichever is lower, claimable once in a lifetime.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+}
+]
+},
+{
+"h": "Fraud prevention",
+"items": [
+{
+"d": "2024-12-06",
+"sec": "Fraud prevention",
+"h": "MuleHunter.AI – RBI's tool to catch mule accounts",
+"desc": "Developed by the Reserve Bank Innovation Hub, MuleHunter.AI uses machine learning to flag accounts used to receive and move fraud proceeds. It was piloted with two public sector banks from December 2024 and has since been taken up by many banks.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-04-09",
+"sec": "Fraud prevention",
+"h": "Discussion paper on extra UPI safeguards (proposals, not final)",
+"desc": "RBI floated a one-hour delay for person-to-person transfers above ₹10,000 (with trusted payees exempt), a 'kill switch' to stop all digital payments in one go, a trusted-person authentication option for senior citizens and persons with disabilities, and a ₹25 lakh annual cap on UPI credits to curb mule accounts.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+},
+{
+"d": "2026-11-27",
+"sec": "Fraud prevention",
+"h": "Debit hold on highly suspicious accounts (KYC amendment, from 1 July 2027)",
+"desc": "Banks get a standard procedure to place a debit hold on accounts or amounts suspected of mule activity, fraud proceeds or terror financing, with notice to the customer, 7 days to explain, police reporting and release after 30 days if no authority directs otherwise. See the KYC/AML capsule.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+}
+]
+},
+{
+"h": "Digital lending and transfers",
+"items": [
+{
+"d": "2025-05-08",
+"sec": "Digital lending and transfers",
+"h": "Digital Lending Directions, 2025",
+"desc": "Loans through digital lending apps must be disbursed to and repaid from the borrower's own bank account directly, without passing through the lending service provider. Borrowers get a Key Fact Statement with the all-in annual percentage rate and a cooling-off period to exit; lenders report their apps to RBI, and RBI publishes a public directory of apps of regulated lenders.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-11-11",
+"sec": "Digital lending and transfers",
+"h": "Domestic Money Transfer Directions, 2026",
+"desc": "Cash pay-outs to beneficiaries are capped at ₹10,000 per transaction and ₹25,000 per beneficiary a month. Cash pay-ins are allowed up to ₹50,000 per transaction at branches, and up to ₹5,000 per transaction and ₹25,000 a month through business correspondents and other channels.",
+"u": "",
+"src": "RBI (as reported)",
+"checked": true
+},
+{
+"d": "2022-12-01",
+"sec": "Digital lending and transfers",
+"h": "Digital rupee (e₹) – India's CBDC",
+"desc": "RBI began the wholesale CBDC pilot on 1 November 2022 and the retail pilot on 1 December 2022. The e₹ is legal tender issued by RBI in digital form, held in wallets offered by participating banks, and it works offline in pilot use cases as well.",
+"u": "",
+"src": "RBI",
+"checked": true
+}
+]
+}
+]
+}
