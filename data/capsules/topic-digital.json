@@ -4,8 +4,8 @@
 "kind": "topic",
 "final": true,
 "upto": "2026-12-24",
-"updated": "2026-12-25T00:00:00Z",
-"count": 15,
+"updated": "2026-12-25T02:00:00Z",
+"count": 22,
 "sections": [
 {
 "h": "Digital banking channels",
@@ -155,14 +155,87 @@
 "u": "",
 "src": "RBI (as reported)",
 "checked": true
+}
+]
 },
 {
+"h": "Charges and MDR",
+"items": [
+{
+"d": "2020-01-01",
+"sec": "Charges and MDR",
+"h": "Zero MDR on UPI and RuPay debit cards since 1 January 2020",
+"desc": "The Merchant Discount Rate (MDR) is the fee a merchant pays its acquiring bank on each digital payment. From 1 January 2020 no MDR can be charged on UPI or RuPay debit card payments (Section 10A of the Payment and Settlement Systems Act, 2007 and Section 269SU of the Income-tax Act). Because there is no MDR on UPI, no GST arises either. The Government instead pays banks an incentive for low-value BHIM-UPI person-to-merchant (P2M) payments.",
+"u": "",
+"src": "Government of India",
+"checked": true
+},
+{
+"d": "2026-09-15",
+"sec": "Charges and MDR",
+"h": "Proposed 0.4% MDR on UPI merchant payments above ₹2,000",
+"desc": "The UPI and Services Steering Committee headed by NPCI announced an MDR of 0.4% on specified P2M UPI payments above ₹2,000, capped at ₹300 (the cap applies from ₹75,000). Payments of ₹2,000 or less (over 95% of merchant payments) stay free. Exempt or concessional: person-to-person transfers (free at any amount); small merchants receiving up to ₹1 lakh a month through QR (zero); railways, telecom, insurance, fuel and some other categories (flat ₹5 a transaction); mutual funds and securities (0.02%, capped at ₹300). The merchant bears the MDR; customers cannot be charged. RuPay credit cards and credit lines on UPI stay under card rules.",
+"u": "",
+"src": "NPCI (as reported)",
+"checked": true
+},
+{
+"d": "2026-12-22",
+"sec": "Charges and MDR",
+"h": "UPI MDR on hold – no new date",
+"desc": "The levy was to start on 15 October 2026. On 13 October NPCI postponed it until after Diwali, and on 22 December 2026 the Government told Parliament it is still deferred with no revised date. For exams: UPI P2M payments remain at zero MDR today; the 0.4% framework is only a proposal.",
+"u": "",
+"src": "Government of India (as reported)",
+"checked": true
+}
+]
+},
+{
+"h": "Digital rupee (e₹)",
+"items": [
+{
 "d": "2022-12-01",
-"sec": "Digital lending and transfers",
+"sec": "Digital rupee (e₹)",
 "h": "Digital rupee (e₹) – India's CBDC",
-"desc": "RBI began the wholesale CBDC pilot on 1 November 2022 and the retail pilot on 1 December 2022. The e₹ is legal tender issued by RBI in digital form, held in wallets offered by participating banks, and it works offline in pilot use cases as well.",
+"desc": "The Finance Act, 2022 amended the RBI Act to allow a digital currency. RBI began the wholesale pilot (e₹-W, settling government securities trades) on 1 November 2022 and the retail pilot (e₹-R) on 1 December 2022. The e₹ is legal tender issued by RBI in digital form, held in wallets of participating banks; it earns no interest and is a direct liability of RBI, like cash.",
 "u": "",
 "src": "RBI",
+"checked": true
+},
+{
+"d": "2024-02-08",
+"sec": "Digital rupee (e₹)",
+"h": "Programmability, offline use and non-bank wallets",
+"desc": "In February 2024 RBI announced programmability (money that can be spent only for set purposes, such as a subsidy or business expense) and offline transfers for the retail pilot. Non-bank payment operators were later allowed to offer e₹ wallets. Since 2023, e₹ wallets can pay merchants by scanning ordinary UPI QR codes.",
+"u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-02-26",
+"sec": "Digital rupee (e₹)",
+"h": "Programmable e₹ for food subsidy (PMGKAY pilots)",
+"desc": "CBDC-based food subsidy pilots under the Pradhan Mantri Garib Kalyan Anna Yojana started in February 2026 in Gujarat, Puducherry and Chandigarh. Beneficiaries get programmable tokens that can be used only to buy foodgrains at fair price shops.",
+"u": "",
+"src": "Government of India (as reported)",
+"checked": true
+},
+{
+"d": "2026-05-29",
+"sec": "Digital rupee (e₹)",
+"h": "Annual Report 2025-26: circulation fell, cross-border pilots next",
+"desc": "Retail e₹ in circulation fell to ₹771.66 crore on 31 March 2026 from ₹1,016.5 crore a year earlier. RBI plans to widen domestic pilots and start bilateral and multilateral cross-border CBDC pilots in 2026-27; it has signed an MoU with the Monetary Authority of Singapore and has had one with the Central Bank of the UAE since 2023.",
+"u": "",
+"src": "RBI Annual Report (as reported)",
+"checked": true
+},
+{
+"d": "2026-11-16",
+"sec": "Digital rupee (e₹)",
+"h": "e₹ wallets inside banks' mobile banking apps",
+"desc": "Banks may now add e₹ wallet services to their existing mobile banking apps, so customers no longer need a separate wallet app. 19 banks offer e₹ wallets, including SBI, HDFC Bank, ICICI Bank, Axis Bank, Union Bank of India and Bank of Baroda. e₹ is still officially a pilot.",
+"u": "",
+"src": "RBI (as reported)",
 "checked": true
 }
 ]
