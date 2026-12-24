@@ -2,7 +2,13 @@
 
 *Developer: Lateral Banker Prep · App: Lateral Banker Prep (Google Play)*
 
-Lateral Banker Prep has **no user accounts**: you never sign up or log in, and we do not keep your personal data on our servers. Everything the app saves – practice answers, My Mistakes, streak, reading position in the notes, settings and job-alert choices – is stored **only on your phone**.
+Signing in to Lateral Banker Prep is **optional**. Without signing in, everything the app saves – practice answers, My Mistakes, streak, reading position in the notes, settings and job-alert choices – is stored **only on your phone**. If you signed in with Google, your name, email and saved practice progress are kept in Google Firebase until you delete them.
+
+## Delete your account and saved progress (if you signed in with Google)
+
+1. Open the app and tap **More › your name**.
+2. Tap **Delete my account and saved progress**, then tap it again to confirm. Your account, name, email and saved progress are deleted straight away.
+3. Can't open the app? Email the developer at the address on the app's Google Play listing from the Google account you signed in with, and we'll delete it within 7 days.
 
 ## How to delete all your app data
 
@@ -20,7 +26,7 @@ Ads are served by Google AdMob. To delete or reset your advertising ID, open **S
 
 ## What we keep
 
-Nothing that identifies you. We do not retain any personal data after you delete the app's data, because we never receive it.
+Nothing that identifies you. After you delete your account we keep no name, email or progress. The only other record is the anonymous device record used for the free-question limit (a one-way scrambled phone code, the date, free questions used and whether a bonus or access code was used). It isn't linked to you, and it is deleted automatically after 12 months without use, or sooner if you ask us.
 
 ## Questions
 
