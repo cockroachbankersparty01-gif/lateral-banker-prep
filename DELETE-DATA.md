@@ -26,7 +26,7 @@ Ads are served by Google AdMob. To delete or reset your advertising ID, open **S
 
 ## What we keep
 
-Nothing that identifies you. After you delete your account we keep no name, email or progress. The only other record is the anonymous device record used for the free-question limit (a one-way scrambled phone code, the date, free questions used and whether a bonus or access code was used). It isn't linked to you, and it is deleted automatically after 12 months without use, or sooner if you ask us.
+Nothing that identifies you. After you delete your account we keep no name, email or progress. The only other record is the anonymous device record used for the free-question limit (a one-way scrambled phone code, the date, free questions used and whether a bonus or access code was used). It isn't linked to you, and we delete it if you ask us.
 
 ## Questions
 
