@@ -5,8 +5,112 @@
 "final": true,
 "upto": "2026-12-24",
 "updated": "2026-12-25T00:00:00Z",
-"count": 19,
+"count": 30,
 "sections": [
+{
+"h": "Core concepts",
+"items": [
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Money laundering – three stages",
+"desc": "Placement: dirty cash enters the financial system (deposits, buying instruments). Layering: the money is moved through many transactions, accounts and entities to hide its trail. Integration: it comes back looking legitimate, for example as property, business income or loans.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Money mule",
+"desc": "A person who lets their bank account, card or UPI ID be used to receive and pass on criminal money, often for a commission or after being tricked with a fake job, investment or 'digital arrest' scam. Mules help layering. Under PMLA, knowingly assisting is itself money laundering, and RBI's debit-hold SOP and MuleHunter.AI target such accounts.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Red flags of a mule account",
+"desc": "Many inward credits from unrelated people followed by quick withdrawals or transfers out; balance near zero after big flows; new or dormant accounts suddenly active; activity that doesn't match the customer's profile or income; logins from many devices or locations; account opened through agents for students, labourers or the elderly.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Structuring (smurfing)",
+"desc": "Breaking a large cash amount into many smaller deposits, often across branches or accounts, to stay below reporting limits such as the ₹10 lakh cash transaction report. Such patterns must be reported as suspicious even if each deposit is small.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Trade-based money laundering",
+"desc": "Moving value through trade by over- or under-invoicing, multiple invoices for one shipment, fake shipments or misdescribed goods. Banks check prices, parties, shipping documents and routes for red flags.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Hawala and shell companies",
+"desc": "Hawala moves money informally through trusted brokers without any actual transfer, outside the banking system. Shell companies have no real business and are used to hide beneficial owners and move funds – which is why identifying beneficial owners (10% threshold) matters.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Terror financing vs money laundering",
+"desc": "Money laundering hides where criminal money came from; terror financing is about where money – even from legitimate sources – is going. Both are covered by PMLA reporting; designated terrorists' funds are frozen under Section 51A of the UAPA.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Four pillars of a bank's KYC policy",
+"desc": "Customer Acceptance Policy (who the bank will and won't take on, no anonymous or fictitious accounts), Risk Management (risk categorisation and controls), Customer Identification Procedure (verifying identity with OVDs, e-KYC, V-CIP) and Monitoring of Transactions.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "Risk categorisation, CDD and EDD",
+"desc": "Customers are graded low, medium or high risk on identity, location, business and transaction pattern. Customer Due Diligence applies to all; Enhanced Due Diligence (more checks and senior approval) applies to high-risk customers such as PEPs and non-face-to-face high-value relationships; simplified measures may apply to low-risk ones.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "UCIC and ongoing monitoring",
+"desc": "Every customer gets a Unique Customer Identification Code so all their accounts in the bank are seen together. Banks set thresholds and alert scenarios, review high-risk accounts more often, and close or freeze accounts where KYC can't be completed, after due notice.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+},
+{
+"d": "",
+"sec": "Core concepts",
+"h": "'Digital arrest' scams",
+"desc": "Fraudsters pose as police, CBI, customs or RBI officials on video calls, claim the victim is under investigation and force them to transfer money to 'safe' accounts – usually mule accounts. No agency arrests anyone online or asks for money transfers; victims should call 1930 or report at cybercrime.gov.in.",
+"u": "",
+"src": "RBI / FIU-IND",
+"checked": true
+}
+]
+},
 {
 "h": "Legal framework",
 "items": [
