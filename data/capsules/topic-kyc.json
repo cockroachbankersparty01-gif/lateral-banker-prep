@@ -5,7 +5,7 @@
 "final": true,
 "upto": "2026-12-24",
 "updated": "2026-12-25T00:00:00Z",
-"count": 30,
+"count": 31,
 "sections": [
 {
 "h": "Core concepts",
@@ -197,6 +197,15 @@
 "h": "CKYCR and the 14-digit KYC Identifier",
 "desc": "The Central KYC Records Registry is run by CERSAI. Banks upload KYC records and the customer gets a 14-digit KYC Identification Number (KIN), so another regulated entity can download the record instead of collecting documents again.",
 "u": "",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2024-11-06",
+"sec": "Customer due diligence",
+"h": "Account opening with the KYC Identifier (KIN)",
+"desc": "The KYC Identifier is the first reference point: for opening an account, periodic updation or verifying identity, the bank asks the customer for the KIN or finds it in CKYCR, and with consent downloads the KYC record online. It must not ask for the same documents again unless the details have changed, the current address needs verifying, the bank needs to verify identity or address (for example for enhanced due diligence), or the validity of the downloaded documents has lapsed. When the bank gets updated details, it sends them to CKYCR within 7 days; CKYCR then alerts every other entity holding that customer, which must download the update. An existing KYC-compliant customer opening another account in the same bank needs no fresh CDD, as CDD is done at UCIC level.",
+"u": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12746&Mode=0",
 "src": "RBI",
 "checked": true
 }
