@@ -23,12 +23,12 @@ import requests
 from bs4 import BeautifulSoup
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MODELS = [m for m in os.environ.get("GEMINI_VERIFY_MODELS", "gemini-2.5-flash,gemini-flash-latest,gemini-2.5-flash-lite,gemini-flash-lite-latest").split(",") if m]
+MODELS = [m for m in os.environ.get("GEMINI_VERIFY_MODELS", "gemini-3.5-flash,gemini-flash-latest,gemini-flash-lite-latest").split(",") if m]
 DIR = "data/capsules"
 VF = f"{DIR}/verify.json"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36"}
 BATCH = 6
-MAX_CALLS = int(os.environ.get("VERIFY_MAX_CALLS", "60"))   # free-tier friendly; the rest is checked on the next run
+MAX_CALLS = int(os.environ.get("VERIFY_MAX_CALLS", "90"))   # free-tier friendly; the rest is checked on the next run
 
 PROMPT = """You are the fact-checker and editor for a study app for Indian bank officer, lateral-entry and promotion exams.
 Today is {today}. Check each item below. Use Google Search and, when given, the SOURCE TEXT of the official release.
@@ -66,13 +66,20 @@ calls = 0
 used_model = ""
 
 
+SEARCH_OK = [True]
+DEAD = set()
+
+
 def ask(prompt):
-    """Google Search grounding first; if the free grounding quota is used up, check against the official source text only."""
+    """Google Search grounding while the free grounding quota lasts; then check against the official source text."""
     global calls, used_model
     errs = []
-    for tools in ([{"google_search": {}}], None):
+    modes = ([{"google_search": {}}] if SEARCH_OK[0] else None, None) if SEARCH_OK[0] else (None,)
+    for tools in modes:
         for model in MODELS:
-            for attempt in range(2):
+            if model in DEAD:
+                continue
+            for attempt in range(3):
                 calls += 1
                 body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0}}
                 if tools: body["tools"] = tools
@@ -82,11 +89,19 @@ def ask(prompt):
                     c = (r.json().get("candidates") or [{}])[0]
                     used_model = model + ("+search" if tools else "")
                     return "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []))
-                errs.append(f"{model}{'+search' if tools else ''} HTTP {r.status_code}: " + " ".join(r.text.split())[:160])
+                errs.append(f"{model}{'+search' if tools else ''} HTTP {r.status_code}: " + " ".join(r.text.split())[:120])
                 print("  ", errs[-1])
-                if r.status_code in (500, 503) and attempt == 0:
-                    time.sleep(20)
+                if r.status_code in (400, 404):
+                    if not tools: DEAD.add(model)
+                    break
+                if r.status_code == 429 and tools:
+                    SEARCH_OK[0] = False      # grounding quota used up for today
+                    break
+                if attempt < 2:
+                    time.sleep(65 if r.status_code == 429 else 25)   # per-minute limits on the free tier
                     continue
+                break
+            if tools and not SEARCH_OK[0]:
                 break
     raise RuntimeError(errs[-1] if errs else "no model")
 
@@ -145,7 +160,7 @@ def main(args):
                     continue
                 vf[key(x)] = {"v": v, "h": r.get("h", ""), "desc": r.get("desc", ""), "issue": r.get("issue", ""),
                               "on": today, "by": used_model, "cap": cid}
-            time.sleep(4)
+            time.sleep(12)
         # apply remembered verdicts
         n0 = c["count"]
         stats = {"ok": 0, "fix": 0, "drop": 0, "flag": 0, "unchecked": 0}
