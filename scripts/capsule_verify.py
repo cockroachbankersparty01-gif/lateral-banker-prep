@@ -23,7 +23,7 @@ import requests
 from bs4 import BeautifulSoup
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MODELS = [m for m in os.environ.get("GEMINI_VERIFY_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",") if m]
+MODELS = [m for m in os.environ.get("GEMINI_VERIFY_MODELS", "gemini-2.5-flash,gemini-flash-latest,gemini-2.5-flash-lite,gemini-flash-lite-latest").split(",") if m]
 DIR = "data/capsules"
 VF = f"{DIR}/verify.json"
 UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/124 Mobile Safari/537.36"}
@@ -67,25 +67,28 @@ used_model = ""
 
 
 def ask(prompt):
+    """Google Search grounding first; if the free grounding quota is used up, check against the official source text only."""
     global calls, used_model
-    last = ""
-    for model in MODELS:
-        for attempt in range(2):
-            calls += 1
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"x-goog-api-key": KEY, "Content-Type": "application/json"},
-                              json={"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
-                                    "generationConfig": {"temperature": 0}}, timeout=300)
-            if r.status_code == 200:
-                c = (r.json().get("candidates") or [{}])[0]
-                used_model = model
-                return "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []))
-            last = f"{model} HTTP {r.status_code}: " + " ".join(r.text.split())[:200]
-            if r.status_code in (429, 500, 503) and attempt == 0:
-                time.sleep(40)
-                continue
-            break
-    raise RuntimeError(last)
+    errs = []
+    for tools in ([{"google_search": {}}], None):
+        for model in MODELS:
+            for attempt in range(2):
+                calls += 1
+                body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0}}
+                if tools: body["tools"] = tools
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": KEY, "Content-Type": "application/json"}, json=body, timeout=300)
+                if r.status_code == 200:
+                    c = (r.json().get("candidates") or [{}])[0]
+                    used_model = model + ("+search" if tools else "")
+                    return "".join(p.get("text", "") for p in (c.get("content") or {}).get("parts", []))
+                errs.append(f"{model}{'+search' if tools else ''} HTTP {r.status_code}: " + " ".join(r.text.split())[:160])
+                print("  ", errs[-1])
+                if r.status_code in (500, 503) and attempt == 0:
+                    time.sleep(20)
+                    continue
+                break
+    raise RuntimeError(errs[-1] if errs else "no model")
 
 
 def parse(txt):
