@@ -27,7 +27,7 @@ def render(c):
     e = html.escape; topic = c.get("kind") == "topic"; figs = FIGS.get(c["m"], {})
     out = [f"<!doctype html><html><head><meta charset='utf-8'><style>{CSS % {'f': FONT}}</style></head><body>"]
     sub = f"{c['count']} exam-ready points · updated {fdate(c.get('upto',''))}" if topic else f"{c['count']} exam-ready points · {('complete month' if c.get('final') else 'up to ' + fdate(c.get('upto','')))}"
-    if c.get("verified"): sub += f" · fact-checked {fdate(c['verified'])}"
+    if c.get("verified"): sub += f" · checked {fdate(c['verified'])}"
     out.append(f"<div class='cov'><small>LATERAL BANKER PREP · {'SUBJECT' if topic else 'MONTHLY'} CAPSULE</small><h1>{e(c['title'])}</h1><p>{sub}</p></div>")
     for s in c["sections"]:
         out.append(f"<h2>{e(s['h'])} <span>{len(s['items'])}</span></h2>")
@@ -67,7 +67,7 @@ def main(args):
     built = 0
     for m in want:
         c = json.load(open(os.path.join(CAP, m + ".json")))
-        if not args and (not c.get("verified") or (c.get("kind") != "topic" and not c.get("final"))): continue
+        if not args and c.get("kind") != "topic" and not c.get("final"): continue   # a month gets its PDF once complete
         st = stamp(c)
         if not args and idx["pdfs"].get(m, {}).get("data") == st and os.path.exists(os.path.join(OUT, m + ".pdf")): continue
         p = build(c); built += 1
