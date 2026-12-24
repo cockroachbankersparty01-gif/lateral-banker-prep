@@ -394,16 +394,9 @@
  "engage_done": "2026-12-23",
  "sheet_next": 1,
  "auto": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "tries": {
-   "jobs": 1,
-   "quiz": 1,
-   "story": 1,
-   "detail": 1,
-   "lastdate": 1,
-   "cast": 2,
-   "engage": 1,
-   "answer": 1
+   "jobs": 1
   }
  }
 }
