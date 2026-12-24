@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T09:09:35Z",
+"updated": "2026-12-24T09:12:01Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -1019,7 +1019,7 @@
 "at": "2026-12-17",
 "src": "https://sbi.bank.in/web/careers/current-openings",
 "fail_hash": "1e901e85c1a4",
-"tries": 1
+"tries": 2
 },
 "sbi-sco-risk-specialist-2026-11": {
 "dates": {
@@ -1100,7 +1100,32 @@
 },
 "nabard-3092379": {
 "fail_hash": "edbe37b72441",
-"tries": 2
+"tries": 3
+},
+"canara-3093566": {
+"posts": [
+{
+"name": "Internal Ombudsman",
+"scale": "",
+"n": null
+},
+{
+"name": "Chief Digital Officer",
+"scale": "",
+"n": null
+}
+],
+"summary": "Engagement to the posts of Internal Ombudsman and Chief Digital Officer on contract basis.",
+"type": "contract",
+"apply": "Click Here to Download Advertisement or Click here to Apply Online.",
+"checks": {
+"dates": false,
+"total": false,
+"dropped": []
+},
+"hash": "56fd9390a35f",
+"at": "2026-12-24",
+"src": "https://canarabank.bank.in/engagement-to-the-posts-of-internal-ombudsman-and-chief-digital-officer-on-contract-basis"
 }
 }
 }
