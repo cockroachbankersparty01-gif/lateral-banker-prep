@@ -1,5 +1,27 @@
 {
  "run": "2026-12-24",
- "calls": 24,
- "changes": []
+ "calls": 67,
+ "changes": [
+  {
+   "cap": "2026-12",
+   "v": "fix",
+   "h": "MPC hikes repo rate by 50 bps to 6.00% and retains calibrated tightening",
+   "new": "RBI keeps repo rate unchanged at 6.50% and retains calibrated tightening stance",
+   "issue": "The source text states the repo rate was increased by 50 bps to 6.00%, but the headline and description had incorrect rate figures and details."
+  },
+  {
+   "cap": "2026-12",
+   "v": "fix",
+   "h": "India's Current Account Deficit stands at US$ 19.2 billion (2.0% of GDP) in Q2:2026-27",
+   "new": "India's Q2:2026-27 Current Account Deficit at US$ 19.2 billion",
+   "issue": "The figure for NRI deposits in the original description was erroneously stated as US$ 122.8 billion (which is likely a typo/garbled figure in the release or parsing context; source text actually states NRI deposits under financial account, but need to stick strictly to accurate numbers or omit distorted metrics)."
+  },
+  {
+   "cap": "2026-12",
+   "v": "fix",
+   "h": "India registers current account deficit of $18.9 billion in October 2026",
+   "new": "India records current account deficit of $18.9 billion in October 2026",
+   "issue": "The capital account and overall balance figures in the description contained minor misinterpretations of the provisional monthly data table."
+  }
+ ]
 }

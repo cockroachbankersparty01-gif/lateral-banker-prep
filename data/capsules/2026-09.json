@@ -3,7 +3,7 @@
 "title": "September 2026",
 "final": true,
 "upto": "2026-09-30",
-"updated": "2026-12-24T20:03:36Z",
+"updated": "2026-12-24T20:39:12Z",
 "count": 23,
 "sections": [
 {
@@ -12,8 +12,8 @@
 {
 "d": "2026-09-10",
 "sec": "RBI regulation",
-"h": "RBI Recognises Unified Fintech Forum as Self-Regulatory Organisation for FinTech Sector",
-"desc": "The Reserve Bank of India has accorded recognition to the Unified Fintech Forum (UFF) as a Self-Regulatory Organisation in the FinTech Sector (SRO-FT). This follows the recognition of the FinTech Association for Consumer Empowerment (FACE) as the first SRO-FT in August 2024. The framework aims to promote responsible conduct, compliance, and growth within the fintech ecosystem.",
+"h": "Unified Fintech Forum Recognized as Self-Regulatory Organisation in FinTech Sector",
+"desc": "The RBI has recognized the Unified Fintech Forum (UFF) as a Self-Regulatory Organisation in the FinTech Sector (SRO-FT) following an application evaluation against the SRO framework. Earlier, the FinTech Association for Consumer Empowerment (FACE) was recognized as the first SRO-FT.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63566",
 "src": "RBI",
 "checked": true
@@ -21,8 +21,8 @@
 {
 "d": "2026-09-11",
 "sec": "RBI regulation",
-"h": "RBI Issues Draft KYC Amendment Directions for Debit Holds on Money-Mule Accounts",
-"desc": "The Reserve Bank of India has issued draft amendment directions proposing a Standard Operating Procedure for placing temporary debit holds on accounts linked to money-mule activity and cyber fraud. The move follows a directive from the Supreme Court dated August 4, 2026, and applies to commercial banks and urban cooperative banks. Stakeholders and members of the public can submit feedback on the draft directions until October 2, 2026.",
+"h": "RBI Invites Comments on Draft KYC Amendment Directions for Temporary Debit Holds",
+"desc": "The RBI issued draft amendment directions to its KYC Directions, 2025, proposing a Standard Operating Procedure for placing temporary debit holds on accounts linked to money-mules and cyber-fraud, following a Supreme Court order. Comments from stakeholders are invited until October 2, 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63587",
 "src": "RBI",
 "checked": true
@@ -30,32 +30,9 @@
 {
 "d": "2026-09-21",
 "sec": "RBI regulation",
-"h": "RBI Issues Final Basel III Directions on Market Risk Capital for Commercial Banks",
-"desc": "RBI notified the Minimum Capital Requirements for Market Risk Directions, 2026, implementing the Simplified Standardised Approach under revised Basel III standards. The directions take effect from April 1, 2027, aligning market risk guidelines with BCBS norms while intermediate transition scalars remain in place. Key changes clarify the trading book scope under Held for Trading and update interest rate and forex risk charges.",
+"h": "RBI issues Directions on Minimum Capital Requirements for Market Risk under Basel III",
+"desc": "The Reserve Bank of India has issued final directions on Minimum Capital Requirements for Market Risk under Basel III for commercial banks, effective April 1, 2027. The framework adopts the Simplified Standardised Approach to compute capital requirements for market risk and aligns interest rate risk tables with BCBS guidelines. The trading book scope has been aligned with the Held for Trading classification under existing Investment Directions.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63636",
-"src": "RBI",
-"checked": true
-}
-]
-},
-{
-"h": "Forex and markets",
-"items": [
-{
-"d": "2026-09-01",
-"sec": "Forex and markets",
-"h": "Sources of Variation in India’s Foreign Exchange Reserves during April-June 2026",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63494",
-"src": "RBI",
-"checked": false
-},
-{
-"d": "2026-09-15",
-"sec": "Forex and markets",
-"h": "RBI Releases India's Balance of Payments Data for July 2026",
-"desc": "India's current account deficit widened to US$ 7.0 billion in July 2026 compared to US$ 3.2 billion in July 2025. The merchandise trade deficit expanded to US$ 31.7 billion, while services net surplus rose to US$ 17.6 billion. Capital account registered a net inflow of US$ 27.7 billion, resulting in an overall balance surplus of US$ 20.8 billion.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63596",
 "src": "RBI",
 "checked": true
 }
@@ -67,8 +44,8 @@
 {
 "d": "2026-09-25",
 "sec": "Government and schemes",
-"h": "RBI Sets Government of India WMA Limit at ₹50,000 Crore for H2 FY 2026-27",
-"desc": "The Reserve Bank of India fixed the Ways and Means Advances limit for the central government at ₹50,000 crore for October 2026 to March 2027. Fresh market loans may be initiated when the government uses 75 per cent of this limit. WMA advances are charged at the repo rate, while overdrafts are charged at two percent above the repo rate.",
+"h": "Government of India WMA Limit Set at ₹50,000 Crore for H2 FY2026-27",
+"desc": "The Ways and Means Advances (WMA) limit for the Government of India for October 2026 to March 2027 is fixed at ₹50,000 crore. Fresh market loans will be triggered when 75% of the WMA limit is utilised, with interest rates set at the Repo Rate for WMA and 2% above Repo Rate for overdrafts.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63670",
 "src": "RBI",
 "checked": true
@@ -81,18 +58,9 @@
 {
 "d": "2026-09-04",
 "sec": "Banks and NBFCs",
-"h": "Coastal Local Area Bank Limited included in Second Schedule to RBI Act",
-"desc": "The Reserve Bank of India has included Coastal Local Area Bank Limited in the Second Schedule to the Reserve Bank of India Act, 1934. The notification dated July 28, 2026 was officially published in the Gazette of India on August 11, 2026. This status accords the bank scheduled bank privileges and compliance obligations.",
+"h": "Coastal Local Area Bank Limited included in Second Schedule to RBI Act, 1934",
+"desc": "The Reserve Bank of India has added Coastal Local Area Bank Limited to the Second Schedule to the Reserve Bank of India Act, 1934. The inclusion was notified on July 28, 2026, and officially published in the Gazette of India on August 11, 2026. This status accords the institution the standing and privileges of a scheduled bank.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63518",
-"src": "RBI",
-"checked": true
-},
-{
-"d": "2026-09-17",
-"sec": "Banks and NBFCs",
-"h": "RBI Cancels Certificates of Registration of Five NBFCs",
-"desc": "RBI cancelled the Certificate of Registration of five NBFCs under Section 45-IA (6) of the RBI Act, 1934. The affected entities include Dar's Financial Services, Rolta Holding and Finance Corporation, Vasudeo Securities, Parsoli Corporation, and A. C. Choksi Financial Services. Consequently, these companies are prohibited from transacting the business of a non-banking financial institution.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63611",
 "src": "RBI",
 "checked": true
 }
@@ -105,7 +73,7 @@
 "d": "2026-09-04",
 "sec": "Penalties",
 "h": "Hinduja Leyland Finance Limited: ₹6.20 lakh penalty",
-"desc": "The Reserve Bank of India imposed a penalty of ₹6.20 lakh for failing to put in place a Board-approved policy on pricing of microfinance loans and undertaking activities in the nature of synthetic securitisation.",
+"desc": "The penalty was imposed for failing to institute a Board-approved policy on pricing of microfinance loans and undertaking synthetic securitisation activities.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63527",
 "src": "RBI",
 "checked": true
@@ -114,7 +82,7 @@
 "d": "2026-09-04",
 "sec": "Penalties",
 "h": "Equifax Credit Information Services Private Limited: ₹1,19,400 penalty",
-"desc": "The Reserve Bank of India imposed a penalty of ₹1,19,400 on the company for failing to credit compensation to the bank accounts of certain eligible complainants within the prescribed period.",
+"desc": "The penalty was imposed for failure to credit compensation amounts to the bank accounts of eligible complainants within the prescribed period for delayed credit information updation.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63523",
 "src": "RBI",
 "checked": true
@@ -123,7 +91,7 @@
 "d": "2026-09-04",
 "sec": "Penalties",
 "h": "Sammaan Finserve Limited: ₹4.20 lakh penalty",
-"desc": "The Reserve Bank of India imposed a penalty of ₹4.20 lakh on the company for failing to report credit information of its borrower to the Central Repository of Information on Large Credits.",
+"desc": "The penalty was imposed for failing to report credit information of its borrower to the Central Repository of Information on Large Credits.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63522",
 "src": "RBI",
 "checked": true
@@ -132,7 +100,7 @@
 "d": "2026-09-04",
 "sec": "Penalties",
 "h": "CRIF High Mark Credit Information Services Private Limited: ₹6,89,600 penalty",
-"desc": "The Reserve Bank of India imposed a penalty of ₹6,89,600 on the company for failing to credit compensation to eligible complainants' bank accounts within the prescribed period.",
+"desc": "The penalty was imposed for failing to credit compensation to the bank accounts of eligible complainants within the prescribed period for delayed updation of credit information.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63521",
 "src": "RBI",
 "checked": true
@@ -141,7 +109,7 @@
 "d": "2026-09-04",
 "sec": "Penalties",
 "h": "TransUnion CIBIL Limited: ₹26,82,800 penalty",
-"desc": "The Reserve Bank of India imposed a penalty of ₹26,82,800 on the company for failing to credit compensation amounts to the bank accounts of certain eligible complainants within the prescribed period.",
+"desc": "The penalty was imposed for failing to credit compensation amounts to the bank accounts of eligible complainants within the prescribed period for delayed credit information rectification.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63520",
 "src": "RBI",
 "checked": true
@@ -150,7 +118,7 @@
 "d": "2026-09-10",
 "sec": "Penalties",
 "h": "Jilla Sahakari Bank Ltd., Azamgarh, Uttar Pradesh: ₹1.15 lakh penalty",
-"desc": "The penalty was imposed for failing to report credit information of borrowers to all CICs and failing to upload customer KYC records to CKYCR within prescribed timelines.",
+"desc": "The penalty was imposed for non-compliance with RBI directions on 'Membership of Credit Information Companies by Co-operative Banks' and 'Know Your Customer (KYC)'.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63568",
 "src": "RBI",
 "checked": true
@@ -159,7 +127,7 @@
 "d": "2026-09-11",
 "sec": "Penalties",
 "h": "Asset Care & Reconstruction Enterprise Limited: ₹27.30 lakh penalty",
-"desc": "The penalty was imposed under the SARFAESI Act for violating regulatory requirements under RBI directions on Income Recognition regarding the charging of management fees.",
+"desc": "The penalty was imposed for violating regulatory requirements regarding the charging of management fees under directions on 'Income Recognition'.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63583",
 "src": "RBI",
 "checked": true
@@ -168,7 +136,7 @@
 "d": "2026-09-24",
 "sec": "Penalties",
 "h": "KLM Axiva Finvest Limited: ₹2.70 lakh penalty",
-"desc": "The penalty was imposed for failing to pay the surplus amount realised from the auction of pledged gold articles, over and above the loan outstanding, to certain borrowers.",
+"desc": "The penalty was imposed for non-compliance with RBI directions on auction procedures due to the company's failure to pay surplus amounts realised from the auction of pledged gold articles to certain borrowers.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63659",
 "src": "RBI",
 "checked": true
@@ -177,7 +145,7 @@
 "d": "2026-09-24",
 "sec": "Penalties",
 "h": "Hero Fincorp Limited: ₹10 lakh penalty",
-"desc": "The Reserve Bank of India imposed a penalty of ₹10 lakh on Hero Fincorp Limited for non-compliance with Fair Practices Code directions by collecting excess interest from certain loan accounts.",
+"desc": "The monetary penalty was imposed for non-compliance with RBI directions on 'Fair Practices Code for Lenders – Charging of Interest' due to collecting excess interest from certain loan accounts.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63658",
 "src": "RBI",
 "checked": true
@@ -186,7 +154,7 @@
 "d": "2026-09-24",
 "sec": "Penalties",
 "h": "Ola Financial Services Private Limited: ₹3.10 lakh penalty",
-"desc": "The Reserve Bank of India imposed a penalty of ₹3.10 lakh on Ola Financial Services Private Limited for non-compliance with KYC directions by failing to carry out risk categorisation of certain customers.",
+"desc": "The penalty was imposed for non-compliance with RBI directions on 'Know Your Customer (KYC)' after failing to carry out risk categorisation of certain customers.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63657",
 "src": "RBI",
 "checked": true
@@ -199,8 +167,8 @@
 {
 "d": "2026-09-01",
 "sec": "Appointments",
-"h": "RBI appoints Suman Ray as Executive Director effective September 1, 2026",
-"desc": "The Reserve Bank of India has appointed Suman Ray as Executive Director effective September 1, 2026. Prior to this, Ray served as the Regional Director for Maharashtra. In his new role, he will oversee the Deposit Insurance & Credit Guarantee Corporation and the Premises Department.",
+"h": "RBI appoints Suman Ray as new Executive Director",
+"desc": "The Reserve Bank of India has appointed Suman Ray as Executive Director with effect from September 1, 2026. Prior to this promotion, he served as the Regional Director for Maharashtra. In his new position, he will oversee the Deposit Insurance & Credit Guarantee Corporation and the Premises Department.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63491",
 "src": "RBI",
 "checked": true
@@ -213,17 +181,44 @@
 {
 "d": "2026-09-01",
 "sec": "Data and surveys",
-"h": "India's current account deficit widens to $4.2 billion in Q1 2026-27",
-"desc": "India's current account deficit reached $4.2 billion, or 0.5% of GDP, in April-June 2026, up from $3.4 billion a year earlier. The merchandise trade deficit widened to $86.1 billion, while net services receipts rose to $51.6 billion. Remittances under secondary income increased to $42.9 billion, and net foreign direct investment rose to $6.1 billion.",
+"h": "India’s current account deficit widens to US$ 4.2 billion in Q1:2026-27",
+"desc": "India’s current account deficit increased to US$ 4.2 billion (0.5% of GDP) in Q1:2026-27 from US$ 3.4 billion in Q1:2025-26 as the merchandise trade deficit widened to US$ 86.1 billion. Net services receipts grew to US$ 51.6 billion, while remittances rose to US$ 42.9 billion. Foreign exchange reserves depleted by US$ 8.1 billion on a balance of payments basis during the quarter.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63493",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-09-08",
+"sec": "Data and surveys",
+"h": "RBI Launches September 2026 Round of Inflation Expectations Survey of Households",
+"desc": "The RBI has launched the September 2026 round of its Inflation Expectations Survey of Households across 19 cities to capture subjective price movement assessments. The survey gathers qualitative and quantitative responses on price changes and inflation rates to provide useful monetary policy inputs.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63548",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-09-08",
+"sec": "Data and surveys",
+"h": "RBI Launches September 2026 Round of Urban Consumer Confidence Survey",
+"desc": "The RBI has launched the September 2026 round of the Urban Consumer Confidence Survey across 19 cities to gauge household sentiments. It collects qualitative feedback on the general economic situation, employment, price levels, income, and spending to serve as monetary policy inputs.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63547",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-09-08",
+"sec": "Data and surveys",
+"h": "RBI Launches September 2026 Round of Rural Consumer Confidence Survey",
+"desc": "The RBI has launched the September 2026 round of the Rural Consumer Confidence Survey across rural and semi-urban areas in 31 states and UTs. It collects current perceptions and future expectations on economic conditions, employment, prices, income, and spending for monetary policy inputs.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63546",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-09-18",
 "sec": "Data and surveys",
-"h": "RBI Releases Survey on Computer Software and ITES Exports for 2025-26",
-"desc": "India's software services exports, excluding sales via overseas commercial presence, grew 8.2% year-on-year to US$ 221.4 billion during 2025-26. Computer services accounted for over two-thirds of total exports, with BPO services remaining the dominant ITES component. The United States remained the largest destination with a 54.1% share, followed by Europe at 31.8%.",
+"h": "India's software services exports grew 8.2% to $221.4 billion in 2025-26: RBI survey",
+"desc": "According to the RBI survey, India’s software services exports rose 8.2% year-on-year to US$ 221.4 billion during 2025-26, dominated by computer services. The United States remained the top destination with a 54.1% share, followed by Europe at 31.8%. Total software exports including foreign affiliates of Indian companies reached US$ 239.3 billion, up 9.5%.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63625",
 "src": "RBI",
 "checked": true
@@ -231,8 +226,8 @@
 {
 "d": "2026-09-30",
 "sec": "Data and surveys",
-"h": "India’s Net International Investment Position Stands at US$ 220.3 Billion in End-June 2026",
-"desc": "Net claims of non-residents on India increased by US$ 16.5 billion during Q1:2026-27 to reach US$ 220.3 billion at end-June 2026. The ratio of international assets to liabilities dropped to 84.6 per cent from 85.7 per cent in the previous quarter. Reserve assets constituted 55.1 per cent of international financial assets, while debt accounted for 56.9 per cent of external liabilities.",
+"h": "India's Net International Investment Position Deficit Widened to US$ 220.3 Billion in June 2026",
+"desc": "Net claims of non-residents on India increased by US$ 16.5 billion during Q1:2026-27 to reach US$ 220.3 billion at end-June 2026. The ratio of India's international assets to international liabilities moderated to 84.6 per cent, with reserve assets accounting for 55.1 per cent of international financial assets.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63701",
 "src": "RBI",
 "checked": true
@@ -240,8 +235,8 @@
 {
 "d": "2026-09-30",
 "sec": "Data and surveys",
-"h": "India’s External Debt Rises to US$ 778.2 Billion at End-June 2026; Debt-to-GDP at 20.8%",
-"desc": "India's external debt grew by US$ 15.4 billion over end-March 2026 to US$ 778.2 billion at end-June 2026, while the external debt to GDP ratio eased to 20.8 per cent. Long-term debt stood at US$ 624.7 billion, while short-term debt on residual maturity basis represented 43.4 per cent of total debt. US dollar-denominated debt remained the largest share at 54.8 per cent, followed by the Indian rupee at 29.8 per cent.",
+"h": "India's External Debt Stood at US$ 778.2 Billion at End-June 2026",
+"desc": "India's external debt increased by US$ 15.4 billion over end-March 2026 to reach US$ 778.2 billion, while the external debt-to-GDP ratio moderated to 20.8 per cent. US dollar-denominated debt remained the largest component at 54.8 per cent, followed by the Indian rupee at 29.8 per cent.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63700",
 "src": "RBI",
 "checked": true
