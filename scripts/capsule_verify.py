@@ -38,7 +38,8 @@ For each item decide:
   "h" (max 18 words) and "desc" (2-4 short sentences, own words, no marketing language). Keep the same topic.
 - "drop": the main claim is false, cannot be verified from official or reliable news sources, duplicates another item,
   or is not useful for banking exams.
-Status words matter: say "proposed", "draft" or "deferred" if something is not in force. Do not invent numbers.
+If SOURCE TEXT is given it is the official release and is authoritative: never contradict it, and do not
+"fix" an item to numbers that are not in it. Status words matter: say "proposed", "draft" or "deferred" if something is not in force. Do not invent numbers.
 Return JSON only, no markdown: [{{"i":<index>,"verdict":"ok|fix|drop","h":"","desc":"","issue":"<short reason if fix/drop>"}}]
 ITEMS:
 {block}"""
@@ -112,6 +113,19 @@ def parse(txt):
     return json.loads(m.group(0)) if m else []
 
 
+def nums(t):
+    return set(re.findall(r"\d+(?:\.\d+)?", t.replace(",", "")))
+
+
+def safe_fix(x, r, src, searched):
+    """A correction may not bring in numbers that neither the official source nor the original text has
+    (unless Gemini checked it with Google Search and there is no official source to hold it to)."""
+    new = {n for n in nums(r.get("h", "") + " " + r.get("desc", "")) if len(n) >= 2 or "." in n}
+    if src:
+        return new <= nums(src)
+    return searched or new <= nums(x.get("h", "") + " " + x.get("desc", ""))
+
+
 def good_text(h, d):
     return 15 <= len(h) <= 170 and 60 <= len(d) <= 900 and not re.search(r"(?i)as an ai|i cannot|\[|\]|http", h + d)
 
@@ -120,6 +134,7 @@ def check(items, today):
     block = []
     for i, x in enumerate(items):
         src = source_text(x.get("u", ""))
+        x["_src"] = src
         block.append(f"[{i}] date {x.get('d') or 'n/a'} | source {x.get('src', '')} {x.get('u', '')}\nH: {x['h']}\nDESC: {x.get('desc', '')}"
                      + (f"\nSOURCE TEXT: {src}" if src else ""))
     return parse(ask(PROMPT.format(today=today, block="\n\n".join(block))))
@@ -146,6 +161,8 @@ def main(args):
             try:
                 res = check(batch, today)
             except Exception as e:
+                for x in batch:
+                    x.pop("_src", None)
                 print(cid, "verify failed:", e)
                 break
             for r in res:
@@ -154,12 +171,18 @@ def main(args):
                 except Exception:
                     continue
                 v = r.get("verdict")
-                if v == "fix" and not good_text(r.get("h", ""), r.get("desc", "")):
-                    v = "flag"          # correction unusable: keep original, report it
+                src = x.pop("_src", "")
+                searched = used_model.endswith("+search")
+                if v == "fix" and not (good_text(r.get("h", ""), r.get("desc", "")) and safe_fix(x, r, src, searched)):
+                    v = "flag"          # correction unusable or unsupported: keep original, report it for our team
+                if v == "drop" and (src or not searched):
+                    v = "flag"          # never drop an item built from an official release, or without a search check
                 if v not in ("ok", "fix", "drop", "flag"):
                     continue
                 vf[key(x)] = {"v": v, "h": r.get("h", ""), "desc": r.get("desc", ""), "issue": r.get("issue", ""),
                               "on": today, "by": used_model, "cap": cid}
+            for x in batch:
+                x.pop("_src", None)
             time.sleep(12)
         # apply remembered verdicts
         n0 = c["count"]

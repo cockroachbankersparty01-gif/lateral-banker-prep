@@ -12,12 +12,11 @@
 {
 "d": "2026-12-04",
 "sec": "Monetary policy",
-"h": "RBI keeps repo rate unchanged at 6.50% and retains calibrated tightening stance",
-"desc": "The Monetary Policy Committee voted to keep the policy repo rate unchanged at 6.50% along with the SDF, MSF, and Bank Rates. The committee retained its calibrated tightening stance to address inflation risks, noting real GDP growth of 7.9% in Q2:2026-27.",
+"h": "MPC hikes repo rate by 50 bps to 6.00% and retains calibrated tightening",
+"desc": "The Monetary Policy Committee voted to raise the policy repo rate by 50 basis points to 6.00%, adjusting the SDF rate to 5.75% and the MSF and Bank Rate to 6.25%. The committee decided to retain the stance of calibrated tightening to address inflation risks. The resolution noted that Indian real GDP grew by 7.9% in Q2:2026-27, supported by private consumption and investment.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
 "src": "RBI",
-"checked": true,
-"verified": "2026-12-24"
+"checked": true
 }
 ]
 },
@@ -307,25 +306,22 @@
 {
 "d": "2026-12-01",
 "sec": "Data and surveys",
-"h": "India's Q2:2026-27 Current Account Deficit at US$ 19.2 billion",
-"desc": "India's current account deficit stood at US$ 19.2 billion or 2.0% of GDP in Q2:2026-27. Net services receipts rose to US$ 53.9 billion, while foreign exchange reserves increased by US$ 74.9 billion on a BoP basis.",
+"h": "India's Current Account Deficit stands at US$ 19.2 billion (2.0% of GDP) in Q2:2026-27",
+"desc": "India's current account deficit stood at US$ 19.2 billion (2.0% of GDP) in Q2:2026-27 compared to US$ 18.8 billion a year ago. The merchandise trade deficit narrowed slightly to US$ 88.6 billion, while net services receipts rose to US$ 53.9 billion. Foreign exchange reserves saw an accretion of US$ 74.9 billion on a BoP basis during the quarter.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095",
 "src": "RBI",
-"checked": true,
-"verified": "2026-12-24"
+"checked": true
 },
 {
 "d": "2026-12-10",
 "sec": "Data and surveys",
-"h": "India records current account deficit of $18.9 billion in October 2026",
-"desc": "India registered a provisional current account deficit of $18.9 billion in October 2026. Merchandise exports reached $50.4 billion against imports of $90.0 billion, yielding a trade deficit of $39.6 billion.",
+"h": "India registers current account deficit of $18.9 billion in October 2026",
+"desc": "Preliminary Balance of Payments data shows India recorded a current account deficit of $18.9 billion in October 2026. Merchandise exports stood at $50.4 billion against imports of $90.0 billion, resulting in a trade deficit of $39.6 billion. The capital account registered a net outflow of $2.2 billion, leading to an overall deficit of $21.1 billion.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64172",
 "src": "RBI",
-"checked": true,
-"verified": "2026-12-24"
+"checked": true
 }
 ]
 }
-],
-"verified": "2026-12-24"
+]
 }
