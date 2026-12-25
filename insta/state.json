@@ -9,10 +9,10 @@
   "bom-3090465": 2,
   "pnb-so-hrp-2026-27": 2,
   "sbi-3089384": 2,
-  "nhb-3092077": 1,
+  "nhb-3092077": 2,
   "nabard-3092379": 2,
-  "sbi-crpd-sco-2026-27-26-2026-11": 1,
-  "canara-3093566": 1
+  "sbi-crpd-sco-2026-27-26-2026-11": 2,
+  "canara-3093566": 2
  },
  "log": [
   {
@@ -377,6 +377,12 @@
    "slot": "countdown",
    "id": "18118833818626832",
    "link": "https://www.instagram.com/reel/DhVmDC1gIFM/"
+  },
+  {
+   "at": "2026-12-25T07:23+05:30",
+   "slot": "jobs",
+   "id": "18135105062477107",
+   "link": "https://www.instagram.com/p/DhWpFY1iTQ0/"
   }
  ],
  "rbi_done": [
