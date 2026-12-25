@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T09:12:01Z",
+"updated": "2026-12-25T09:19:01Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -1002,24 +1002,27 @@
 "src": "https://www.indianbank.in"
 },
 "sbi-crpd-sco-2026-27-31": {
-"dates": {
-"start": "2026-11-20",
-"last": "2026-12-10"
-},
-"advt": "CRPD/SCO/2026-27/31",
-"summary": "Specialist Cadre Officer · Regular · Apply online by 10 Dec 2026",
+"posts": [
+{
+"name": "Specialist Cadre Officer",
+"scale": "",
+"n": null
+}
+],
+"advt": "CRPD/SCO/2026-27/32",
+"summary": "Specialist Cadre Officer posts on regular basis · apply by 30 Dec 2026",
 "type": "regular",
-"apply": "Apply online through the Bank's careers portal from 20.11.2026 to 10.12.2026.",
+"apply": "Apply online through the SBI careers portal. Registration is extended until 30.12.2026.",
 "checks": {
-"dates": true,
+"dates": false,
 "total": false,
-"dropped": []
+"dropped": [
+"last≠list"
+]
 },
-"hash": "414c4e9e55e3",
-"at": "2026-12-17",
-"src": "https://sbi.bank.in/web/careers/current-openings",
-"fail_hash": "1e901e85c1a4",
-"tries": 2
+"hash": "1e901e85c1a4",
+"at": "2026-12-25",
+"src": "https://sbi.bank.in/web/careers/current-openings"
 },
 "sbi-sco-risk-specialist-2026-11": {
 "dates": {
@@ -1126,6 +1129,47 @@
 "hash": "56fd9390a35f",
 "at": "2026-12-24",
 "src": "https://canarabank.bank.in/engagement-to-the-posts-of-internal-ombudsman-and-chief-digital-officer-on-contract-basis"
+},
+"bob-3094200": {
+"dates": {
+"notified": "2026-12-25",
+"start": "2026-12-25",
+"last": "2027-01-14"
+},
+"posts": [
+{
+"name": "Deputy Chief Financial Officer (Dy. CFO)",
+"scale": "",
+"n": 1
+},
+{
+"name": "Deputy Chief Risk Officer (Dy. CRO)",
+"scale": "",
+"n": 1
+}
+],
+"cats": {
+"UR": 2
+},
+"advt": "BOB/HRM/REC/ADVT/2026/25",
+"summary": "2 posts · Dy. CFO & Dy. CRO · CA or Graduate/Postgraduate + 15 yrs exp · Apply by 14 Jan 2027",
+"education": "Dy. CFO: Chartered Accountant (CA); Dy. CRO: Graduate / Postgraduate in any discipline.",
+"experience": "Dy. CFO: Min 15 yrs in financial operations (min 10 yrs in Banks/FIs, 5 yrs at Senior Management in RBI-regulated entity); Dy. CRO: Min 15 yrs in Financial Sector (5 yrs in Risk Management/Analytics/ICAAP etc. in RBI-regulated entity, 3 yrs at Senior Management/Leadership).",
+"age": "As on 01.12.2026: Dy. CFO: Max 55 yrs; Dy. CRO: Max 50 yrs",
+"posting": "Tentative posting at Mumbai; liable for transfer anywhere within India.",
+"fee": "Nil",
+"pay": "Based on qualifications, experience, overall suitability, last drawn salary, and market benchmark.",
+"selection": "Application Scrutiny, Online Test / Psychometric Test (if conducted), followed by Personal Interview / GD.",
+"type": "contract (3 years, extendable up to 2 additional years)",
+"apply": "Apply online at www.bankofbaroda.bank.in under Careers -> Current Opportunities. Upload resume, DOB proof, educational certificates, experience documents, photograph, and signature as prescribed.",
+"checks": {
+"dates": true,
+"total": true,
+"dropped": []
+},
+"hash": "bb2838cb62d2",
+"at": "2026-12-25",
+"src": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-Dy-CFO-Dy-CRO-24-25.pdf"
 }
 }
 }
