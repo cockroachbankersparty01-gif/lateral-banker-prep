@@ -456,6 +456,12 @@
    "slot": "engage",
    "id": "17962876734329974",
    "link": "https://www.instagram.com/p/DhanVFdjvqV/"
+  },
+  {
+   "at": "2026-12-26T21:33+05:30",
+   "slot": "countdown",
+   "id": "18422527357092729",
+   "link": "https://www.instagram.com/reel/DhavIoeOkIM/"
   }
  ],
  "rbi_done": [
@@ -510,7 +516,7 @@
   "psb-3086094": "2026-12-19",
   "psb-3086094@today": "2026-12-19"
  },
- "countdown_done": "2026-12-25",
+ "countdown_done": "2026-12-26",
  "lesson_next": 7,
  "lesson_done": "2026-12-26",
  "fact_done": [
