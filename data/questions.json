@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-19T22:18:25Z",
-"count": 319,
+"updated": "2026-12-26T22:22:43Z",
+"count": 385,
 "questions": [
 {
 "id": "ai-2448384a6a7a",
@@ -6251,6 +6251,1307 @@
 ],
 "lv": "Hard",
 "added": "2026-12-19"
+},
+{
+"id": "ai-896e9b07662c",
+"q": "Which of the following best defines 'Whistleblower Policy' in the context of corporate governance in commercial banks as mandated by regulatory guidelines?",
+"o": [
+"A formal mechanism allowing employees and directors to report unethical behavior, malpractices, or violations without fear of victimization.",
+"An internal audit process conducted quarterly to detect cash shortages in branch operations.",
+"A public relations strategy deployed to communicate financial results to institutional investors.",
+"A statutory requirement under the Banking Regulation Act to report non-performing assets directly to the Ministry of Finance."
+],
+"a": 0,
+"e": "A Whistleblower Policy is a crucial corporate governance tool mandated for banks to provide a confidential channel for employees and stakeholders to report unethical practices, fraud, or violations of law while ensuring protection against retaliation. RBI guidelines and companies law emphasize robust whistleblower mechanisms as part of effective internal controls.",
+"src": "RBI Corporate Governance Guidelines / Companies Act, 2013",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-9dfe63e2b251",
+"q": "Under the RBI Master Directions on Frauds - Classification and Reporting, within how many days must a bank classify an account as fraud from the date of detection?",
+"o": [
+"Within 7 days",
+"Within 30 days",
+"Within 60 days",
+"Within 90 days"
+],
+"a": 1,
+"e": "As per RBI Master Directions on Frauds (Classification and Reporting by commercial banks and FIs), banks are required to examine accounts and reach a conclusion regarding fraud classification within a maximum period of 30 days from the date of detection of the anomaly or furnishing of forensic audit reports.",
+"src": "RBI Master Directions on Frauds - Classification and Reporting",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-c23cd49363f7",
+"q": "What is the primary objective of establishing a Board-level 'Special Committee for Monitoring of Large NPA Accounts' in scheduled commercial banks?",
+"o": [
+"To sanction fresh credit limits exceeding 100 crores to corporate borrowers.",
+"To exclusively monitor and review accounts with large non-performing assets (NPAs) of Rs. 1 crore and above to detect early warning signals and pursue recovery.",
+"To decide internal transfer policies for clerical cadre employees.",
+"To fix interest rates on savings bank accounts independently of RBI repo rates."
+],
+"a": 1,
+"e": "RBI guidelines require banks to constitute a Special Committee of the Board for monitoring recovery of large NPAs of Rs. 1 crore and above. This committee focuses intensely on resolution strategies, legal proceedings, and identifying fraud risks in high-value stressed accounts.",
+"src": "RBI Master Directions on Lending and Asset Quality / Corporate Governance",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-d8940f4c6449",
+"q": "Under the Prevention of Money Laundering Act (PMLA), 2002, which of the following records must banks maintain and preserve for a prescribed period?",
+"o": [
+"Only records of cash transactions exceeding Rs. 10 Lakhs.",
+"Records of all domestic transactions of any value indefinitely.",
+"Records of all transactions (both domestic and cross-border) and customer identification records for at least five years after the business relationship has ended or account has been closed.",
+"Only records pertaining to politically exposed persons (PEPs)."
+],
+"a": 2,
+"e": "Section 12 of the PMLA, 2002, read with RBI KYC Master Directions, mandates that banks maintain records of all transactions and customer identification documents for at least five years from the date of cessation of the transaction or termination of the business relationship.",
+"src": "Prevention of Money Laundering Act (PMLA), 2002 / RBI Master Directions on KYC",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-69e678d8e817",
+"q": "In the governance structure of a banking company incorporated in India, what proportion of the Board of Directors must comprise 'Independent Directors' as per the Banking Regulation Act, 1949 and SEBI LODR Regulations?",
+"o": [
+"At least one-third of the total directors",
+"Exactly 50% of the total directors",
+"Not less than two-thirds or a specified majority depending on whether the chairperson is executive or non-executive",
+"At least 75% of the total directors"
+],
+"a": 2,
+"e": "Under RBI instructions and SEBI (Listing Obligations and Disclosure Requirements) Regulations, if the chairperson of the board is a non-executive director, at least one-third of the board should comprise independent directors; if the chairperson is an executive director, at least half of the board must comprise independent directors to ensure sound governance.",
+"src": "RBI Guidelines on Corporate Governance in Banks / SEBI LODR Regulations",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-b273a5f2c874",
+"q": "What is meant by 'Quid Pro Quo' bribery in the context of banking ethics and employee conduct?",
+"o": [
+"An accidental leakage of proprietary bank data to a third party.",
+"An exchange of favors, where an official grants credit or relaxes norms in direct return for personal gratification, gifts, or kickbacks.",
+"A situation where two bank branches compete for the same corporate deposit.",
+"A supervisory penalty imposed by RBI for non-compliance with statutory liquidity ratios."
+],
+"a": 1,
+"e": "'Quid Pro Quo' means 'something for something'. In banking ethics, it refers to corrupt practices where a bank officer abuses their discretionary lending powers to grant undue benefits in exchange for personal bribes, commissions, or future employment.",
+"src": "Indian Banks' Association (IBA) Code of Conduct / Bank Ethics Manuals",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-8a1605ee7a64",
+"q": "Under RBI guidelines on 'Central Fraud Registry' (CFR), what is the primary purpose of this digital database?",
+"o": [
+"To publish the names of all willful defaulters in national newspapers daily.",
+"To enable banks to share and check data regarding fraudsters, unscrupulous borrowers, and suspect entities before sanctioning credit facilities.",
+"To store digital signatures of all account holders for signature verification.",
+"To calculate the daily capital adequacy ratio of individual bank branches."
+],
+"a": 1,
+"e": "The Central Fraud Registry is a web-based searchable database maintained by RBI (CIBIL/RBI platform) that contains details of frauds reported by banks. Banks are mandated to scrub applicant data against this registry to prevent multiple financing and credit fraud.",
+"src": "RBI Master Directions on Frauds - Central Fraud Registry",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-59ee3abc401b",
+"q": "Which committee's recommendations formed the bedrock of the corporate governance framework for banks in India, emphasizing the separation of ownership and management and empowering audit committees?",
+"o": [
+"Narasimham Committee",
+"Dr. P. J. Nayak Committee",
+"Ghosh Committee",
+"Verma Committee"
+],
+"a": 1,
+"e": "The 'Committee to Review Governance of Boards of Banks in India' headed by Dr. P. J. Nayak (2014) made comprehensive recommendations on reforming bank boards, improving independence, strengthening risk management, and aligning governance standards across public and private sector banks.",
+"src": "P. J. Nayak Committee Report on Governance of Boards of Banks in India",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-b64891628f6b",
+"q": "What distinguishes 'Forensic Audit' from a 'Statutory Audit' in the investigation of bank frauds?",
+"o": [
+"Statutory audits are conducted by RBI, whereas forensic audits are conducted by the police.",
+"Forensic audits are specialized investigations aimed at gathering evidence specifically for legal proceedings and fraud reconstruction, whereas statutory audits review general financial statements for compliance and true-and-fair presentation.",
+"Forensic audits are mandatory annually for all rural branches, while statutory audits are optional.",
+"There is no functional difference; both terms are used interchangeably under company law."
+],
+"a": 1,
+"e": "While statutory audits focus on verifying annual financial statements to ensure they present a true and fair view, forensic audits are in-depth, specialized investigations triggered when fraud or financial irregularity is suspected, designed to trace fund diversion and build evidentiary proof for courts.",
+"src": "RBI Guidelines on Forensic Audits / Institute of Chartered Accountants of India (ICAI) Standards",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-15fbfcd8e0bc",
+"q": "Under RBI norms, what is the mandatory composition requirement for the 'Audit Committee of the Board' (ACB) in commercial banks?",
+"o": [
+"It must comprise exclusively executive directors of the bank.",
+"It must consist of minimum three directors, with the majority being independent directors, and chaired by an independent director.",
+"It must include representatives from the Ministry of Finance and trade unions.",
+"It can be chaired by the Managing Director & CEO of the bank."
+],
+"a": 1,
+"e": "RBI guidelines and the Companies Act require the Audit Committee of the Board to be comprised solely or predominantly of non-executive/independent directors to maintain objectivity in overseeing financial reporting, internal controls, and audit findings.",
+"src": "RBI Guidelines on Audit Committees of Boards / Companies Act, 2013",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-1abcfecdc2d2",
+"q": "What is meant by the term 'Cooling-off Period' in the context of appointing Statutory Central Auditors (SCAs) for banks under RBI guidelines?",
+"o": [
+"The mandatory vacation leave period granted to bank branch managers during summer.",
+"The mandatory gap period required before an audit firm or auditor can be re-appointed after completing their tenure, to ensure independence and prevent familiarity threat.",
+"The time given to a borrower to repay an overdue installment before legal action.",
+"The duration for which bank accounts remain dormant before transfer to the DEA Fund."
+],
+"a": 1,
+"e": "As per RBI guidelines on appointment of Statutory Central Auditors (SCAs)/Statutory Auditors (SAs) of Commercial Banks, an audit firm completing its tenure is subject to a cooling-off period of six years before it can be considered for re-appointment, ensuring professional independence.",
+"src": "RBI Guidelines for Appointment of Statutory Central Auditors (SCAs)/Statutory Auditors (SAs)",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-fbc7435927df",
+"q": "Which of the following is considered an 'Early Warning Signal' (EWS) that should alert a bank's risk management system to potential fraud or stress in a corporate loan account?",
+"o": [
+"Regular payment of equated monthly installments (EMIs) ahead of schedule.",
+"Sudden diversion of funds to subsidiary companies, frequent changes in auditors, or unexplained delays in submission of stock statements.",
+"Increase in retail customer deposit base in rural branches.",
+"Timely renewal of working capital limits with increased collateral."
+],
+"a": 1,
+"e": "RBI framework on Early Warning Signals (EWS) and Red Flagged Accounts (RFAs) lists indicators such as frequent resignation of key personnel, frequent changes of auditors, diversion of funds, non-submission of stock statements, and sudden deterioration in financial ratios as EWS of impending fraud.",
+"src": "RBI Framework for Dealing with Loan Frauds / EWS Guidelines",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-0172da078434",
+"q": "Under the RBI framework, what is a 'Red Flagged Account' (RFA)?",
+"o": [
+"An account that has generated high fee-based income for the branch.",
+"An account where suspicion of fraudulent activity is writ large and corroborated by one or more Early Warning Signals, warranting rigorous investigation before classification as fraud.",
+"An account belonging to a customer residing in a high-risk geographical zone.",
+"An account that has remained in the SMA-0 category for more than 30 days."
+],
+"a": 1,
+"e": "A Red Flagged Account (RFA) is one where suspicions of fraudulent activity are flagged based on Early Warning Signals (EWS). It serves as an intermediate stage between normal monitoring and formal fraud classification, requiring immediate forensic audit and collaborative checking by lenders.",
+"src": "RBI Master Directions on Frauds - Framework for RFAs",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-36fd2ab4fc47",
+"q": "What is the legal and ethical implication of 'Insider Trading' within the banking sector?",
+"o": [
+"Buying or selling bank shares based on unpublished price-sensitive information (UPSI), leading to unfair market advantage and breach of fiduciary duty.",
+"Trading foreign currency at interbank market rates during official trading hours.",
+"Providing preferential interest rates on loans to internal bank employees.",
+"Transferring funds between different accounts of the same customer within the bank."
+],
+"a": 0,
+"e": "Insider trading involves dealing in securities while in possession of Unpublished Price Sensitive Information (UPSI). In banks, senior executives or directors possessing confidential information regarding impending credit defaults, mergers, or financial results commit an ethical and statutory offense under SEBI regulations if they trade on such data.",
+"src": "SEBI (Prohibition of Insider Trading) Regulations / Banking Regulations",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-6f2d309babb3",
+"q": "Under the RBI Master Directions on Frauds, who is empowered to declare an account as a 'Willful Defaulter'?",
+"o": [
+"The local police station where the borrower's factory is located.",
+"A Committee of higher functionaries (headed by the Executive Director or equivalent) of the bank after examining evidence of default, fund diversion, or siphoning.",
+"The Chief Manager of the processing branch.",
+"The Reserve Bank of India directly without bank intervention."
+],
+"a": 1,
+"e": "As per RBI Master Directions on Willful Defaulters, the identification of a willful defaulter is made by a committee headed by an Executive Director and comprising two other senior officials of the rank of GM/DGM, after giving the borrower a proper opportunity to represent their case.",
+"src": "RBI Master Directions on Willful Defaulters",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-112e009b6051",
+"q": "Which of the following best describes 'Operational Risk' associated with internal fraud in banks under the Basel framework?",
+"o": [
+"Risk of loss resulting from inadequate or failed internal processes, people, and systems or from external events, including intentional internal fraud and theft.",
+"Risk arising from sudden fluctuations in foreign exchange rates.",
+"Risk of borrower default due to macroeconomic downturns.",
+"Risk of regulatory penalties for failing to maintain the Cash Reserve Ratio (CRR)."
+],
+"a": 0,
+"e": "Under Basel III guidelines, Operational Risk is defined as the risk of loss resulting from inadequate or failed internal processes, people, and systems or from external events. This definition explicitly includes legal and fraud risk (both internal and external fraud).",
+"src": "Basel III Guidelines / RBI Master Circular on Basel III Capital Regulations",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-a75731ede701",
+"q": "What is the ethical principle of 'Conflict of Interest' in banking operations?",
+"o": [
+"When two bank branches have a dispute over business jurisdiction.",
+"A situation where a bank officer's personal, family, or financial interests interfere, or appear to interfere, with their ability to act in the best interests of the bank and its customers.",
+"When a bank's lending rate differs from the RBI repo rate.",
+"Disagreements between the statutory auditor and internal audit teams."
+],
+"a": 1,
+"e": "Conflict of interest occurs when an employee's personal interests clash with their professional duties—for instance, sanctioning a loan to a relative's firm without disclosing the relationship. Codes of ethics require mandatory disclosure and recusal from such decision-making processes.",
+"src": "IBA Code of Ethics / Bank Conduct Rules",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-2808c3515324",
+"q": "Under the Prevention of Corruption Act, 1988 (as amended), what is the legal exposure of public sector bank (PSB) officers regarding discretionary financial decisions?",
+"o": [
+"They enjoy absolute immunity from prosecution for any loan that turns into an NPA.",
+"They can be prosecuted if there is evidence that pecuniary advantage or corrupt motive was involved, distinguishing criminal misconduct from bonafide commercial errors of judgment.",
+"They are exempt from investigation by anti-corruption bureaus if the loan amount is under Rs. 10 crores.",
+"They are personally liable to pay 100% of the defaulted amount from their personal assets."
+],
+"a": 1,
+"e": "Section 13 of the Prevention of Corruption Act deals with criminal misconduct by public servants (including PSB officers). Courts and statutory guidelines distinguish between bonafide commercial judgment errors (which are protected) and decisions tainted by corrupt motives, kickbacks, or dishonest intentions.",
+"src": "Prevention of Corruption Act, 1988 / Central Vigilance Commission (CVC) Guidelines",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-eb37061d5150",
+"q": "What is the primary role of the 'Chief Vigilance Officer' (CVO) in a scheduled commercial bank?",
+"o": [
+"To manage the treasury operations and foreign exchange desk.",
+"To act as an advisor to the CMD/CEO in all matters relating to vigilance, corruption, integrity, and conducting investigations into complaints against staff members.",
+"To conduct statutory audits of branch accounts at the end of each financial year.",
+"To formulate marketing strategies for retail liability products."
+],
+"a": 1,
+"e": "The CVO functions as an extension of the Central Vigilance Commission (CVC) within the bank. Their role includes formulating preventive vigilance measures, investigating corruption complaints, and processing disciplinary actions against erring employees with complete independence.",
+"src": "Central Vigilance Commission (CVC) Act, 2003 / CVO Guidelines",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-98ce9322738b",
+"q": "Under RBI guidelines on 'Cyber Security Framework in Banks', what is the governance requirement regarding the appointment of a specialized committee?",
+"o": [
+"Banks must establish a Board-approved Cyber Security Policy and a dedicated Committee of the Board or Information Security Committee to oversee cyber risk.",
+"Cyber security matters must be handled exclusively by branch security guards.",
+"Banks are permitted to outsource all cyber security monitoring to foreign entities without oversight.",
+"No committee is required if the bank's IT infrastructure is fully cloud-hosted."
+],
+"a": 0,
+"e": "RBI guidelines on Cyber Security Framework mandate that banks must have a comprehensive, Board-approved cyber security policy, a dedicated Information Security Committee, and a Chief Information Security Officer (CISO) to protect against digital fraud and cyber threats.",
+"src": "RBI Master Direction - Information Security, Electronic Banking, Technology Risk and Cyber Fraud",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-fd1dee23d6b2",
+"q": "What is the regulatory restriction imposed on entities declared as 'Willful Defaulters' regarding access to financial markets and institutional credit?",
+"o": [
+"They are allowed to raise funds through public equity issues but barred from bank loans.",
+"No additional facilities can be granted by any bank or financial institution, and they are barred from accessing institutional finance for floating new ventures for 5 years after removal from the list.",
+"They can borrow freely from cooperative banks but not commercial banks.",
+"They face no restrictions if they clear 10% of the outstanding dues."
+],
+"a": 1,
+"e": "As per RBI instructions on Willful Defaulters, no additional credit facilities shall be granted to any listed willful defaulter by any bank or financial institution. Furthermore, the entrepreneurs/promoters behind such entities are barred from institutional finance for floating new ventures for 5 years.",
+"src": "RBI Master Directions on Willful Defaulters",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-7c2085dcc10b",
+"q": "In the context of bank fraud risk management, what does the term 'Siphoning of Funds' specifically signify?",
+"o": [
+"Transfer of borrowed funds to a separate bank account to earn higher interest before repayment.",
+"Utilization of loan funds for purposes substantially different from those for which the facility was sanctioned, or deployment of funds out of the borrowing entity for unauthorized personal or corporate gains.",
+"Routine payment of statutory taxes using working capital limits.",
+"An automated sweep-in transfer from a savings account to a fixed deposit."
+],
+"a": 1,
+"e": "Siphoning of funds occurs when borrowed funds are diverted or utilized for purposes other than the sanctioned objective, or extracted out of the borrowing entity for personal/unrelated benefits, severely impairing the borrowing company's capacity to service debt.",
+"src": "RBI Master Directions on Frauds / Willful Defaulters",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-187f9addc6fe",
+"q": "What ethical and legal responsibility does a bank officer have when encountering a transaction that triggers alerts under the Anti-Money Laundering (AML) monitoring system?",
+"o": [
+"Ignore the alert if the customer is a high-net-worth individual (HNI).",
+"Immediately alert the customer to withdraw their funds before an investigation starts.",
+"Examine the transaction, seek necessary clarifications/documents from the customer, and if suspicious, report it as a Suspicious Transaction Report (STR) to the Financial Intelligence Unit - India (FIU-IND) without tipping off the customer.",
+"Transfer the balance to the bank's profit account."
+],
+"a": 2,
+"e": "Under PMLA and RBI KYC Master Directions, banks must maintain strict confidentiality (no 'tipping off') and file Suspicious Transaction Reports (STRs) with FIU-IND when transactions appear unusual, lack economic rationale, or suggest proceeds of crime.",
+"src": "Prevention of Money Laundering Act (PMLA) / FIU-IND Reporting Guidelines",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-bb24e5903460",
+"q": "What is the governance significance of the 'Three Lines of Defence' model in risk management and fraud prevention within commercial banks?",
+"o": [
+"It outlines three tiers of security guards posted at bank branch entrances.",
+"It establishes a structured risk governance framework comprising operational management (1st line), risk management and compliance functions (2nd line), and internal audit (3rd line).",
+"It defines the three levels of judicial appeal available against RBI penalties.",
+"It represents the three types of capital required under Basel norms."
+],
+"a": 1,
+"e": "The 'Three Lines of Defence' model is a globally recognized risk governance framework. Line 1 (Business operations/frontline) owns and manages risks; Line 2 (Risk management and compliance) oversees and monitors risk; Line 3 (Internal audit) provides independent assurance on the effectiveness of governance and controls.",
+"src": "Basel Committee on Banking Supervision (BCBS) Corporate Governance Principles",
+"t": "Ethics, corporate governance and fraud risk management in banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-4af834f56f49",
+"q": "Under Section 13(2) of the SARFAESI Act, 2002, how many days' notice must a secured creditor give to a defaulting borrower to discharge liabilities before initiating enforcement measures?",
+"o": [
+"30 days",
+"45 days",
+"60 days",
+"90 days"
+],
+"a": 2,
+"e": "Section 13(2) of the SARFAESI Act specifies that the secured creditor may require the borrower by notice in writing to discharge in full his liabilities within 60 days from the date of notice. Failure to do so enables enforcement actions under Section 13(4).",
+"src": "SARFAESI Act, 2002, Section 13(2)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-d8501e21de4c",
+"q": "Under Section 31 of the SARFAESI Act, 2002, the provisions of the Act do NOT apply to which of the following categories of security interest?",
+"o": [
+"Mortgage on commercial immovable property",
+"Hypothecation of movable plant and machinery",
+"Any security interest created in agricultural land",
+"Pledge of shares held by corporate guarantors"
+],
+"a": 2,
+"e": "Section 31(i) of the SARFAESI Act clearly states that the provisions of this Act shall not apply to any security interest created in agricultural land. Agricultural properties are strictly exempted from SARFAESI enforcement.",
+"src": "SARFAESI Act, 2002, Section 31(i)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-090c22632865",
+"q": "What is the minimum outstanding debt threshold required to initiate enforcement actions under the SARFAESI Act, 2002?",
+"o": [
+"Rs. 20,000",
+"Rs. 1,00,000",
+"Rs. 5,00,000",
+"Rs. 10,00,000"
+],
+"a": 1,
+"e": "Under Section 31(h) of the SARFAESI Act, the provisions of the Act do not apply to any case in which the amount due is less than Rs. 1 lakh. Thus, the debt must be Rs. 1 lakh or above.",
+"src": "SARFAESI Act, 2002, Section 31(h)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-26836f811be0",
+"q": "Under Section 13(3A) of the SARFAESI Act, 2002, within how many days must a secured creditor communicate its reply if a borrower makes a representation or raises an objection to a Section 13(2) demand notice?",
+"o": [
+"7 days",
+"15 days",
+"30 days",
+"45 days"
+],
+"a": 1,
+"e": "Section 13(3A) was inserted to ensure natural justice, requiring the secured creditor to consider representations/objections and, if rejected, communicate the reasons within 15 days of receipt of such representation.",
+"src": "SARFAESI Act, 2002, Section 13(3A)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-64c92f3235dc",
+"q": "Which judicial forum does a borrower or aggrieved party approach under Section 17(1) of the SARFAESI Act to appeal against measures taken under Section 13(4)?",
+"o": [
+"High Court",
+"District Court",
+"Debt Recovery Tribunal (DRT)",
+"National Company Law Tribunal (NCLT)"
+],
+"a": 2,
+"e": "Section 17(1) of the SARFAESI Act provides that any person aggrieved by any of the measures referred to in Section 13(4) may make an application to the jurisdictional Debts Recovery Tribunal (DRT) within 45 days.",
+"src": "SARFAESI Act, 2002, Section 17(1)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-9acfc8e8b320",
+"q": "What is the minimum scale/rank of an officer in a scheduled commercial bank who can act as the 'Authorised Officer' under the Security Interest (Enforcement) Rules, 2002?",
+"o": [
+"Junior Management Grade Scale I (JMGS-I)",
+"Middle Management Grade Scale II (MMGS-II)",
+"Middle Management Grade Scale IV (Chief Manager)",
+"Any confirmed permanent employee designated by the Branch Manager"
+],
+"a": 1,
+"e": "Rule 2(a) of the Security Interest (Enforcement) Rules, 2002 defines an 'Authorised Officer' as an officer not less than a Chief Manager in a public sector bank, or equivalent (at least Middle Management Grade Scale IV or as specified by the board). However, for banks, the central rule mandates not below the rank of Scale IV / Chief Manager or equivalent as specified.",
+"src": "Security Interest (Enforcement) Rules, 2002, Rule 2(a)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-5d6544687f62",
+"q": "Under Section 14 of the SARFAESI Act, 2002, which authority is empowered to assist the secured creditor in taking possession of secured assets?",
+"o": [
+"Superintendent of Police or Deputy Commissioner of Police",
+"Chief Metropolitan Magistrate (CMM) or District Magistrate (DM)",
+"Civil Judge (Senior Division)",
+"Presiding Officer of the Debts Recovery Tribunal"
+],
+"a": 1,
+"e": "Section 14 of the SARFAESI Act empowers the Chief Metropolitan Magistrate (CMM) or the District Magistrate (DM) within whose jurisdiction the asset is situated to take possession and hand it over to the secured creditor upon written request.",
+"src": "SARFAESI Act, 2002, Section 14(1)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-8114c170e8bb",
+"q": "Under Section 18 of the SARFAESI Act, what mandatory pre-deposit percentage of the debt claimed must a borrower generally deposit to prefer an appeal before the DRAT?",
+"o": [
+"25%, which cannot be reduced",
+"50%, which may be reduced by DRAT to not less than 25%",
+"75%, which may be reduced by DRAT to not less than 50%",
+"100% of the principal amount only"
+],
+"a": 1,
+"e": "Under Section 18(1) of the SARFAESI Act, second proviso, the borrower must deposit 50% of the amount of debt due. The third proviso allows the Appellate Tribunal (DRAT) to reduce this amount to not less than 25% for reasons recorded in writing.",
+"src": "SARFAESI Act, 2002, Section 18(1)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-c9b9663c2868",
+"q": "Under the Security Interest (Enforcement) Rules, 2002, what percentage of the sale price must the successful bidder immediately deposit upon auction confirmation?",
+"o": [
+"10% of the sale price",
+"15% of the sale price",
+"25% of the sale price (including earnest money deposit)",
+"50% of the sale price"
+],
+"a": 2,
+"e": "Rule 9(3) stipulates that on every sale of immovable property, the purchaser shall immediately pay a deposit of 25% of the sale price (inclusive of earnest money deposited) to the authorised officer.",
+"src": "Security Interest (Enforcement) Rules, 2002, Rule 9(3)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-9c8a458ced8a",
+"q": "Under Rule 9(4) of the Security Interest (Enforcement) Rules, 2002, within what maximum period must the remaining 75% balance of the purchase price be paid by the auction purchaser?",
+"o": [
+"Within 15 days of confirmation of sale, extendable up to a maximum of 3 months in writing",
+"Within 30 days of auction date, non-extendable",
+"Within 60 days of auction confirmation, extendable up to 6 months",
+"Within 90 days from the issuance of sale certificate"
+],
+"a": 0,
+"e": "Rule 9(4) states the balance amount of purchase price shall be paid on or before the 15th day of confirmation of sale, or such extended period as agreed upon in writing, not exceeding three months from the date of confirmation.",
+"src": "Security Interest (Enforcement) Rules, 2002, Rule 9(4)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-8c6b9936fdb7",
+"q": "What is the primary statutory purpose of CERSAI (Central Registry of Securitisation Asset Reconstruction and Security Interests of India) set up under Chapter IV of the SARFAESI Act?",
+"o": [
+"To adjudicate disputes between borrowers and banks",
+"To auction distressed physical assets through an electronic portal",
+"To maintain a central electronic registry of transactions of securitisation, asset reconstruction and creation of security interests",
+"To regulate Asset Reconstruction Companies on behalf of the Reserve Bank of India"
+],
+"a": 2,
+"e": "Under Chapter IV (Sections 20 to 26) of the SARFAESI Act, CERSAI was established to operate a centralized registration system to register transactions of securitization, asset reconstruction, and creation of security interests over property to prevent fraudulent multiple mortgages.",
+"src": "SARFAESI Act, 2002, Section 20 & Section 21",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-a4459db97670",
+"q": "Under Section 26D of the SARFAESI Act, 2002, what is the consequence if a secured creditor fails to register a security interest with CERSAI?",
+"o": [
+"The underlying loan contract becomes void ab initio",
+"The creditor cannot exercise any rights of enforcing securities under Chapter III of the Act",
+"The Reserve Bank of India automatically imposes a monetary fine of Rs. 10 lakh per day",
+"The borrower is discharged from all civil liability of the loan"
+],
+"a": 1,
+"e": "Section 26D clearly mandates that no secured creditor shall be entitled to exercise the rights of enforcement of security under Chapter III unless the security interest created in its favour has been registered with the Central Registry (CERSAI).",
+"src": "SARFAESI Act, 2002, Section 26D",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-8acd65de43a3",
+"q": "Under Section 26E of the SARFAESI Act, how are claims of registered secured creditors prioritized against statutory government dues (tax debts)?",
+"o": [
+"Government revenue dues always maintain first charge over registered secured creditors",
+"Debts due to registered secured creditors shall be paid in priority over all other debts, including all revenues, taxes, and cesses payable to Central/State Governments",
+"Government taxes and bank debts are settled strictly on a pari passu pro-rata basis",
+"The priority applies only against unsecured creditors, leaving government dues unaffected"
+],
+"a": 1,
+"e": "Section 26E gives registered secured creditors priority over all other debts and all revenues, taxes, cesses, and other rates payable to the Central Government or State Government or local authority, subject to IBC provisions.",
+"src": "SARFAESI Act, 2002, Section 26E",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-62c4d93a7fa3",
+"q": "According to the Supreme Court ruling in Pandurang Ganpati Chaugule v. Vishwasrao Patil Murgud Sahakari Bank Ltd. (2020), do cooperative banks come under the ambit of the SARFAESI Act?",
+"o": [
+"No, cooperative banks are governed exclusively by state cooperative laws",
+"Yes, multi-state and state cooperative banks qualify as 'banks' under Section 2(1)(c) and can enforce SARFAESI",
+"Only Urban Cooperative Banks with deposits over Rs. 500 crore are covered",
+"Cooperative banks may invoke Section 13 only after obtaining prior approval from the High Court"
+],
+"a": 1,
+"e": "The Constitution Bench of the Supreme Court held that cooperative banks (both multi-state and state cooperative banks) are 'banks' for the purposes of the SARFAESI Act, 2002, upholding the Central Government notification dated 28.01.2003.",
+"src": "Supreme Court of India - Pandurang Ganpati Chaugule Case (2020) / SARFAESI Act Section 2(1)(c)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-7807e1272f61",
+"q": "Under the Master Direction – Non-Banking Financial Company – Resolution of Stressed Assets and SARFAESI Act notifications, what is the minimum asset size threshold for an NBFC to be eligible to enforce security interests under SARFAESI?",
+"o": [
+"Rs. 50 crore",
+"Rs. 100 crore",
+"Rs. 500 crore",
+"Rs. 1,000 crore"
+],
+"a": 1,
+"e": "By Ministry of Finance notification (dated February 24, 2020 and subsequent gazette updates), NBFCs with asset size of Rs. 100 crore and above are entitled to enforce security interests under the SARFAESI Act for debts of Rs. 20 lakh and above.",
+"src": "Ministry of Finance Notification / SARFAESI Section 2(1)(m)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-cd90f708af62",
+"q": "Under Section 14(1) of the SARFAESI Act, 2002, within what overall aggregate timeline is the District Magistrate (DM) or Chief Metropolitan Magistrate (CMM) required to pass an order for taking possession?",
+"o": [
+"Within 15 days, extendable to a maximum of 30 days",
+"Within 30 days, extendable up to an aggregate of 60 days on recording reasons in writing",
+"Within 60 days, extendable up to 90 days",
+"Within 90 days, extendable up to 180 days"
+],
+"a": 1,
+"e": "Section 14(1) second and third provisos stipulate that the DM/CMM shall pass suitable orders within 30 days from the date of application; if not passed within 30 days for reasons beyond control, the period may be extended up to an aggregate of 60 days.",
+"src": "SARFAESI Act, 2002, Section 14(1) provisos",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-406aa1da6f68",
+"q": "When a secured asset is sold under the SARFAESI Act for an amount exceeding the bank's total outstanding claim, how must the surplus realization be handled under Section 13(7)?",
+"o": [
+"Retained in an escrow account towards general reserves of the bank",
+"Paid to the person entitled thereto (the borrower/subsequent charge-holder)",
+"Remitted entirely to the Depositor Education and Awareness (DEA) Fund",
+"Transferred to the Central Government under unclaimed balances"
+],
+"a": 1,
+"e": "Section 13(7) specifies that money received from enforcement shall, in the absence of any contract to the contrary, be applied first to costs, then to discharge of the debt, and any surplus must be paid to the person entitled thereto.",
+"src": "SARFAESI Act, 2002, Section 13(7)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-e6311482413a",
+"q": "Under Section 3 of the SARFAESI Act, what is the statutory minimum Net Owned Fund (NOF) mandated by the Reserve Bank of India for commencement of business by an Asset Reconstruction Company (ARC)?",
+"o": [
+"Rs. 2 crore",
+"Rs. 100 crore",
+"Rs. 300 crore",
+"Rs. 500 crore"
+],
+"a": 2,
+"e": "Under RBI Master Direction – Reserve Bank of India (Asset Reconstruction Companies) Directions, 2022 (following the SARFAESI Act, 2002, Section 3), the minimum Net Owned Fund (NOF) requirement for ARCs was raised to Rs. 300 crore.",
+"src": "SARFAESI Act, 2002, Section 3(1)(b) & RBI ARC Directions",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-ac6ca25a7004",
+"q": "Under Section 13(10) of the SARFAESI Act, where must a secured creditor file an application to recover the balance shortfall if the proceeds from the sale of secured assets are insufficient to satisfy the entire debt?",
+"o": [
+"High Court having original civil jurisdiction",
+"Debts Recovery Tribunal (DRT) or competent civil court, depending on jurisdictional limits",
+"Insolvency and Bankruptcy Board of India (IBBI)",
+"District Magistrate who executed the Section 14 warrant"
+],
+"a": 1,
+"e": "Section 13(10) of the SARFAESI Act specifies that where the dues are not fully satisfied from sale proceeds, the secured creditor may file an application before the DRT (if above DRT threshold, i.e., Rs. 20 lakh) or a competent civil court for recovery of the balance.",
+"src": "SARFAESI Act, 2002, Section 13(10)",
+"t": "SARFAESI Act 2002 and recovery of NPAs",
+"s": [
+"I"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-e692a26a493f",
+"q": "Which of the following bodies acts as the regulator for Insolvency Professionals, Insolvency Professional Agencies, and Information Utilities under the Insolvency and Bankruptcy Code (IBC), 2016?",
+"o": [
+"Reserve Bank of India (RBI)",
+"Insolvency and Bankruptcy Board of India (IBBI)",
+"National Company Law Tribunal (NCLT)",
+"Securities and Exchange Board of India (SEBI)"
+],
+"a": 1,
+"e": "Under Section 188 of the Insolvency and Bankruptcy Code, 2016, the Central Government established the Insolvency and Bankruptcy Board of India (IBBI) as a key regulatory body to exercise regulatory oversight over Insolvency Professionals, Insolvency Professional Agencies, and Information Utilities.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 188)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-4ac7a33ba486",
+"q": "Who among the following is empowered to file an application for initiating a Corporate Insolvency Resolution Process (CIRP) against a corporate debtor under Section 7 of the IBC, 2016?",
+"o": [
+"Only the operational creditor",
+"Only the corporate debtor itself",
+"A financial creditor, singly or jointly with other financial creditors",
+"Any trade union representing the employees"
+],
+"a": 2,
+"e": "Section 7 of the IBC, 2016 provides that a financial creditor either by itself or jointly with other financial creditors, or any other person on behalf of the financial creditor, as may be notified by the Central Government, may make an application for initiating CIRP against a corporate debtor before the Adjudicating Authority.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 7)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-024591a24527",
+"q": "What is the primary adjudicating authority for corporate persons under the Insolvency and Bankruptcy Code, 2016?",
+"o": [
+"Debt Recovery Tribunal (DRT)",
+"National Company Law Tribunal (NCLT)",
+"High Court having jurisdiction",
+"National Company Law Appellate Tribunal (NCLAT)"
+],
+"a": 1,
+"e": "Section 60(1) of the IBC, 2016 stipulates that the Adjudicating Authority, in relation to corporate debtors including corporate guarantors and personal guarantors, shall be the National Company Law Tribunal (NCLT) having territorial jurisdiction over the place where the registered office of the corporate person is located.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 60)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-281b0b627c6e",
+"q": "During the Corporate Insolvency Resolution Process (CIRP), which of the following declarations comes into effect immediately upon the order of the Adjudicating Authority under Section 14 of the IBC, 2016?",
+"o": [
+"Moratorium prohibiting institution of suits, execution of judgments, and transfer of assets",
+"Mandatory liquidation of the corporate debtor",
+"Immediate waiver of all unsecured loans owed to banks",
+"Cancellation of all existing employment contracts"
+],
+"a": 0,
+"e": "Section 14 of the IBC, 2016 mandates that on the insolvency commencement date, the Adjudicating Authority shall by order declare a moratorium prohibiting various actions, including the institution or continuation of suits or execution of judgments against the corporate debtor.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 14)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Easy",
+"added": "2026-12-26"
+},
+{
+"id": "ai-8591c3ef1092",
+"q": "What is the maximum statutory timeline prescribed under Section 12 of the IBC, 2016 for the completion of the Corporate Insolvency Resolution Process (CIRP), including any extensions granted?",
+"o": [
+"180 days",
+"270 days",
+"330 days",
+"365 days"
+],
+"a": 2,
+"e": "As per Section 12 of the IBC, 2016 (amended in 2019), the CIRP shall mandatorily be completed within a period of 330 days from the insolvency commencement date, including any extensions granted by the Adjudicating Authority and the time taken in legal proceedings.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 12)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-b21a0a3ce503",
+"q": "Under Section 21 of the IBC, 2016, the Committee of Creditors (CoC) shall comprise which of the following entities?",
+"o": [
+"All creditors including operational and financial creditors",
+"All financial creditors of the corporate debtor",
+"Secured creditors only, excluding unsecured financial creditors",
+"Operational creditors and secured financial creditors"
+],
+"a": 1,
+"e": "Section 21(1) of the IBC, 2016 states that the interim resolution professional shall collate all claims received against the corporate debtor and constitute a Committee of Creditors comprising all financial creditors of the corporate debtor.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 21)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-0353a086d26d",
+"q": "What is the standard voting share percentage required for the Committee of Creditors (CoC) to approve a resolution plan under Section 30(4) of the IBC, 2016?",
+"o": [
+"Not less than 50% of the voting share",
+"Not less than 66% of the voting share",
+"Not less than 75% of the voting share",
+"100% unanimous consent of all members"
+],
+"a": 1,
+"e": "Section 30(4) of the IBC, 2016 stipulates that the Committee of Creditors may approve a resolution plan by a vote of not less than 66% of the voting share of the financial creditors, after considering its feasibility and viability.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 30)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-0cc833deb3bf",
+"q": "Under Section 29A of the IBC, 2016, which of the following persons is specifically barred from submitting a resolution plan?",
+"o": [
+"A scheduled commercial bank acting as a financial creditor",
+"An undischarged insolvent or a willful defaulter",
+"A registered Asset Reconstruction Company (ARC)",
+"A foreign institutional investor registered with SEBI"
+],
+"a": 1,
+"e": "Section 29A of the IBC, 2016 enumerates persons who are ineligible to submit a resolution plan, which prominently includes an undischarged insolvent, a willful defaulter, or a person disqualified under various specified criminal or corporate defaults.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 29A)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-0c378ffd0ba7",
+"q": "Under Section 53 of the IBC, 2016, what is the priority order for distribution of proceeds from the sale of liquidation assets among secured creditors and workmen?",
+"o": [
+"Government dues rank above all secured creditors and workmen",
+"Insolvency resolution process costs and liquidation costs rank ahead, followed pari passu by workmen's dues (for 24 months) and debts owed to secured creditors",
+"Unsecured financial creditors rank ahead of secured creditors",
+"Equity shareholders rank higher than workmen dues"
+],
+"a": 1,
+"e": "Section 53(1) of the IBC, 2016 establishes the waterfall mechanism: first, the insolvency resolution process costs and liquidation costs paid in full; second, workmen's dues for 24 months and debts owed to secured creditors (ranking equally); followed by other specified dues.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 53)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-b9c88f9936fd",
+"q": "Under Section 95 of the IBC, 2016, an application to initiate the insolvency resolution process against a personal guarantor to a corporate debtor can be filed by a creditor before which forum?",
+"o": [
+"National Company Law Tribunal (NCLT)",
+"Debt Recovery Tribunal (DRT)",
+"Civil Court having original jurisdiction",
+"High Court"
+],
+"a": 0,
+"e": "As per Section 60(2) and Section 95 of the IBC, 2016, an application relating to the insolvency resolution or liquidation or bankruptcy of a corporate guarantor or personal guarantor to a corporate debtor shall be filed before the National Company Law Tribunal (NCLT) where the registered office of the corporate debtor is located.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 60 and 95)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-eef12a165e6c",
+"q": "What is the role of an Information Utility (IU) registered under the IBC, 2016?",
+"o": [
+"To auction distressed properties of corporate debtors",
+"To collect, collate, authenticate, and disseminate financial information relating to debts and defaults of corporate debtors",
+"To provide legal advisory services to insolvency professionals",
+"To act as the liquidator in compulsory liquidation proceedings"
+],
+"a": 1,
+"e": "Section 210 of the IBC, 2016 defines the role of an Information Utility, which is to accept electronic submissions of financial information, store it securely, authenticate it, and provide access to specified stakeholders to establish defaults seamlessly.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 210)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-abd187937c61",
+"q": "Under Section 43 of the IBC, 2016, what constitutes a 'preferential transaction' entered into by the corporate debtor?",
+"o": [
+"Transactions entered into in the ordinary course of business or trade",
+"Transfers of property or an interest thereof for the benefit of a creditor or surety for an antecedent financial debt, placing them in a more beneficial position than in liquidation, within the look-back period",
+"Sale of assets at fair market value to a third party",
+"Execution of a registered mortgage in favor of a bank for fresh credit granted"
+],
+"a": 1,
+"e": "Section 43 of the IBC, 2016 defines preferential transactions where the corporate debtor transfers property or benefits to a creditor or surety for an antecedent debt, placing them in a favorable position during the specified look-back period (1 year for related parties, 2 years for unrelated parties).",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 43)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-cc2afc8030bf",
+"q": "Under Section 45 of the IBC, 2016, what is meant by an 'undervalued transaction' by a corporate debtor?",
+"o": [
+"Any transaction where the corporate debtor makes a gift or transfers assets for a consideration significantly less than the value provided by the corporate debtor",
+"Any sale conducted by order of the NCLT during liquidation",
+"Standard discounting of bills of exchange by commercial banks",
+"Writing off bad debts as per RBI guidelines"
+],
+"a": 0,
+"e": "Section 45 of the IBC, 2016 covers undervalued transactions where a corporate debtor makes a gift or transfers assets to a person for a consideration that is significantly less than the value of the consideration provided by the corporate debtor, within the prescribed look-back period.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 45)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Moderate",
+"added": "2026-12-26"
+},
+{
+"id": "ai-967341f4bfff",
+"q": "Under Section 66 of the IBC, 2016, if business of the corporate debtor has been carried out with intent to defraud creditors or for any fraudulent purpose, what liability can the Adjudicating Authority impose on persons who were knowingly parties to such conduct?",
+"o": [
+"Only a civil penalty not exceeding rupees one lakh",
+"An order directing such persons to make specified contributions to the assets of the corporate debtor as it may deem fit",
+"Mandatory imprisonment for a minimum term of 7 years without trial",
+"Revocation of their banking licenses"
+],
+"a": 1,
+"e": "Section 66 of the IBC, 2016 deals with fraudulent trading or wrongful trading. If found liable, the Adjudicating Authority may pass an order directing any such persons to make such contributions to the assets of the corporate debtor as it may deem fit.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 66)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-c954a2dd0509",
+"q": "Under Section 10(A) of the IBC, 2016, introduced by amendment, what restriction was imposed regarding the initiation of CIRP for defaults arising during the specified pandemic period?",
+"o": [
+"No CIRP shall ever be initiated for defaults occurring after 2020",
+"No application for CIRP shall be filed for any default arising on or after March 25, 2020, for a period of six months (extendable up to one year)",
+"Financial creditors were barred from taking legal action against MSMEs forever",
+"Banks were required to write off all corporate loans defaulted during 2020"
+],
+"a": 1,
+"e": "Section 10A was inserted into the IBC, 2016 to protect corporate debtors from insolvency proceedings for defaults arising during the COVID-19 pandemic, prohibiting initiation of CIRP for defaults arising on or after March 25, 2020, for a period of up to one year.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 10A)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-3980862aea82",
+"q": "In the voting matrix of the Committee of Creditors (CoC) under Section 21(6A) and Section 25A of the IBC, 2016, how do authorized representatives (ARs) vote on behalf of a class of creditors (such as home buyers or holders of public debt)?",
+"o": [
+"According to their personal discretion based on commercial judgment",
+"In accordance with the prior voting instructions received from a majority of the voting share of creditors in the class they represent, or proportionately as per instructions",
+"By abstaining from all voting procedures",
+"In strict concurrence with the decision of the Interim Resolution Professional"
+],
+"a": 1,
+"e": "Section 25A of the IBC, 2016 mandates that the authorized representative shall cast votes on behalf of all financial creditors in the class in accordance with the voting instructions received from the majority of financial creditors in the class who cast votes.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 25A)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-9aa7c3e010db",
+"q": "What is the legal consequence of approval of a resolution plan by the Adjudicating Authority under Section 31 of the IBC, 2016, regarding claims that are not part of the approved resolution plan?",
+"o": [
+"Such claims survive and can be recovered later from the new promoters",
+"Such claims stand frozen, extinguished, and cannot be claimed against the corporate debtor or the successful resolution applicant",
+"Such claims automatically convert into equity shares",
+"Banks can claim the balance from the personal accounts of the resolution professional"
+],
+"a": 1,
+"e": "As settled by various landmark Supreme Court rulings (e.g., Committee of Creditors of Essar Steel India Ltd. v. Satish Kumar Gupta), once a resolution plan is approved under Section 31, all claims that are not part of the resolution plan stand extinguished, providing a 'clean slate' to the successful resolution applicant.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 31) and Supreme Court Precedents",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-698d593ed2c7",
+"q": "Under Section 33(2) of the IBC, 2016, at what point can the Committee of Creditors (CoC) decide to liquidate the corporate debtor even before the expiry of the maximum CIRP period?",
+"o": [
+"Only after 330 days have elapsed",
+"At any time during the CIRP, by a vote of not less than 66% of the voting share, if no resolution plan is received or if the CoC decides to liquidate",
+"Only upon direct instructions from the Reserve Bank of India",
+"Only if the corporate debtor files a bankruptcy petition against itself"
+],
+"a": 1,
+"e": "Section 33(2) of the IBC, 2016 provides that where the resolution professional, at any time during the corporate insolvency resolution process but before confirmation of a resolution plan, is intimated by the Committee of Creditors that the CoC has decided by a vote of not less than 66% to liquidate the corporate debtor, the Adjudicating Authority shall pass a liquidation order.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 33)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-4bdfc279fb08",
+"q": "Under Section 54E of the IBC, 2016, what is the mandatory requirement for the submission of a baseline resolution plan by the corporate debtor under the Pre-packaged Insolvency Resolution Process (PIRP)?",
+"o": [
+"It must be submitted after liquidation order is passed",
+"It must be submitted within two days from the commencement date of the pre-packaged insolvency resolution process",
+"It must be approved by 100% equity shareholders before filing",
+"It is entirely optional and not required"
+],
+"a": 1,
+"e": "Under Section 54E of the IBC, 2016, the corporate debtor shall submit a base resolution plan conforming to specified requirements within two days from the pre-packaged insolvency resolution process commencement date to the interim resolution professional.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 54E)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-eed8d2b8e62e",
+"q": "In the context of cross-border insolvency under the IBC, 2016 framework (referencing UNCITRAL Model Law principles), what does 'modified universality' generally signify when adopted in legal frameworks?",
+"o": [
+"Total independence of foreign courts with no domestic oversight",
+"Recognition of foreign main proceedings while enabling domestic courts to protect local creditors and assets through cooperative protocols",
+"Immediate liquidation of all foreign assets of Indian banks",
+"Exemption of multinational corporations from domestic bankruptcy laws"
+],
+"a": 1,
+"e": "Cross-border insolvency frameworks under international principles and proposed amendments to the IBC, 2016 follow the principle of 'modified universality', which balances the primary centralization of insolvency administration with domestic safeguards and cooperation for local creditors.",
+"src": "UNCITRAL Model Law on Cross-Border Insolvency & Report of the Cross Border Insolvency Rules Committee",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-cd790b6f01cd",
+"q": "Under Section 32A of the IBC, 2016 (inserted by amendment), what protection is granted to a successful resolution applicant regarding prior offenses committed by the corporate debtor?",
+"o": [
+"No protection; the new management inherits all past criminal liabilities",
+"Liability of the corporate debtor for an offense committed prior to the commencement of CIRP shall cease, provided the resolution plan results in a change in management and control",
+"Absolute immunity from all civil taxes owed to the government",
+"Exemption from paying statutory provident fund dues"
+],
+"a": 1,
+"e": "Section 32A of the IBC, 2016 provides statutory immunity to a corporate debtor and its successful resolution applicant from prosecution for any offense committed prior to the commencement of CIRP, provided there is a change in control and management to a person who was not a promoter or related party.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 32A)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-607e516cb839",
+"q": "Under Section 54P of the IBC, 2016, what is the maximum time limit prescribed for completing the Pre-packaged Insolvency Resolution Process (PIRP)?",
+"o": [
+"90 days from the PIRP commencement date",
+"120 days from the PIRP commencement date",
+"180 days from the PIRP commencement date",
+"330 days from the PIRP commencement date"
+],
+"a": 1,
+"e": "Section 54P of the IBC, 2016 stipulates that the pre-packaged insolvency resolution process shall be completed within a period of 120 days from the date of commencement of the PIRP.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 54P)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
+},
+{
+"id": "ai-6ece5cbc8cd0",
+"q": "Under Section 35(1)(f) of the IBC, 2016, when a liquidator sells the assets of a corporate debtor during liquidation, what specific prohibition applies to the liquidator regarding purchasers?",
+"o": [
+"The liquidator cannot sell assets to any foreign national",
+"The liquidator shall not sell the immovable and movable property or actionable claims of the corporate debtor to any person who is not eligible to be a resolution plan submitter under Section 29A",
+"The liquidator can only sell assets to the Central Government",
+"The liquidator cannot sell assets below the book value under any circumstance"
+],
+"a": 1,
+"e": "Section 35(1)(f) of the IBC, 2016 explicitly provides that the liquidator shall not sell the immovable and movable property or actionable claims of the corporate debtor in liquidation to any person who is not eligible to be a resolution applicant under Section 29A.",
+"src": "Insolvency and Bankruptcy Code, 2016 (Section 35)",
+"t": "Insolvency and Bankruptcy Code 2016 for banks",
+"s": [
+"II",
+"III"
+],
+"lv": "Hard",
+"added": "2026-12-26"
 }
 ]
 }
