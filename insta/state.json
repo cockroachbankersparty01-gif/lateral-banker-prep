@@ -517,7 +517,8 @@
    "jobs": 1,
    "quiz": 1,
    "story": 1,
-   "detail": 2
+   "detail": 2,
+   "lastdate": 1
   }
  }
 }
