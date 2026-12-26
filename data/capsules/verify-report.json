@@ -1,6 +1,38 @@
 {
- "run": "2026-12-25",
- "calls": 0,
- "changes": [],
- "note": "Earlier December corrections were removed after review (one changed the 6.00% repo rate wrongly)."
+ "run": "2026-12-26",
+ "calls": 42,
+ "changes": [
+  {
+   "cap": "2026-12",
+   "v": "fix",
+   "h": "Consolidated Finvest and Holdings Limited, New Delhi: ₹6.00 lakh penalty",
+   "new": "Consolidated Finvest and Holdings Limited: ₹6.00 lakh penalty",
+   "issue": "Missing key regulatory condition that the 30 percent change in directors excludes independent directors."
+  },
+  {
+   "cap": "2026-11",
+   "v": "flag",
+   "h": "All-India House Price Index for Q2:2026-27",
+   "issue": "Description was empty."
+  },
+  {
+   "cap": "2026-11",
+   "v": "fix",
+   "h": "RBI releases 11th edition of Handbook of Statistics on Indian States, 2025-26",
+   "new": "RBI releases 11th edition of Handbook of Statistics on Indian States, 2025-26",
+   "issue": "Description contained only one sentence instead of 2-4 short sentences."
+  },
+  {
+   "cap": "2026-10",
+   "v": "flag",
+   "h": "MPC resolves to hike repo rate to 5.50 per cent in October 2026",
+   "issue": "Duplicates item [0] covering the same October 2026 MPC repo rate hike decision."
+  },
+  {
+   "cap": "2026-09",
+   "v": "flag",
+   "h": "Hinduja Leyland Finance Limited: ₹6.20 lakh penalty",
+   "issue": "Routine RBI monetary penalty on an individual entity is not useful for banking exams."
+  }
+ ]
 }

@@ -145,7 +145,8 @@
 "desc": "Loans through digital lending apps must be disbursed to and repaid from the borrower's own bank account directly, without passing through the lending service provider. Borrowers get a Key Fact Statement with the all-in annual percentage rate and a cooling-off period to exit; lenders report their apps to RBI, and RBI publishes a public directory of apps of regulated lenders.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-26"
 },
 {
 "d": "2026-11-11",
@@ -154,7 +155,8 @@
 "desc": "Cash pay-outs to beneficiaries are capped at ₹10,000 per transaction and ₹25,000 per beneficiary a month. Cash pay-ins are allowed up to ₹50,000 per transaction at branches, and up to ₹5,000 per transaction and ₹25,000 a month through business correspondents and other channels.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-26"
 }
 ]
 },
@@ -168,7 +170,8 @@
 "desc": "The Merchant Discount Rate (MDR) is the fee a merchant pays its acquiring bank on each digital payment. From 1 January 2020 no MDR can be charged on UPI or RuPay debit card payments (Section 10A of the Payment and Settlement Systems Act, 2007 and Section 269SU of the Income-tax Act). Because there is no MDR on UPI, no GST arises either. The Government instead pays banks an incentive for low-value BHIM-UPI person-to-merchant (P2M) payments.",
 "u": "",
 "src": "Government of India",
-"checked": true
+"checked": true,
+"verified": "2026-12-26"
 },
 {
 "d": "2026-09-15",
@@ -177,7 +180,8 @@
 "desc": "The UPI and Services Steering Committee headed by NPCI announced an MDR of 0.4% on specified P2M UPI payments above ₹2,000, capped at ₹300 (the cap applies from ₹75,000). Payments of ₹2,000 or less (over 95% of merchant payments) stay free. Exempt or concessional: person-to-person transfers (free at any amount); small merchants receiving up to ₹1 lakh a month through QR (zero); railways, telecom, insurance, fuel and some other categories (flat ₹5 a transaction); mutual funds and securities (0.02%, capped at ₹300). The merchant bears the MDR; customers cannot be charged. RuPay credit cards and credit lines on UPI stay under card rules.",
 "u": "",
 "src": "NPCI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-26"
 },
 {
 "d": "2026-12-22",
@@ -186,7 +190,8 @@
 "desc": "The levy was to start on 15 October 2026. On 13 October NPCI postponed it until after Diwali, and on 22 December 2026 the Government told Parliament it is still deferred with no revised date. For exams: UPI P2M payments remain at zero MDR today; the 0.4% framework is only a proposal.",
 "u": "",
 "src": "Government of India (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-26"
 }
 ]
 },
@@ -200,7 +205,8 @@
 "desc": "The Finance Act, 2022 amended the RBI Act to allow a digital currency. RBI began the wholesale pilot (e₹-W, settling government securities trades) on 1 November 2022 and the retail pilot (e₹-R) on 1 December 2022. The e₹ is legal tender issued by RBI in digital form, held in wallets of participating banks; it earns no interest and is a direct liability of RBI, like cash.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-26"
 },
 {
 "d": "2024-02-08",
