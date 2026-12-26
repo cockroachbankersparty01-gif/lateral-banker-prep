@@ -524,7 +524,8 @@
    "quiz": 1,
    "story": 1,
    "detail": 2,
-   "lastdate": 1
+   "lastdate": 1,
+   "cast": 1
   }
  }
 }
