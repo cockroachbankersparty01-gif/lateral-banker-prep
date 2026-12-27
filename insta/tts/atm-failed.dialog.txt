@@ -1,0 +1,7 @@
+Vikram: Sir, ATM se paise nahi nikle, lekin account se paanch hazaar kat gaye!
+Doc: Ghabraao mat. Bank ko yeh paisa transaction ke din se paanch din ke andar khud wapas daalna hota hai.
+Vikram: Aur agar paanch din mein nahi aaya?
+Doc: Toh har din ki der ke liye, bank aapko sau rupaye dega.
+Vikram: Aur UPI se bheja paisa atak jaaye toh?
+Doc: Kisi ko UPI se bheja aur uske account mein nahi pahuncha, toh agle din tak wapas. Warna wahi sau rupaye roz.
+Doc: Yeh RBI ke naye Digital Payments Customer Protection Directions mein hai. Aise rules roz seekho, Lateral Banker Prep ke saath!
