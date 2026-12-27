@@ -175,5 +175,431 @@
     "show": "Aur yeh note aap kisi bhi bank branch mein badal sakte ho. Aise rules roz seekho, Lateral Banker Prep ke saath!"
    }
   ]
+ },
+ {
+  "id": "atm-failed",
+  "tag": "🏧 RBI RULE · FAILED TRANSACTION",
+  "wav": "insta/tts/atm-failed.dialog-Duo.wav",
+  "sign": "ATM HELP DESK",
+  "prop1": "<div class='big'>🏧</div>Debit <span class='red'>₹5,000</span><small>Cash mila: ❌</small>",
+  "prop2": "<div class='big'>📱</div>UPI: <span class='red'>₹2,000</span> bheje<small>Dost ko nahi mile</small>",
+  "keys": [
+   "T+5",
+   "T+1",
+   "₹100",
+   "5 din",
+   "wapas",
+   "Digital Payments"
+  ],
+  "source": "RBI (Digital Payments – Customer Protection) Directions, 2026 (24 Dec 2026); TAT framework, DPSS circular 20 Sep 2019",
+  "boardA": {
+   "title": "🏧 ATM: cash nahi mila?",
+   "rows": [
+    {
+     "ic": "⏱️",
+     "lb": "T+5 din mein reversal",
+     "bd": "WAPAS ✓",
+     "c": "g"
+    },
+    {
+     "ic": "💰",
+     "lb": "Der hui? Har din ki",
+     "bd": "₹100",
+     "c": "a"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "📱 UPI: paisa atka?",
+   "rows": [
+    {
+     "ic": "⚡",
+     "lb": "T+1 din mein reversal",
+     "bd": "WAPAS ✓",
+     "c": "g"
+    },
+    {
+     "ic": "💰",
+     "lb": "Der hui? Har din ki",
+     "bd": "₹100",
+     "c": "a"
+    }
+   ]
+  },
+  "end1": "Failed ATM / UPI? Paisa wapas, warna ₹100 roz 💰",
+  "end2": "RBI Digital Payments – Customer Protection Directions, 2026 · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Vikram",
+    "nameL": "Vikram",
+    "nameR": "Sir Doc",
+    "view": "counter",
+    "L": "vikram_point",
+    "R": "doc_pen",
+    "note": 1,
+    "card": "Paise kate, <em>cash nahi mila!</em> 😟",
+    "show": "Sir, ATM se paise nahi nikle, lekin account se ₹5,000 kat gaye!",
+    "say": "Sir, ATM se paise nahi nikle, lekin account se paanch hazaar kat gaye!",
+    "prop": 1
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "A",
+    "R": "doc_pen",
+    "rows": 1,
+    "badge": {
+     "0": 0.8
+    },
+    "show": "Ghabraao mat. Bank ko yeh paisa transaction ke din se 5 din (T+5) ke andar khud wapas daalna hota hai.",
+    "say": "Ghabraao mat. Bank ko yeh paisa transaction ke din se paanch din ke andar khud wapas daalna hota hai."
+   },
+   {
+    "sp": "Vikram",
+    "view": "A",
+    "L": "vikram_point",
+    "R": "doc_pen",
+    "rows": 2,
+    "show": "Aur agar 5 din mein nahi aaya?",
+    "say": "Aur agar paanch din mein nahi aaya?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "A",
+    "L": "vikram_thumbs",
+    "R": "doc_pen",
+    "rows": 2,
+    "badge": {
+     "1": 0.6
+    },
+    "react": "🤩",
+    "reactAt": 0.6,
+    "reactSide": "L",
+    "show": "Toh har din ki der ke liye, bank aapko ₹100 dega.",
+    "say": "Toh har din ki der ke liye, bank aapko sau rupaye dega."
+   },
+   {
+    "sp": "Vikram",
+    "view": "counter",
+    "L": "vikram_point",
+    "R": "doc_pen",
+    "note": 2,
+    "card": "Aur <em>UPI</em> atak jaaye toh? 🤔",
+    "show": "Aur UPI se bheja paisa atak jaaye toh?",
+    "say": "Aur UPI se bheja paisa atak jaaye toh?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "B",
+    "R": "doc_check",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.7
+    },
+    "badge": {
+     "0": 0.45,
+     "1": 0.92
+    },
+    "show": "Kisi ko UPI se bheja aur uske account mein nahi pahuncha, toh agle din (T+1) tak wapas. Warna wahi ₹100 roz.",
+    "say": "Kisi ko UPI se bheja aur uske account mein nahi pahuncha, toh agle din tak wapas. Warna wahi sau rupaye roz."
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "end",
+    "L": "vikram_thumbs",
+    "R": "doc_pen",
+    "show": "Yeh RBI ke naye Digital Payments – Customer Protection Directions mein hai. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Yeh RBI ke naye Digital Payments Customer Protection Directions mein hai. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "dicgc",
+  "tag": "🛡️ BANKING RULE · DEPOSIT INSURANCE",
+  "wav": "insta/tts/dicgc.dialog-Duo.wav",
+  "sign": "ENQUIRY",
+  "prop1": "<div class='big'>🏦🔒</div>Bank <span class='red'>band!</span><small>Breaking news</small>",
+  "prop2": "<div class='big'>💳📄</div>Saving + FD + Current<small>Ek hi bank mein</small>",
+  "keys": [
+   "DICGC",
+   "₹5 lakh",
+   "Principal aur interest",
+   "cover nahi",
+   "alag-alag banks",
+   "saare accounts"
+  ],
+  "source": "DICGC: ₹5 lakh per depositor per bank (principal + interest) since 4 Feb 2020",
+  "boardA": {
+   "title": "🛡️ DICGC deposit insurance",
+   "rows": [
+    {
+     "ic": "🏦",
+     "lb": "Har bank mein ₹5 lakh tak",
+     "bd": "SAFE ✓",
+     "c": "g"
+    },
+    {
+     "ic": "➕",
+     "lb": "Principal + interest milakar",
+     "bd": "₹5 LAKH",
+     "c": "a"
+    },
+    {
+     "ic": "⚠️",
+     "lb": "₹5 lakh se upar",
+     "bd": "COVER ✗",
+     "c": "r"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🏦 Ek bank vs do bank",
+   "rows": [
+    {
+     "ic": "🅰️",
+     "lb": "Bank A: saare accounts milakar",
+     "bd": "₹5 LAKH",
+     "c": "g"
+    },
+    {
+     "ic": "🅱️",
+     "lb": "Bank B: alag cover",
+     "bd": "+₹5 LAKH",
+     "c": "g"
+    }
+   ]
+  },
+  "end1": "Har bank mein ₹5 lakh tak safe 🛡️",
+  "end2": "Principal + interest milakar · DICGC · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Meera",
+    "nameL": "Meera",
+    "nameR": "Vikram",
+    "view": "counter",
+    "L": "meera_rush",
+    "R": "vikram_point",
+    "note": 1,
+    "card": "Bank <em>band</em>? Mera paisa? 😟",
+    "show": "Vikram, news mein suna ek bank band ho gaya. Mera paisa toh safe hai na?",
+    "say": "Vikram, news mein suna ek bank band ho gaya. Mera paisa toh safe hai na?",
+    "prop": 1
+   },
+   {
+    "sp": "Vikram",
+    "view": "A",
+    "R": "vikram_point",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.72
+    },
+    "badge": {
+     "0": 0.5,
+     "1": 0.92
+    },
+    "show": "Haan, DICGC ka deposit insurance hai. Har depositor ka, har bank mein, ₹5 lakh tak safe. Principal aur interest milakar.",
+    "say": "Haan, DICGC ka deposit insurance hai. Har depositor ka, har bank mein, paanch lakh rupaye tak safe. Principal aur interest milakar."
+   },
+   {
+    "sp": "Meera",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "vikram_point",
+    "rows": 3,
+    "show": "Aur ₹5 lakh se zyada ho toh?",
+    "say": "Aur paanch lakh se zyada ho toh?"
+   },
+   {
+    "sp": "Vikram",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "vikram_point",
+    "rows": 3,
+    "badge": {
+     "2": 0.25
+    },
+    "react": "😮",
+    "reactAt": 0.3,
+    "reactSide": "L",
+    "show": "Upar wala hissa cover nahi hota. Isliye bada amount alag-alag banks mein rakho.",
+    "say": "Upar wala hissa cover nahi hota. Isliye bada amount alag-alag banks mein rakho."
+   },
+   {
+    "sp": "Meera",
+    "view": "counter",
+    "L": "meera_stand",
+    "R": "vikram_thumbs",
+    "note": 2,
+    "card": "FD + saving, <em>sab milakar?</em> 🤔",
+    "show": "Saving, FD, current, sab milakar?",
+    "say": "Saving, FD, current, sab milakar?"
+   },
+   {
+    "sp": "Vikram",
+    "view": "B",
+    "R": "vikram_thumbs",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.62
+    },
+    "badge": {
+     "0": 0.4,
+     "1": 0.88
+    },
+    "show": "Haan, ek bank mein aapke naam ke saare accounts milakar ₹5 lakh. Doosre bank ka cover alag.",
+    "say": "Haan, ek bank mein aapke naam ke saare accounts milakar paanch lakh. Doosre bank ka cover alag."
+   },
+   {
+    "sp": "Vikram",
+    "view": "end",
+    "L": "meera_stand",
+    "R": "vikram_thumbs",
+    "show": "Aise banking rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Aise banking rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "cheque-validity",
+  "tag": "🧾 RBI RULE · CHEQUE VALIDITY",
+  "wav": "insta/tts/cheque-validity.dialog-Duo.wav",
+  "sign": "CLEARING",
+  "prop1": "<div class='big'>🧾</div>CHEQUE<small>Date: 4 mahine pehle</small>",
+  "prop2": "<div class='big'>📄</div>DEMAND DRAFT<small>Pay order · Banker's cheque</small>",
+  "keys": [
+   "3 mahine",
+   "stale",
+   "pay nahi",
+   "naya maango",
+   "April 2012",
+   "date"
+  ],
+  "source": "RBI: validity of cheques, drafts, pay orders and banker's cheques reduced to 3 months from 1 April 2012",
+  "boardA": {
+   "title": "🧾 Cheque kitne din valid?",
+   "rows": [
+    {
+     "ic": "✅",
+     "lb": "Date se 3 mahine ke andar",
+     "bd": "VALID ✓",
+     "c": "g"
+    },
+    {
+     "ic": "⌛",
+     "lb": "3 mahine ke baad",
+     "bd": "STALE ✗",
+     "c": "r"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "📄 Yahi rule inpe bhi",
+   "rows": [
+    {
+     "ic": "📄",
+     "lb": "Demand draft",
+     "bd": "3 MAHINE",
+     "c": "a"
+    },
+    {
+     "ic": "🏦",
+     "lb": "Pay order / banker's cheque",
+     "bd": "3 MAHINE",
+     "c": "a"
+    },
+    {
+     "ic": "🔁",
+     "lb": "Stale ho gaya?",
+     "bd": "NAYA MAANGO",
+     "c": "g"
+    }
+   ]
+  },
+  "end1": "Cheque · DD · Pay order: 3 mahine valid ⌛",
+  "end2": "RBI rule, 1 April 2012 se · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Rohan",
+    "nameL": "Rohan",
+    "nameR": "Meera",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "meera_stand",
+    "note": 1,
+    "card": "<em>4 mahine</em> purana cheque? 🤔",
+    "show": "Didi, yeh cheque 4 mahine purana hai. Abhi jama kar sakta hoon?",
+    "say": "Didi, yeh cheque chaar mahine purana hai. Abhi jama kar sakta hoon?",
+    "prop": 1
+   },
+   {
+    "sp": "Meera",
+    "view": "A",
+    "R": "meera_stand",
+    "rows": 1,
+    "badge": {
+     "0": 0.7
+    },
+    "show": "Cheque sirf 3 mahine valid hota hai, us par likhi date se.",
+    "say": "Cheque sirf teen mahine valid hota hai, us par likhi date se."
+   },
+   {
+    "sp": "Rohan",
+    "view": "A",
+    "L": "rohan_hold",
+    "R": "meera_stand",
+    "rows": 2,
+    "show": "Toh yeh bekaar ho gaya?",
+    "say": "Toh yeh bekaar ho gaya?"
+   },
+   {
+    "sp": "Meera",
+    "view": "A",
+    "L": "rohan_hold",
+    "R": "meera_stand",
+    "rows": 2,
+    "badge": {
+     "1": 0.35
+    },
+    "react": "😱",
+    "reactAt": 0.4,
+    "reactSide": "L",
+    "show": "Haan, ab yeh stale cheque hai. Bank ise pay nahi karega.",
+    "say": "Haan, ab yeh stale cheque hai. Bank ise pay nahi karega."
+   },
+   {
+    "sp": "Rohan",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "meera_stand",
+    "note": 2,
+    "card": "Aur <em>demand draft</em> ka kya? 🤔",
+    "show": "Aur demand draft ka kya?",
+    "say": "Aur demand draft ka kya?"
+   },
+   {
+    "sp": "Meera",
+    "view": "B",
+    "R": "meera_rush",
+    "rows": 3,
+    "rowAt": {
+     "1": 0.25,
+     "2": 0.66
+    },
+    "badge": {
+     "0": 0.12,
+     "1": 0.42,
+     "2": 0.88
+    },
+    "show": "Draft, pay order aur banker's cheque par bhi wahi 3 mahine ka rule. Purana ho jaaye, toh dene wale se naya maango.",
+    "say": "Draft, pay order aur banker's cheque par bhi wahi teen mahine ka rule. Purana ho jaaye, toh dene wale se naya maango."
+   },
+   {
+    "sp": "Meera",
+    "view": "end",
+    "L": "rohan_hold",
+    "R": "meera_stand",
+    "show": "Yeh rule April 2012 se laagu hai. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Yeh rule April do hazaar baarah se laagu hai. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
  }
 ]

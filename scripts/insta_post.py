@@ -465,6 +465,16 @@ def publish(sha, dry=False):
 def render_manual():
     """Post a ready-made file: insta/manual/next.json = {"files": [...], "caption": "..."} (used once, then cleared)."""
     m = load(ROOT / "insta/manual/next.json", None)
+    qf = ROOT / "insta/manual/queue.json"
+    if not m or not m.get("files"):   # else take the first due item of the queue
+        q = load(qf, [])
+        now = dt.datetime.now(IST)
+        due = [x for x in q if x.get("at") and dt.datetime.fromisoformat(x["at"]) <= now]
+        if due:
+            m = due[0]
+            q.remove(m)
+            qf.write_text(json.dumps(q, ensure_ascii=False, indent=1))
+            (ROOT / "insta/manual/next.json").write_text(json.dumps(m, ensure_ascii=False))
     if not m or not m.get("files"):
         print("Nothing in insta/manual/next.json. Nothing to post.")
         return

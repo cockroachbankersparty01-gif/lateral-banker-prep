@@ -86,6 +86,11 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:In
 .row .lb{flex:1;font:800 46px Inter;color:#1d2433;white-space:nowrap}
 .bd{flex:none;font:800 46px Inter;color:#fff;border-radius:18px;padding:12px 22px;border:4px solid rgba(0,0,0,.2);opacity:0;transform:scale(.3)}
 .g{background:#16a34a}.a{background:#ea8a0c}.r{background:#dc2626}
+/* props + icon rows */
+.prop{position:absolute;left:330px;right:330px;top:528px;background:#fff;border:5px solid #1d2433;border-radius:22px;box-shadow:0 10px 0 #1d2433;text-align:center;padding:10px 12px;font:800 32px/1.2 Inter;color:#1d2433}
+.prop .big{font-size:60px;line-height:1.05}.prop .red{color:#dc2626}.prop small{display:block;font-size:24px;color:#5b6475;margin-top:6px}
+.ic{width:110px;height:110px;flex:none;border-radius:50%;background:#f3f4f6;border:4px solid #1d2433;display:grid;place-items:center;font-size:60px}
+.row .lb{white-space:normal;line-height:1.12;font-size:42px}
 /* end */
 .endc{position:absolute;left:70px;right:70px;top:300px;background:#12306b;border:6px solid #ffd21f;border-radius:36px;color:#fff;text-align:center;padding:40px 30px;box-shadow:0 18px 40px rgba(18,48,107,.3)}
 .endc .e1{font:800 60px/1.2 Inter}.endc .e2{margin-top:22px;font:800 42px/1.3 Inter;color:#ffd21f}
@@ -132,17 +137,22 @@ def build(ep, out):
     def rows(rs):
         h = "<div class='rows'>"
         for r in rs:
-            h += (f"<div class='row'><div class='mini'><b class='{r['cls']}' style='width:{r['keep']}%;background:{r['bg']}'>{'₹'+r['amt'] if r['keep']>=40 else ''}</b></div>"
-                  f"<div class='lb'>{r['lb']}</div><div class='bd {r['c']}'>{r['bd']}</div></div>")
+            if r.get('ic'):
+                left = f"<div class='ic'>{r['ic']}</div>"
+            else:
+                txt = '₹' + r['amt'] if r['keep'] >= 40 else ''
+                left = f"<div class='mini'><b style='width:{r['keep']}%;background:{r['bg']}'>{txt}</b></div>"
+            h += f"<div class='row'>{left}<div class='lb'>{r['lb']}</div><div class='bd {r['c']}'>{r['bd']}</div></div>"
         return h + "</div>"
 
-    nC = note('n500', ep['amt1'], 342, 560, 0.72, 0.76)
-    nC2 = note('n20', ep['amt2'], 342, 560, 0.6, 0.76)
+    prop = lambda h: f"<div class='prop'>{h}</div>"
+    nC = prop(ep['prop1']) if ep.get('prop1') else note('n500', ep.get('amt1', ''), 342, 560, 0.72, 0.76)
+    nC2 = prop(ep['prop2']) if ep.get('prop2') else note('n20', ep.get('amt2', ''), 342, 560, 0.6, 0.76)
     H = f"""<!doctype html><html><head><meta charset='utf-8'><style>{css}</style></head><body>
 <div class='view' id='vC'><div class='sign'>{ep['sign']}</div><div class='win'></div><div class='shelf'><i style='top:30px'></i><i style='top:80px'></i><i style='top:130px'></i></div><div class='desk'></div>
  </div><div id='cn1' style='position:absolute;inset:0;z-index:8;pointer-events:none'>{nC}</div><div id='cn2' style='position:absolute;inset:0;z-index:8;display:none'>{nC2}</div>
-<div class='view board' id='vM'><div class='rays'></div><div class='ground'></div><div class='bt'>{ep['measure']}</div>
- <div style='position:absolute;left:0;top:0'>{note('n500', ep['amt1'], 280, 600, 0.78, 1.0)}</div>
+<div class='view board' id='vM'><div class='rays'></div><div class='ground'></div><div class='bt'>{ep.get('measure', '')}</div>
+ <div style='position:absolute;left:0;top:0'>{note('n500', ep.get('amt1', ''), 280, 600, 0.78, 1.0)}</div>
  <div class='ruler' id='ruler'>{''.join(f"<i style='left:{k*25}%'></i><span style='left:{k*25}%'>{k*25}%</span>" for k in range(5))}</div>
  <div id='scan'></div><div id='pct'>0%</div></div>
 <div class='view board' id='vA'><div class='rays'></div><div class='ground'></div><div class='bt'>{ep['boardA']['title']}</div>{rows(ep['boardA']['rows'])}</div>
@@ -174,7 +184,7 @@ window.setT=t=>{{let k=0;while(k<S.length-1&&t>=S[k+1].a)k++;const s=S[k],since=
  let vs=k;while(vs>0&&S[vs-1].view==s.view)vs--;const inV=t-S[vs].a;
  document.querySelectorAll('.view').forEach(v=>{{v.style.opacity=v.id==vid?Math.min(1,inV/0.25):0;}});
  document.querySelectorAll('.pz').forEach(x=>x.style.display='none');
- const big=s.view=='counter'||s.view=='end';window.__H0=s.view=='end'?540:620;
+ const big=s.view=='counter'||s.view=='end';window.__H0=s.view=='end'?540:(S[0].prop?560:620);
  const firstScene=vs==0||S[vs-1].view!=s.view;const enter=big?inV:9;
  const talkL=s.sp==S[0].nameL,talkR=!talkL;
  if(s.L)person(s.L,'L',big,talkL,en,t,since,enter);if(s.R)person(s.R,'R',big,talkR,en,t,since,enter);

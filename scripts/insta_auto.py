@@ -41,6 +41,19 @@ def main():
     last = max((dt.datetime.fromisoformat(l["at"]) for l in log), default=None)
     if last and (now - last).total_seconds() < 25 * 60:
         print("none"); return
+    # queued ready-made posts (insta/manual/queue.json, each with an "at" time in IST) go first once due
+    try:
+        q = json.loads((ip.ROOT / "insta/manual/queue.json").read_text())
+    except (OSError, ValueError):
+        q = []
+    due = [x for x in q if x.get("at") and dt.datetime.fromisoformat(x["at"]) <= now]
+    if due and auto["tries"].get("q:" + due[0]["at"], 0) < 2:
+        if "--peek" not in sys.argv:
+            k = "q:" + due[0]["at"]
+            auto["tries"][k] = auto["tries"].get(k, 0) + 1
+            st["auto"] = auto
+            ip.STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1))
+        print("manual"); return
     for slot, a, b, sa, sb, names in SLOTS:
         start, end = (sa, sb) if sun else (a, b)
         if not start or not (start <= hm <= end):
