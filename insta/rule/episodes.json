@@ -1249,14 +1249,22 @@
    "SARFAESI",
    "bina court",
    "NPA",
+   "Section 13(2)",
+   "Section 13(4)",
    "60 din",
+   "4 kadam",
    "kabza",
+   "lease",
    "bech",
+   "management",
+   "Manager",
+   "seedha bank",
    "Kheti ki zameen",
    "₹1 lakh",
+   "20%",
    "laagu nahi"
   ],
-  "source": "SARFAESI Act, 2002 – s.13(2) 60-day demand notice, s.13(4) possession/sale, s.31(h) ₹1 lakh and s.31(i) agricultural land exclusions",
+  "source": "SARFAESI Act, 2002 – s.13(2) 60-day demand notice; s.13(4)(a)–(d) measures; s.31(h) ₹1 lakh, s.31(i) agricultural land, s.31(j) dues below 20% of principal and interest",
   "boardA": {
    "title": "🏠 SARFAESI: bina court vasooli",
    "rows": [
@@ -1268,14 +1276,14 @@
     },
     {
      "ic": "2️⃣",
-     "lb": "Demand notice",
+     "lb": "Sec 13(2): demand notice",
      "bd": "60 DIN",
      "c": "a"
     },
     {
      "ic": "3️⃣",
-     "lb": "Phir bhi nahi bhara",
-     "bd": "KABZA 🔒",
+     "lb": "Sec 13(4): bank action",
+     "bd": "4 KADAM",
      "c": "r"
     }
    ]
@@ -1292,6 +1300,12 @@
     {
      "ic": "💰",
      "lb": "₹1 lakh tak ka loan",
+     "bd": "LAAGU NAHI",
+     "c": "g"
+    },
+    {
+     "ic": "📉",
+     "lb": "Baaki < 20% (principal + interest)",
      "bd": "LAAGU NAHI",
      "c": "g"
     }
@@ -1331,10 +1345,10 @@
     "view": "A",
     "rows": 2,
     "badge": {
-     "1": 0.7
+     "1": 0.75
     },
-    "show": "Phir bank 60 din ka demand notice deta hai.",
-    "say": "Phir bank saath din ka demand notice deta hai."
+    "show": "Phir Section 13(2) ke tahat, bank 60 din ka demand notice deta hai.",
+    "say": "Phir Section terah do ke tahat, bank saath din ka demand notice deta hai."
    },
    {
     "sp": "Priya",
@@ -1342,13 +1356,32 @@
     "L": "rohan_hold",
     "rows": 3,
     "badge": {
-     "2": 0.5
+     "2": 0.75
     },
     "react": "😱",
-    "reactAt": 0.55,
+    "reactAt": 0.8,
     "reactSide": "L",
-    "show": "60 din mein paisa nahi bhara, toh bank property ka kabza le sakta hai, aur use bech bhi sakta hai.",
-    "say": "Saath din mein paisa nahi bhara, toh bank property ka kabza le sakta hai, aur use bech bhi sakta hai."
+    "show": "60 din mein paisa nahi bhara, toh Section 13(4) ke tahat bank 4 kadam utha sakta hai.",
+    "say": "Saath din mein paisa nahi bhara, toh Section terah chaar ke tahat bank chaar kadam utha sakta hai."
+   },
+   {
+    "sp": "Priya",
+    "view": "C",
+    "rows": 4,
+    "rowAt": {
+     "0": 0.0,
+     "1": 0.25,
+     "2": 0.42,
+     "3": 0.58
+    },
+    "badge": {
+     "0": 0.2,
+     "1": 0.38,
+     "2": 0.55,
+     "3": 0.95
+    },
+    "show": "Property ka kabza lekar use lease ya bech sakta hai. Business ka management le sakta hai. Manager appoint kar sakta hai. Aur jisne borrower se property li ho aur borrower ko paisa dena ho, usse seedha bank ko paisa dene ko keh sakta hai.",
+    "say": "Property ka kabza lekar use lease ya bech sakta hai. Business ka management le sakta hai. Manager appoint kar sakta hai. Aur jisne borrower se property li ho aur borrower ko paisa dena ho, usse seedha bank ko paisa dene ko keh sakta hai."
    },
    {
     "sp": "Rohan",
@@ -1361,24 +1394,66 @@
     "sp": "Priya",
     "view": "B",
     "L": "rohan_hold",
-    "rows": 2,
+    "rows": 3,
     "rowAt": {
-     "1": 0.55
+     "1": 0.33,
+     "2": 0.6
     },
     "badge": {
-     "0": 0.35,
-     "1": 0.9
+     "0": 0.22,
+     "1": 0.5,
+     "2": 0.95
     },
-    "show": "Nahi! Kheti ki zameen par SARFAESI laagu nahi hota. Aur ₹1 lakh tak ke loan par bhi nahi.",
-    "say": "Nahi! Kheti ki zameen par SARFAESI laagu nahi hota. Aur ek lakh rupaye tak ke loan par bhi nahi."
+    "show": "Nahi! Kheti ki zameen par SARFAESI laagu nahi hota. ₹1 lakh tak ke loan par bhi nahi. Aur agar baaki raqam principal aur interest ka 20% se kam hai, tab bhi nahi.",
+    "say": "Nahi! Kheti ki zameen par SARFAESI laagu nahi hota. Ek lakh rupaye tak ke loan par bhi nahi. Aur agar baaki raqam, principal aur interest ka bees pratishat se kam hai, tab bhi nahi."
    },
    {
     "sp": "Priya",
     "view": "desk",
     "show": "Isliye notice aaye, toh 60 din ke andar bank se baat karo. Aise rules roz seekho, Lateral Banker Prep ke saath!",
     "say": "Isliye notice aaye, toh saath din ke andar bank se baat karo. Aise rules roz seekho, Lateral Banker Prep ke saath!",
-    "card": "NPA → 60 din → <em>kabza</em> 🏠<br><span style='font-size:38px;color:#16a34a'>Kheti ki zameen & ₹1 lakh tak: laagu nahi</span>"
+    "card": "NPA → 60 din → <em>kabza</em> 🏠<br><span style='font-size:36px;color:#16a34a'>Kheti · ₹1 lakh tak · 20% se kam: laagu nahi</span>"
    }
+  ],
+  "boardC": {
+   "title": "⚖️ Sec 13(4): bank kya kar sakta hai?",
+   "rows": [
+    {
+     "ic": "🔒",
+     "lb": "(a) Kabza + lease / bechna",
+     "bd": "✓",
+     "c": "r"
+    },
+    {
+     "ic": "🏭",
+     "lb": "(b) Business ka management",
+     "bd": "✓",
+     "c": "r"
+    },
+    {
+     "ic": "👔",
+     "lb": "(c) Manager appoint karna",
+     "bd": "✓",
+     "c": "r"
+    },
+    {
+     "ic": "💸",
+     "lb": "(d) Borrower ke dendaar se seedha vasooli",
+     "bd": "✓",
+     "c": "r"
+    }
+   ]
+  },
+  "at": [
+   0,
+   3.7,
+   8.75,
+   11.35,
+   15.2,
+   19.9,
+   31.9,
+   33.95,
+   42.65
   ]
  }
 ]

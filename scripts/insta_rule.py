@@ -65,7 +65,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;font-family:In
 .board{background:radial-gradient(circle at 50% 30%,var(--c1) 0,var(--c2) 70%)}
 .board .rays{position:absolute;inset:-400px;background:repeating-conic-gradient(from 0deg at 50% 45%,rgba(255,255,255,.10) 0 8deg,transparent 8deg 16deg)}
 .board .ground{position:absolute;left:0;right:0;top:1250px;bottom:0;background:var(--c3)}
-#vM{--c1:#f9fbe9;--c2:#cfe3b4;--c3:#2f6b34}#vA{--c1:#f3fae6;--c2:#c3e0a6;--c3:#2f6b34}#vB{--c1:#fff6dc;--c2:#f0d58a;--c3:#8a6414}#vE{--c1:#eef4ff;--c2:#c9dbff;--c3:#12306b}
+#vM{--c1:#f9fbe9;--c2:#cfe3b4;--c3:#2f6b34}#vA{--c1:#f3fae6;--c2:#c3e0a6;--c3:#2f6b34}#vB{--c1:#fff6dc;--c2:#f0d58a;--c3:#8a6414}#vX{--c1:#fdeeee;--c2:#f2b8b5;--c3:#8f1d1d}#vE{--c1:#eef4ff;--c2:#c9dbff;--c3:#12306b}
 .bt{position:absolute;top:300px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;border:5px solid #1d2433;border-radius:22px;padding:12px 34px;font:800 54px Inter;color:#1d2433;box-shadow:0 8px 0 #1d2433}
 /* note */
 .note{position:absolute;height:250px;width:520px;border-radius:14px;border:6px solid rgba(0,0,0,.25);overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.18)}
@@ -172,6 +172,7 @@ def build(ep, out):
  <div id='scan'></div><div id='pct'>0%</div></div>
 <div class='view board' id='vA'><div class='rays'></div><div class='ground'></div><div class='bt'>{ep['boardA']['title']}</div>{rows(ep['boardA']['rows'])}</div>
 <div class='view board' id='vB'><div class='rays'></div><div class='ground'></div><div class='bt'>{ep['boardB']['title']}</div>{rows(ep['boardB']['rows'])}</div>
+{("<div class='view board' id='vX'><div class='rays'></div><div class='ground'></div><div class='bt'>"+ep['boardC']['title']+"</div>"+rows(ep['boardC']['rows'])+"</div>") if ep.get('boardC') else ''}
 <div class='view board' id='vE'><div class='rays'></div><div class='ground'></div><div class='endc'><div class='e1'>{ep['end1']}</div><div class='e2'>{ep['end2']}</div></div></div>
 {desk_html}<div id='card'></div><div id='people'>{imgs}</div><div id='rx'></div><div class='nm' id='nL'></div><div class='nm' id='nR'></div>
 <div class='brand'><span class='l'>LATERAL</span> BANKER <span class='p'>PREP</span></div><div class='tag'>{ep['tag']}</div>
@@ -195,7 +196,7 @@ function person(p,side,big,talk,en,t,since,enter){{const el=$('p_'+p);if(!el)ret
   return {{x,w,top:base-H0}};}}
 window.setT=t=>{{let k=0;while(k<S.length-1&&t>=S[k+1].a)k++;const s=S[k],since=t-s.a,len=s.b-s.a,pr=since/len;
  const i0=Math.min(ENV.length-1,Math.floor(t*30)),en=((ENV[i0]||0)+(ENV[i0+1]||0))/2;
- const vid={{counter:'vC',measure:'vM',A:'vA',B:'vB',end:'vE',desk:'vD'}}[s.view];
+ const vid={{counter:'vC',measure:'vM',A:'vA',B:'vB',C:'vX',end:'vE',desk:'vD'}}[s.view];
  let vs=k;while(vs>0&&S[vs-1].view==s.view)vs--;const inV=t-S[vs].a;
  document.querySelectorAll('.view').forEach(v=>{{v.style.opacity=v.id==vid?Math.min(1,inV/0.25):0;}});
  document.querySelectorAll('.pz').forEach(x=>x.style.display='none');
@@ -207,7 +208,7 @@ window.setT=t=>{{let k=0;while(k<S.length-1&&t>=S[k+1].a)k++;const s=S[k],since=
  // desk close-up + face-cam bubble
  if(DK){{const dt=DK.who==s.sp;const F0=$('dkF'),B0=$('dkB');
    const z=1+0.03*Math.min(1,inV/len)+(dt?en*0.004:0);F0.style.transform=`scale(${{DK.sc*z}}) translate(${{-(z-1)*540/DK.sc}}px,0)`;
-   B0.style.display=(s.view=='A'||s.view=='B')?'block':'none';$('dkb').style.transform=`translate(${{DK.bx}}px,${{DK.by+Math.sin(t*2)*3}}px) scale(${{DK.bs}})`;
+   B0.style.display=(s.view=='A'||s.view=='B'||s.view=='C')?'block':'none';$('dkb').style.transform=`translate(${{DK.bx}}px,${{DK.by+Math.sin(t*2)*3}}px) scale(${{DK.bs}})`;
    [F0,$('dkb')].forEach(el=>{{const mg=el.querySelector('.mg');if(!mg)return;const f=DK.f,mw=f[2];
      if(dt&&en>0.04){{mg.style.display='';const op=Math.min(1,en*1.7);const mo=mg.querySelector('.mo'),tg=mg.querySelector('.tg'),th=mg.querySelector('.th'),cl=mg.querySelector('.cl');mo.setAttribute('rx',mw*0.52);tg.setAttribute('rx',mw*0.28);
        const ry=op*mw*0.2*(0.7+0.3*Math.abs(Math.sin(t*23)));mo.setAttribute('ry',Math.max(0.1,ry));mo.style.display=op>0?'':'none';cl.style.display=op>0?'none':'';
@@ -222,14 +223,17 @@ window.setT=t=>{{let k=0;while(k<S.length-1&&t>=S[k+1].a)k++;const s=S[k],since=
  // measuring
  if(s.view=='measure'){{const g=sm(Math.min(1,since/(len*0.8)))*0.78;const x0=170,wR=740;$('scan').style.left=(x0+wR*g-4)+'px';$('pct').style.left=(x0+wR*g)+'px';$('pct').textContent=Math.round(g*100)+'%';}}
  // rows and badges
- ['vA','vB'].forEach(v=>{{if(v!==vid)return;const rs=[...document.querySelectorAll('#'+v+' .row')];
+ ['vA','vB','vX'].forEach(v=>{{if(v!==vid)return;const rs=[...document.querySelectorAll('#'+v+' .row')];
    rs.forEach((r,i)=>{{let st=null;for(let j=vs;j<=k;j++){{if((S[j].rows||0)>i){{st=S[j].a+((S[j].rowAt||{{}})[i]||0)*(S[j].b-S[j].a);break;}}}}
      const a=st==null?0:sm((t-st)/0.3);r.style.opacity=a;r.style.transform=`translateX(${{(1-a)*-60}}px)`;
      const b=r.querySelector('.bd');let bt=null;for(let j=vs;j<=k;j++){{const at=(S[j].badge||{{}})[i];if(at!=null){{bt=S[j].a+at*(S[j].b-S[j].a);break;}}}}
      const ba=bt==null?0:sm((t-bt)/0.2);b.style.opacity=ba;b.style.transform=`scale(${{0.3+0.7*ba+(ba>0&&ba<1?0.25*Math.sin(ba*Math.PI):0)}})`;}});}});
  // reaction
  const rx=$('rx');if(s.react&&pr>(s.reactAt||0)){{const q=sm((pr-(s.reactAt||0))*len/0.2);rx.style.display='block';rx.textContent=s.react;rx.style.left=(s.reactSide=='R'?820:100)+'px';rx.style.top=(big?640:1180)+'px';rx.style.transform=`scale(${{q}})`;}}else rx.style.display='none';
- $('cap').innerHTML='<span class="w">'+s.sp+':</span> '+s.show.replace(K,'<b>$1</b>');
+ let ct=s.show;{{const parts=s.show.match(/[^.!?]+[.!?]*\\s*/g)||[s.show];if(ct.length>95&&parts.length>1){{const tot=parts.reduce((a,p)=>a+p.length,0);let acc=0,pick=parts[parts.length-1];
+   const groups=[];let cur='';parts.forEach(p=>{{if((cur+p).length>95&&cur){{groups.push(cur);cur=p;}}else cur+=p;}});if(cur)groups.push(cur);
+   for(const g of groups){{acc+=g.length;if(pr<=acc/tot){{pick=g;break;}}}}ct=pick.trim();}}}}
+ $('cap').innerHTML='<span class="w">'+s.sp+':</span> '+ct.replace(K,'<b>$1</b>');
  $('bar').style.width=(t/T*100)+'%';}};
 </script></body></html>"""
     fr = Path('/tmp/rulefr'); fr.mkdir(exist_ok=True)
