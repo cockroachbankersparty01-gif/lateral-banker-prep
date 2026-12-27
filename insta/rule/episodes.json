@@ -1,0 +1,179 @@
+[
+ {
+  "id": "note-refund",
+  "tag": "💸 RBI RULE · KATA-PHATA NOTE",
+  "wav": "insta/tts/note-refund.dialog-Duo.wav",
+  "sign": "CASH COUNTER",
+  "amt1": "500",
+  "amt2": "20",
+  "measure": "Pehle naapo! 📏",
+  "keys": [
+   "80%",
+   "40%",
+   "50%",
+   "poora",
+   "aadha",
+   "kuch nahi",
+   "zero",
+   "kisi bhi bank branch"
+  ],
+  "source": "RBI (Note Refund) Rules, 2009 as amended in 2018; Master Direction – Facility for Exchange of Notes and Coins",
+  "boardA": {
+   "title": "₹50 aur usse bade",
+   "rows": [
+    {
+     "amt": "500",
+     "cls": "",
+     "bg": "#cfc8b8",
+     "keep": 88,
+     "lb": "80% se zyada",
+     "bd": "POORA ✓",
+     "c": "g"
+    },
+    {
+     "amt": "500",
+     "cls": "",
+     "bg": "#cfc8b8",
+     "keep": 60,
+     "lb": "40% – 80%",
+     "bd": "AADHA ½",
+     "c": "a"
+    },
+    {
+     "amt": "500",
+     "cls": "",
+     "bg": "#cfc8b8",
+     "keep": 28,
+     "lb": "40% se kam",
+     "bd": "₹0 ✗",
+     "c": "r"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "₹20 tak ke note",
+   "rows": [
+    {
+     "amt": "20",
+     "cls": "",
+     "bg": "#d7e398",
+     "keep": 66,
+     "lb": "50% se zyada",
+     "bd": "POORA ✓",
+     "c": "g"
+    },
+    {
+     "amt": "20",
+     "cls": "",
+     "bg": "#d7e398",
+     "keep": 34,
+     "lb": "Warna",
+     "bd": "₹0 ✗",
+     "c": "r"
+    }
+   ]
+  },
+  "end1": "Kata-phata note? Kisi bhi bank branch mein badlo 🏦",
+  "end2": "Aise RBI rules roz seekho · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Rohan",
+    "nameL": "Rohan",
+    "nameR": "Tara",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "tara_stand",
+    "note": 1,
+    "card": "₹500 <em>phat gaya!</em> Kitne milenge? 🤔",
+    "say": "Ma'am, yeh paanch sau ka note phat gaya! Ab kitne milenge?",
+    "show": "Ma'am, yeh ₹500 ka note phat gaya! Ab kitne milenge?"
+   },
+   {
+    "sp": "Tara",
+    "view": "measure",
+    "R": "tara_present",
+    "say": "Ghabraao mat. Pehle naapte hain, note ka kitna hissa bacha hai.",
+    "show": "Ghabraao mat. Pehle naapte hain, note ka kitna hissa bacha hai."
+   },
+   {
+    "sp": "Tara",
+    "view": "A",
+    "R": "tara_present",
+    "rows": 1,
+    "badge": {
+     "0": 0.75
+    },
+    "say": "Pachaas rupaye aur usse bade note: assi pratishat se zyada bacha, toh poora paisa.",
+    "show": "₹50 aur usse bade note: 80% se zyada bacha, toh poora paisa."
+   },
+   {
+    "sp": "Tara",
+    "view": "A",
+    "R": "tara_present",
+    "rows": 2,
+    "badge": {
+     "1": 0.7
+    },
+    "say": "Chaalis se assi pratishat tak, toh aadha.",
+    "show": "40% se 80% tak, toh aadha."
+   },
+   {
+    "sp": "Rohan",
+    "view": "A",
+    "L": "rohan_hold",
+    "R": "tara_present",
+    "rows": 3,
+    "say": "Aur chaalis se kam?",
+    "show": "Aur 40% se kam?"
+   },
+   {
+    "sp": "Tara",
+    "view": "A",
+    "L": "rohan_hold",
+    "R": "tara_present",
+    "rows": 3,
+    "badge": {
+     "2": 0.2
+    },
+    "react": "😱",
+    "reactAt": 0.35,
+    "reactSide": "L",
+    "say": "Toh kuch nahi.",
+    "show": "Toh kuch nahi."
+   },
+   {
+    "sp": "Rohan",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "tara_stand",
+    "note": 2,
+    "card": "Aur <em>₹20</em> ka note? 🤔",
+    "say": "Aur yeh bees rupaye ka note?",
+    "show": "Aur yeh ₹20 ka note?"
+   },
+   {
+    "sp": "Tara",
+    "view": "B",
+    "R": "tara_present",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.7
+    },
+    "badge": {
+     "0": 0.55,
+     "1": 0.9
+    },
+    "say": "Bees tak ke notes mein seedha hisaab. Aadhe se zyada bacha, toh poora. Warna zero.",
+    "show": "₹20 tak ke notes mein seedha hisaab. 50% se zyada bacha, toh poora. Warna zero."
+   },
+   {
+    "sp": "Tara",
+    "view": "end",
+    "L": "rohan_hold",
+    "R": "tara_present",
+    "say": "Aur yeh note aap kisi bhi bank branch mein badal sakte ho. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "show": "Aur yeh note aap kisi bhi bank branch mein badal sakte ho. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ }
+]
