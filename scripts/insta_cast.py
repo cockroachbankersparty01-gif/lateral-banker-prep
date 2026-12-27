@@ -17,7 +17,8 @@ VOICES = {"Vikram": "Puck", "Tara": "Kore", "Doc": "Charon", "Rohan": "Fenrir", 
 NAMES = {"Doc": "Sir Doc"}
 GAP = 0.8
 # face points in each pose image (pixels): mouth x, y, width, left eye x, y, right eye x, y, eye radius
-FACE = {"vikram_point": (174, 127, 37, 160, 85, 195, 85, 8), "vikram_thumbs": (195, 133, 30, 187, 93, 222, 100, 8),
+FACE = {"priya_stand": (335, 295, 76, 283, 205, 383, 203, 16), "priya_teach": (210, 200, 48, 177, 142, 247, 137, 10), "priya_wave": (251, 182, 47, 212, 122, 280, 120, 10),
+        "vikram_point": (174, 127, 37, 160, 85, 195, 85, 8), "vikram_thumbs": (195, 133, 30, 187, 93, 222, 100, 8),
         "tara_present": (277, 123, 28, 263, 86, 297, 86, 8), "tara_stand": (148, 115, 30, 128, 79, 168, 79, 8),
         "doc_pen": (204, 143, 40, 175, 95, 225, 95, 8), "doc_check": (228, 167, 26, 235, 115, 277, 128, 7),
         "rohan_point": (257, 170, 44, 218, 128, 268, 123, 10), "rohan_hold": (147, 145, 46, 127, 106, 175, 106, 10),
