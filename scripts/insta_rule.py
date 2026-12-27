@@ -15,12 +15,12 @@ CAST = (ROOT / 'insta/characters/cast').as_uri()
 EPS = ROOT / 'insta/rule/episodes.json'
 
 
-def face_data(poses):
+def face_data(poses, paths=None, faces=None):
     from PIL import Image
     out = {}
     for p in poses:
-        im = Image.open(ROOT / f'insta/characters/cast/{p}.png').convert('RGBA')
-        f = FACE.get(p)
+        im = Image.open((paths or {}).get(p) or ROOT / f'insta/characters/cast/{p}.png').convert('RGBA')
+        f = (faces or {}).get(p) or FACE.get(p)
         d = dict(w=im.width, h=im.height)
         if f:
             mx, my, mw, lx, ly, rx, ry, er = f
@@ -124,6 +124,20 @@ def build(ep, out):
     fd = face_data(poses)
     imgs = "".join(f"<div class='pz' id='p_{p}' data-w='{d['w']}' data-h='{d['h']}'><img src='{CAST}/{p}.png'>{overlay(p, d)}</div>" for p, d in fd.items())
     F = {p: d['f'] for p, d in fd.items() if 'f' in d}
+    desk_html = ""; DK = None
+    if ep.get('desk'):
+        dk = ep['desk']; dpath = ROOT / dk['img']
+        dd = face_data(['desk'], {'desk': dpath}, {'desk': tuple(dk['face'])})['desk']
+        inner = f"<img src='{dpath.as_uri()}' style='display:block;width:100%;height:100%'>" + overlay('desk', dd)
+        sc = 1080 / dd['w']
+        lx, ly, lr = dk['logo']
+        logo = open(ROOT / 'insta/rule/desk/logo.svg').read()
+        desk_html = (f"<div class='view' id='vD'><div class='dk' id='dkF' style='position:absolute;left:0;top:0;width:{dd['w']}px;height:{dd['h']}px;transform-origin:0 0'>{inner}</div>"
+                     f"<div style='position:absolute;left:{lx*sc-lr}px;top:{ly*sc-lr}px;width:{2*lr}px;height:{2*lr}px;border-radius:50%;background:#0F1729;border:5px solid #F29F1A;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)'>{logo}</div></div>"
+                     f"<div id='dkB' style='position:absolute;right:36px;top:1170px;width:400px;height:400px;border-radius:50%;overflow:hidden;border:8px solid #fff;box-shadow:0 10px 28px rgba(0,0,0,.35);display:none;z-index:7;background:#cfd6e6'>"
+                     f"<div class='dk' id='dkb' style='position:absolute;left:0;top:0;width:{dd['w']}px;height:{dd['h']}px;transform-origin:0 0'>{inner.replace('b_desk','b_desk2')}</div></div>")
+        cx, cy, bs = dk['bubble']
+        DK = dict(f=list(dk['face']), sc=sc, bs=bs, bx=200 - cx * bs, by=200 - cy * bs, who=dk['who'])
     css = CSS.replace('FD', (ROOT / 'insta/assets/fonts').as_uri()).replace('AD', (ROOT / 'insta/assets').as_uri())
     keys = ep.get('keys', []) + ["Lateral Banker Prep"]
     KRE = "(" + "|".join(re.escape(k) for k in keys) + ")"
@@ -159,11 +173,11 @@ def build(ep, out):
 <div class='view board' id='vA'><div class='rays'></div><div class='ground'></div><div class='bt'>{ep['boardA']['title']}</div>{rows(ep['boardA']['rows'])}</div>
 <div class='view board' id='vB'><div class='rays'></div><div class='ground'></div><div class='bt'>{ep['boardB']['title']}</div>{rows(ep['boardB']['rows'])}</div>
 <div class='view board' id='vE'><div class='rays'></div><div class='ground'></div><div class='endc'><div class='e1'>{ep['end1']}</div><div class='e2'>{ep['end2']}</div></div></div>
-<div id='card'></div><div id='people'>{imgs}</div><div id='rx'></div><div class='nm' id='nL'></div><div class='nm' id='nR'></div>
+{desk_html}<div id='card'></div><div id='people'>{imgs}</div><div id='rx'></div><div class='nm' id='nL'></div><div class='nm' id='nR'></div>
 <div class='brand'><span class='l'>LATERAL</span> BANKER <span class='p'>PREP</span></div><div class='tag'>{ep['tag']}</div>
 <div class='capbg'></div><div class='cap' id='cap'></div><div id='bar'></div>
 <script>const ENV={json.dumps([round(x, 3) for x in env])},S={json.dumps(segs, ensure_ascii=False)},F={json.dumps(F)},T={total:.2f};
-const K=new RegExp({json.dumps(KRE)},'gi');const $=id=>document.getElementById(id);const sm=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const DK={json.dumps(DK)};const K=new RegExp({json.dumps(KRE)},'gi');const $=id=>document.getElementById(id);const sm=x=>x<0?0:x>1?1:x*x*(3-2*x);
 function person(p,side,big,talk,en,t,since,enter){{const el=$('p_'+p);if(!el)return null;el.style.display='block';
   const nw=+el.dataset.w,nh=+el.dataset.h,H0=big?(window.__H0||620):560,sc0=H0/nh,w=nw*sc0;el.style.width=w+'px';el.style.height=H0+'px';
   const base=big?1250:1600;const x=side=='L'?(big?Math.max(10,300-w/2):Math.max(0,200-w/2)):(big?Math.min(1070-w,790-w/2):Math.min(1080-w,880-w/2));
@@ -181,7 +195,7 @@ function person(p,side,big,talk,en,t,since,enter){{const el=$('p_'+p);if(!el)ret
   return {{x,w,top:base-H0}};}}
 window.setT=t=>{{let k=0;while(k<S.length-1&&t>=S[k+1].a)k++;const s=S[k],since=t-s.a,len=s.b-s.a,pr=since/len;
  const i0=Math.min(ENV.length-1,Math.floor(t*30)),en=((ENV[i0]||0)+(ENV[i0+1]||0))/2;
- const vid={{counter:'vC',measure:'vM',A:'vA',B:'vB',end:'vE'}}[s.view];
+ const vid={{counter:'vC',measure:'vM',A:'vA',B:'vB',end:'vE',desk:'vD'}}[s.view];
  let vs=k;while(vs>0&&S[vs-1].view==s.view)vs--;const inV=t-S[vs].a;
  document.querySelectorAll('.view').forEach(v=>{{v.style.opacity=v.id==vid?Math.min(1,inV/0.25):0;}});
  document.querySelectorAll('.pz').forEach(x=>x.style.display='none');
@@ -190,6 +204,17 @@ window.setT=t=>{{let k=0;while(k<S.length-1&&t>=S[k+1].a)k++;const s=S[k],since=
  const talkL=s.sp==S[0].nameL,talkR=!talkL;
  if(s.L)person(s.L,'L',big,talkL,en,t,since,enter);if(s.R)person(s.R,'R',big,talkR,en,t,since,enter);
  if(!big){{$('nL').style.display='none';$('nR').style.display='none';}}
+ // desk close-up + face-cam bubble
+ if(DK){{const dt=DK.who==s.sp;const F0=$('dkF'),B0=$('dkB');
+   const z=1+0.03*Math.min(1,inV/len)+(dt?en*0.004:0);F0.style.transform=`scale(${{DK.sc*z}}) translate(${{-(z-1)*540/DK.sc}}px,0)`;
+   B0.style.display=(s.view=='A'||s.view=='B')?'block':'none';$('dkb').style.transform=`translate(${{DK.bx}}px,${{DK.by+Math.sin(t*2)*3}}px) scale(${{DK.bs}})`;
+   [F0,$('dkb')].forEach(el=>{{const mg=el.querySelector('.mg');if(!mg)return;const f=DK.f,mw=f[2];
+     if(dt&&en>0.04){{mg.style.display='';const op=Math.min(1,en*1.7);const mo=mg.querySelector('.mo'),tg=mg.querySelector('.tg'),th=mg.querySelector('.th'),cl=mg.querySelector('.cl');mo.setAttribute('rx',mw*0.52);tg.setAttribute('rx',mw*0.28);
+       const ry=op*mw*0.2*(0.7+0.3*Math.abs(Math.sin(t*23)));mo.setAttribute('ry',Math.max(0.1,ry));mo.style.display=op>0?'':'none';cl.style.display=op>0?'none':'';
+       tg.setAttribute('cy',f[1]+ry*0.5);tg.setAttribute('ry',ry*0.35);tg.style.display=op>0.3?'':'none';const tw=mw*0.62*Math.sqrt(Math.max(0,1-0.72*0.72));th.setAttribute('x',f[0]-tw);th.setAttribute('width',2*tw);th.setAttribute('y',f[1]-ry*0.72);th.setAttribute('height',Math.max(2,ry*0.28));th.style.display=op>0.25?'':'none';}}
+     else mg.style.display='none';
+     const lids=el.querySelector('.lids');if(lids)lids.style.display=(t%3.7)<0.13?'':'none';}});
+   const dv=s.view=='desk';document.querySelector('.brand').style.opacity=dv?0:1;document.querySelector('.tag').style.opacity=dv?0:1;$('card').style.top=dv?'26px':'';$('card').style.fontSize=dv?'50px':'';}}
  // counter extras
  $('cn1').style.display=s.note==2?'none':'';$('cn2').style.display=s.note==2?'':'none';
  const cnote=s.note==2?$('cn2'):$('cn1');cnote.style.transform=`translateY(${{-30*sm(inV/0.4)+Math.sin(t*2)*6}}px) rotate(${{-4+Math.sin(t*1.5)*2}}deg)`;cnote.style.opacity=s.view=='counter'?Math.min(1,inV/0.25):0;if(s.view!='counter'){{$('cn1').style.display='none';$('cn2').style.display='none';}}

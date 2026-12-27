@@ -1215,5 +1215,170 @@
     "say": "Toh aaj hi apne account ka nominee update karo. Aise rules roz seekho, Lateral Banker Prep ke saath!"
    }
   ]
+ },
+ {
+  "id": "sarfaesi",
+  "tag": "🏠 BANKING LAW · SARFAESI",
+  "wav": "insta/tts/sarfaesi.dialog-Duo.wav",
+  "sign": "",
+  "desk": {
+   "img": "insta/rule/desk/priya-desk.png",
+   "face": [
+    755,
+    1045,
+    200,
+    612,
+    815,
+    890,
+    812,
+    44
+   ],
+   "logo": [
+    1353,
+    305,
+    78
+   ],
+   "bubble": [
+    752,
+    960,
+    0.42
+   ],
+   "who": "Priya"
+  },
+  "keys": [
+   "SARFAESI",
+   "bina court",
+   "NPA",
+   "60 din",
+   "kabza",
+   "bech",
+   "Kheti ki zameen",
+   "₹1 lakh",
+   "laagu nahi"
+  ],
+  "source": "SARFAESI Act, 2002 – s.13(2) 60-day demand notice, s.13(4) possession/sale, s.31(h) ₹1 lakh and s.31(i) agricultural land exclusions",
+  "boardA": {
+   "title": "🏠 SARFAESI: bina court vasooli",
+   "rows": [
+    {
+     "ic": "1️⃣",
+     "lb": "Loan NPA ho gaya",
+     "bd": "NPA",
+     "c": "a"
+    },
+    {
+     "ic": "2️⃣",
+     "lb": "Demand notice",
+     "bd": "60 DIN",
+     "c": "a"
+    },
+    {
+     "ic": "3️⃣",
+     "lb": "Phir bhi nahi bhara",
+     "bd": "KABZA 🔒",
+     "c": "r"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🚫 Yahan SARFAESI nahi",
+   "rows": [
+    {
+     "ic": "🌾",
+     "lb": "Kheti ki zameen",
+     "bd": "LAAGU NAHI",
+     "c": "g"
+    },
+    {
+     "ic": "💰",
+     "lb": "₹1 lakh tak ka loan",
+     "bd": "LAAGU NAHI",
+     "c": "g"
+    }
+   ]
+  },
+  "end1": "SARFAESI: NPA → 60 din notice → kabza 🏠",
+  "end2": "Kheti ki zameen & ₹1 lakh tak ke loan par laagu nahi · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Rohan",
+    "nameL": "Rohan",
+    "nameR": "Priya",
+    "view": "desk",
+    "card": "Bina court <em>ghar</em> le lenge? 😟",
+    "show": "Ma'am, bank ne notice bheja hai. Kya bina court ke mera ghar le lenge?",
+    "say": "Ma'am, bank ne notice bheja hai. Kya bina court ke mera ghar le lenge?"
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "<em>SARFAESI</em>: bina court vasooli ⚖️",
+    "show": "Haan, SARFAESI Act mein bank bina court ke vasooli kar sakta hai. Par iske steps hote hain.",
+    "say": "Haan, SARFAESI Act mein bank bina court ke vasooli kar sakta hai. Par iske steps hote hain."
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "rows": 1,
+    "badge": {
+     "0": 0.7
+    },
+    "show": "Pehla, aapka loan NPA hona chahiye.",
+    "say": "Pehla, aapka loan NPA hona chahiye."
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "rows": 2,
+    "badge": {
+     "1": 0.7
+    },
+    "show": "Phir bank 60 din ka demand notice deta hai.",
+    "say": "Phir bank saath din ka demand notice deta hai."
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "rohan_hold",
+    "rows": 3,
+    "badge": {
+     "2": 0.5
+    },
+    "react": "😱",
+    "reactAt": 0.55,
+    "reactSide": "L",
+    "show": "60 din mein paisa nahi bhara, toh bank property ka kabza le sakta hai, aur use bech bhi sakta hai.",
+    "say": "Saath din mein paisa nahi bhara, toh bank property ka kabza le sakta hai, aur use bech bhi sakta hai."
+   },
+   {
+    "sp": "Rohan",
+    "view": "desk",
+    "card": "Mera <em>khet</em> bhi? 🌾",
+    "show": "Toh mera khet bhi chala jaayega?",
+    "say": "Toh mera khet bhi chala jaayega?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "L": "rohan_hold",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.55
+    },
+    "badge": {
+     "0": 0.35,
+     "1": 0.9
+    },
+    "show": "Nahi! Kheti ki zameen par SARFAESI laagu nahi hota. Aur ₹1 lakh tak ke loan par bhi nahi.",
+    "say": "Nahi! Kheti ki zameen par SARFAESI laagu nahi hota. Aur ek lakh rupaye tak ke loan par bhi nahi."
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "show": "Isliye notice aaye, toh 60 din ke andar bank se baat karo. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Isliye notice aaye, toh saath din ke andar bank se baat karo. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "card": "NPA → 60 din → <em>kabza</em> 🏠<br><span style='font-size:38px;color:#16a34a'>Kheti ki zameen & ₹1 lakh tak: laagu nahi</span>"
+   }
+  ]
  }
 ]
