@@ -601,5 +601,183 @@
     "say": "Yeh rule April do hazaar baarah se laagu hai. Aise rules roz seekho, Lateral Banker Prep ke saath!"
    }
   ]
+ },
+ {
+  "id": "counterfeit-note",
+  "tag": "🔍 RBI RULE · NAKLI NOTE",
+  "wav": "insta/tts/counterfeit-note.dialog-Duo.wav",
+  "sign": "CASH COUNTER",
+  "prop1": "<div class='big'>💵</div>₹500 jama<small>Cash deposit</small>",
+  "prop2": "<div class='big'>🔍</div><span class='red'>NAKLI!</span><small>Machine check failed</small>",
+  "keys": [
+   "nakli",
+   "Counterfeit Note",
+   "thappa",
+   "receipt",
+   "mahine ki report",
+   "FIR",
+   "4 note",
+   "5 ya zyada"
+  ],
+  "source": "RBI Master Direction on Counterfeit Notes – Detection, Reporting and Monitoring (1 Apr 2026, updated 1 Sep 2026), paras 2–5",
+  "boardA": {
+   "title": "🚫 Nakli note pakda gaya",
+   "rows": [
+    {
+     "ic": "🔖",
+     "lb": "'COUNTERFEIT NOTE' ka thappa",
+     "bd": "THAPPA",
+     "c": "r"
+    },
+    {
+     "ic": "🔒",
+     "lb": "Bank note rakh leta hai",
+     "bd": "ZABT",
+     "c": "r"
+    },
+    {
+     "ic": "💸",
+     "lb": "Paisa / account credit",
+     "bd": "₹0 ✗",
+     "c": "r"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🧾 Aage kya hota hai?",
+   "rows": [
+    {
+     "ic": "🧾",
+     "lb": "Aapko receipt milti hai",
+     "bd": "RECEIPT ✓",
+     "c": "g"
+    },
+    {
+     "ic": "📋",
+     "lb": "1–4 note: mahine ki report",
+     "bd": "POLICE",
+     "c": "a"
+    },
+    {
+     "ic": "🚨",
+     "lb": "5 ya zyada note",
+     "bd": "TURANT FIR",
+     "c": "r"
+    }
+   ]
+  },
+  "end1": "Nakli note? Thappa, zabt, ₹0 🚫",
+  "end2": "Receipt milegi · 1–4 note: monthly report · 5+: FIR · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Rohan",
+    "nameL": "Rohan",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "₹500 <em>jama</em> karna hai 💵",
+    "show": "Ma'am, yeh ₹500 ka note jama karna hai.",
+    "say": "Ma'am, yeh paanch sau ka note jama karna hai."
+   },
+   {
+    "sp": "Priya",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "priya_stand",
+    "note": 2,
+    "card": "Yeh note <em>nakli</em> hai! 🔍",
+    "react": "😳",
+    "reactAt": 0.55,
+    "reactSide": "L",
+    "show": "Ek minute... yeh note toh nakli hai!",
+    "say": "Ek minute... yeh note toh nakli hai!"
+   },
+   {
+    "sp": "Rohan",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "priya_stand",
+    "note": 2,
+    "card": "Toh <em>wapas</em> de do na! 🙏",
+    "show": "Nakli? Toh wapas de do na!",
+    "say": "Nakli? Toh wapas de do na!"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "R": "priya_teach",
+    "rows": 3,
+    "rowAt": {
+     "1": 0.45,
+     "2": 0.78
+    },
+    "badge": {
+     "0": 0.3,
+     "1": 0.62,
+     "2": 0.92
+    },
+    "show": "Bilkul nahi. Nakli note par 'Counterfeit Note' ka thappa lagta hai, aur bank use rakh leta hai. Uska paisa bhi nahi milta.",
+    "say": "Bilkul nahi. Nakli note par Counterfeit Note ka thappa lagta hai, aur bank use rakh leta hai. Uska paisa bhi nahi milta."
+   },
+   {
+    "sp": "Rohan",
+    "view": "A",
+    "L": "rohan_hold",
+    "R": "priya_teach",
+    "rows": 3,
+    "show": "Toh mere paas saboot kya hai?",
+    "say": "Toh mere paas saboot kya hai?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "R": "priya_wave",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.5
+    },
+    "badge": {
+     "0": 0.28,
+     "1": 0.9
+    },
+    "show": "Aapko bank se ek receipt milti hai. Aur ek baar mein 4 note tak mile, toh bank police ko mahine ki report bhejta hai.",
+    "say": "Aapko bank se ek receipt milti hai. Aur ek baar mein chaar note tak mile, toh bank police ko mahine ki report bhejta hai."
+   },
+   {
+    "sp": "Rohan",
+    "view": "B",
+    "L": "rohan_hold",
+    "R": "priya_wave",
+    "rows": 3,
+    "show": "Aur 5 ya zyada?",
+    "say": "Aur paanch ya zyada?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "L": "rohan_hold",
+    "R": "priya_teach",
+    "rows": 3,
+    "badge": {
+     "2": 0.45
+    },
+    "react": "😱",
+    "reactAt": 0.5,
+    "reactSide": "L",
+    "show": "Toh turant police mein FIR hoti hai.",
+    "say": "Toh turant police mein FIR hoti hai."
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "rohan_hold",
+    "R": "priya_stand",
+    "show": "Isliye cash lete waqt note dhyaan se check karo. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Isliye cash lete waqt note dhyaan se check karo. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
  }
 ]

@@ -13,7 +13,7 @@ import insta_post as ip, insta_lesson as L, insta_bold as ib, insta_tts as T  # 
 EPS = ROOT / 'insta/cast/episodes.json'
 VDIR = ROOT / 'insta/tts/cast'
 CAST = (ROOT / 'insta/characters/cast').as_uri()
-VOICES = {"Vikram": "Puck", "Tara": "Kore", "Doc": "Charon", "Rohan": "Fenrir", "Meera": "Leda"}
+VOICES = {"Vikram": "Puck", "Tara": "Kore", "Doc": "Charon", "Rohan": "Fenrir", "Meera": "Leda", "Priya": "Aoede"}
 NAMES = {"Doc": "Sir Doc"}
 GAP = 0.8
 # face points in each pose image (pixels): mouth x, y, width, left eye x, y, right eye x, y, eye radius
