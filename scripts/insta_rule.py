@@ -132,7 +132,7 @@ def build(ep, out):
         sc = 1080 / dd['w']
         lx, ly, lr = dk['logo']
         logo = open(ROOT / 'insta/rule/desk/logo.svg').read()
-        desk_html = (f"<div class='view' id='vD'><div class='dk' id='dkF' style='position:absolute;left:0;top:0;width:{dd['w']}px;height:{dd['h']}px;transform-origin:0 0'>{inner}</div>"
+        desk_html = (f"<div class='view' id='vD'><div class='dk' id='dkF' style='position:absolute;left:0;top:0;width:{dd['w']}px;height:{dd['h']}px;transform-origin:0 0'>{inner}</div>" + dk.get('overlay', '') +
                      f"<div style='position:absolute;left:{lx*sc-lr}px;top:{ly*sc-lr}px;width:{2*lr}px;height:{2*lr}px;border-radius:50%;background:#0F1729;border:5px solid #F29F1A;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)'>{logo}</div></div>"
                      f"<div id='dkB' style='position:absolute;right:36px;top:1170px;width:400px;height:400px;border-radius:50%;overflow:hidden;border:8px solid #fff;box-shadow:0 10px 28px rgba(0,0,0,.35);display:none;z-index:7;background:#cfd6e6'>"
                      f"<div class='dk' id='dkb' style='position:absolute;left:0;top:0;width:{dd['w']}px;height:{dd['h']}px;transform-origin:0 0'>{inner.replace('b_desk','b_desk2')}</div></div>")

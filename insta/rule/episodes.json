@@ -1455,5 +1455,174 @@
    33.95,
    42.65
   ]
+ },
+ {
+  "id": "lunch-time",
+  "tag": "😂 BANKER LIFE · LUNCH TIME",
+  "wav": "insta/tts/lunch-time.dialog-Duo.wav",
+  "sign": "",
+  "desk": {
+   "img": "insta/rule/desk/priya-desk.png",
+   "face": [
+    755,
+    1045,
+    200,
+    612,
+    815,
+    890,
+    812,
+    44
+   ],
+   "logo": [
+    1353,
+    305,
+    78
+   ],
+   "bubble": [
+    752,
+    960,
+    0.42
+   ],
+   "who": "Priya",
+   "overlay": "<div id='lunchbox' style='position:absolute;left:225px;top:1440px;font-size:140px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))'>🍱</div><div style='position:absolute;left:40px;top:250px;background:#fff;border:4px solid #1d2433;border-radius:18px;padding:6px 16px;font:800 34px Inter;color:#1d2433;box-shadow:0 6px 0 #1d2433'>🕜 LUNCH 1:30–2:00</div>"
+  },
+  "keys": [
+   "lunch",
+   "passbook",
+   "do minute",
+   "FD",
+   "ATM ka PIN",
+   "khatam",
+   "self-service kiosk",
+   "mobile app",
+   "tag karo",
+   "Lateral Banker Prep"
+  ],
+  "boardA": {
+   "title": "💡 Customer smart tips",
+   "rows": [
+    {
+     "ic": "🖨️",
+     "lb": "Passbook: self-service kiosk",
+     "bd": "NO LINE ✓",
+     "c": "g"
+    },
+    {
+     "ic": "📱",
+     "lb": "Statement: mobile app",
+     "bd": "24×7 ✓",
+     "c": "g"
+    },
+    {
+     "ic": "🙏",
+     "lb": "Banker bhi insaan hai",
+     "bd": "THODA WAIT",
+     "c": "a"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "",
+   "rows": []
+  },
+  "end1": "",
+  "end2": "",
+  "lines": [
+   {
+    "sp": "Priya",
+    "nameL": "Rohan",
+    "nameR": "Priya",
+    "view": "desk",
+    "card": "🍱 <em>Banker</em> ka lunch time",
+    "react": "😋",
+    "reactAt": 0.55,
+    "reactSide": "L",
+    "show": "Aakhirkaar! Lunch time. Pehla nivaala...",
+    "say": "Aakhirkaar! Lunch time. Pehla nivaala..."
+   },
+   {
+    "sp": "Rohan",
+    "view": "desk",
+    "card": "Bas <em>passbook print</em> kar do! 📒",
+    "show": "Ma'am! Bas passbook print kar do!",
+    "say": "Ma'am! Bas passbook print kar do!"
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "Khaana toh <em>kha loon?</em> 🥲",
+    "show": "Haan haan, bas 2 minute, khaana toh kha loon?",
+    "say": "Haan haan, bas do minute, khaana toh kha loon?"
+   },
+   {
+    "sp": "Rohan",
+    "view": "desk",
+    "card": "<em>Bas 2 minute</em> ka kaam hai! ⏱️",
+    "show": "Ma'am, bas 2 minute ka kaam hai!",
+    "say": "Ma'am, bas do minute ka kaam hai!"
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "Achha... <em>theek hai</em> 😮‍💨",
+    "show": "Achha... theek hai, laaiye.",
+    "say": "Achha... theek hai, laaiye."
+   },
+   {
+    "sp": "Rohan",
+    "view": "desk",
+    "card": "Aur <em>FD</em>... aur <em>ATM PIN</em>... 😅",
+    "react": "😳",
+    "reactAt": 0.5,
+    "reactSide": "L",
+    "show": "Aur haan, ek FD bhi khulwani hai, aur ATM ka PIN bhi reset karna hai.",
+    "say": "Aur haan, ek FD bhi khulwani hai, aur ATM ka PIN bhi reset karna hai."
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "2:00 ⏰ Lunch <em>khatam</em> 😭",
+    "react": "😭",
+    "reactAt": 0.3,
+    "reactSide": "L",
+    "show": "Mera lunch time... ho gaya khatam.",
+    "say": "Mera lunch time... ho gaya khatam."
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "rohan_hold",
+    "rows": 3,
+    "rowAt": {
+     "1": 0.5,
+     "2": 0.85
+    },
+    "badge": {
+     "0": 0.35,
+     "1": 0.8,
+     "2": 0.95
+    },
+    "show": "Doston, passbook ke liye branch ka self-service kiosk use karo, aur statement mobile app pe dekho.",
+    "say": "Doston, passbook ke liye branch ka self-service kiosk use karo, aur statement mobile app pe dekho."
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "Tag karo apne <em>banker dost</em> ko 😂",
+    "show": "Aur apne us banker dost ko tag karo, jiska lunch kabhi time pe nahi hota! Follow karo, Lateral Banker Prep.",
+    "say": "Aur apne us banker dost ko tag karo, jiska lunch kabhi time pe nahi hota! Follow karo, Lateral Banker Prep."
+   }
+  ],
+  "at": [
+   0,
+   3.35,
+   5.3,
+   8.6,
+   10.4,
+   11.85,
+   14.85,
+   16.95,
+   21.65
+  ]
  }
 ]
