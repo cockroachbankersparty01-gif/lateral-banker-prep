@@ -548,7 +548,8 @@
   "date": "2026-12-27",
   "tries": {
    "weekly": 1,
-   "quiz": 1
+   "quiz": 1,
+   "story": 1
   }
  }
 }
