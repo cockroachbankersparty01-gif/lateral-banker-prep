@@ -1,26 +1,12 @@
 {
- "run": "2026-12-26",
- "calls": 42,
+ "run": "2026-12-27",
+ "calls": 11,
  "changes": [
-  {
-   "cap": "2026-12",
-   "v": "fix",
-   "h": "Consolidated Finvest and Holdings Limited, New Delhi: ₹6.00 lakh penalty",
-   "new": "Consolidated Finvest and Holdings Limited: ₹6.00 lakh penalty",
-   "issue": "Missing key regulatory condition that the 30 percent change in directors excludes independent directors."
-  },
   {
    "cap": "2026-11",
    "v": "flag",
    "h": "All-India House Price Index for Q2:2026-27",
    "issue": "Description was empty."
-  },
-  {
-   "cap": "2026-11",
-   "v": "fix",
-   "h": "RBI releases 11th edition of Handbook of Statistics on Indian States, 2025-26",
-   "new": "RBI releases 11th edition of Handbook of Statistics on Indian States, 2025-26",
-   "issue": "Description contained only one sentence instead of 2-4 short sentences."
   },
   {
    "cap": "2026-10",

@@ -17,7 +17,8 @@
 "desc": "Banks need RBI's prior approval to offer transactional internet or mobile banking; one approval then covers all digital channels. Eligibility includes IPv6-ready core banking and public-facing systems, meeting minimum CRAR and the licensing net-worth floor. Banks offering only a 'view-only' facility (balance, statements) just intimate RBI through the PRAVAAH portal with a gap-assessment (GAICA) report within 30 days.",
 "u": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13163",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-27"
 },
 {
 "d": "2026-01-01",
@@ -26,7 +27,8 @@
 "desc": "Parallel directions apply to Regional Rural Banks, Small Finance Banks and Payments Banks from 1 January 2026. For RRBs, transactional digital banking needs prior RBI approval and a minimum net worth of ₹50 crore (or the Government-specified paid-up capital, whichever is higher), with a copy of submissions to NABARD.",
 "u": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13059",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-27"
 },
 {
 "d": "2025-04-22",
@@ -35,7 +37,8 @@
 "desc": "RBI asked banks to move their websites to the exclusive '.bank.in' domain (registered through IDRBT) so customers can tell genuine bank sites from fake ones; the migration deadline was 31 October 2025. A '.fin.in' domain is planned for other financial entities.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-27"
 }
 ]
 },
@@ -49,7 +52,8 @@
 "desc": "The Authentication Mechanisms for Digital Payment Transactions Directions, 2025 require at least two factors for all domestic digital payments from 1 April 2026, with at least one factor generated dynamically. Factors can be something the user knows, has or is (biometrics). SMS OTP is not discontinued, issuers may add risk-based checks, and card issuers must validate an extra factor on non-recurring cross-border card-not-present payments when the overseas merchant asks.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61282",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-27"
 },
 {
 "d": "2026-04-21",
@@ -58,7 +62,8 @@
 "desc": "Covers recurring payments through cards, UPI and prepaid instruments. It requires additional authentication at e-mandate registration, lets customers modify or cancel mandates and set maximum limits for variable recurring payments, and mandates pre-transaction notifications and a grievance mechanism.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-27"
 },
 {
 "d": "2026-11-27",
@@ -67,7 +72,8 @@
 "desc": "Consolidates about 25 earlier circulars on card security, tokenisation and customer controls (such as switching channels on or off and setting limits) into a single set of directions.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-27"
 }
 ]
 },
