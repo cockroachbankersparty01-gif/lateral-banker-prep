@@ -779,5 +779,441 @@
     "say": "Isliye cash lete waqt note dhyaan se check karo. Aise rules roz seekho, Lateral Banker Prep ke saath!"
    }
   ]
+ },
+ {
+  "id": "coin-10",
+  "tag": "🪙 RBI RULE · ₹10 KA SIKKA",
+  "wav": "insta/tts/coin-10.dialog-Duo.wav",
+  "sign": "CASH COUNTER",
+  "prop1": "<div class='big'>🪙</div>₹10 coin<small>Dukaandaar: 'nakli hai!'</small>",
+  "prop2": "<div class='big'>🏦</div>Coins jama?<small>Kisi bhi branch</small>",
+  "keys": [
+   "asli",
+   "14 design",
+   "legal tender",
+   "valid",
+   "har branch",
+   "sikke"
+  ],
+  "source": "RBI press releases: legal tender status of ₹10 coins (20 Nov 2016, 17 Jan 2018)",
+  "boardA": {
+   "title": "🪙 ₹10 ka sikka",
+   "rows": [
+    {
+     "ic": "🪙",
+     "lb": "RBI ne 14 design jaari kiye",
+     "bd": "SAB ASLI ✓",
+     "c": "g"
+    },
+    {
+     "ic": "₹",
+     "lb": "Rupee symbol ho ya na ho",
+     "bd": "VALID ✓",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🏦 Bank mein sikke?",
+   "rows": [
+    {
+     "ic": "🏦",
+     "lb": "Har branch mein sikke lena",
+     "bd": "ZAROORI ✓",
+     "c": "g"
+    },
+    {
+     "ic": "🔁",
+     "lb": "Sikke badalna (exchange)",
+     "bd": "ZAROORI ✓",
+     "c": "g"
+    }
+   ]
+  },
+  "end1": "Saare ₹10 sikke asli aur valid 🪙",
+  "end2": "Har bank branch mein jama ya exchange · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Vikram",
+    "nameL": "Vikram",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "vikram_point",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "₹10 ka sikka <em>nakli?</em> 🤔",
+    "show": "Priya, dukaandaar yeh ₹10 ka sikka le hi nahi raha. Kehta hai nakli hai!",
+    "say": "Priya, dukaandaar yeh das ka sikka le hi nahi raha. Kehta hai nakli hai!"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "R": "priya_teach",
+    "rows": 1,
+    "badge": {
+     "0": 0.8
+    },
+    "show": "Yeh bilkul asli hai. RBI ne ₹10 ke sikke 14 design mein jaari kiye hain.",
+    "say": "Yeh bilkul asli hai. RBI ne das rupaye ke sikke chaudah design mein jaari kiye hain."
+   },
+   {
+    "sp": "Vikram",
+    "view": "A",
+    "L": "vikram_point",
+    "R": "priya_teach",
+    "rows": 1,
+    "show": "14 design? Sab chalte hain?",
+    "say": "Chaudah design? Sab chalte hain?"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "vikram_thumbs",
+    "R": "priya_wave",
+    "rows": 2,
+    "badge": {
+     "1": 0.75
+    },
+    "react": "🤩",
+    "reactAt": 0.7,
+    "reactSide": "L",
+    "show": "Haan, saare legal tender hain. Rupee symbol wala ho ya bina symbol ka, dono valid.",
+    "say": "Haan, saare legal tender hain. Rupee symbol wala ho ya bina symbol ka, dono valid."
+   },
+   {
+    "sp": "Vikram",
+    "view": "counter",
+    "L": "vikram_point",
+    "R": "priya_stand",
+    "note": 2,
+    "card": "Aur <em>bank</em> mein jama? 🏦",
+    "show": "Aur bank mein jama karne jaaun toh?",
+    "say": "Aur bank mein jama karne jaaun toh?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.6
+    },
+    "badge": {
+     "0": 0.45,
+     "1": 0.9
+    },
+    "show": "RBI ne saare bankon ko kaha hai, har branch mein sikke lene hain aur badalne bhi hain.",
+    "say": "RBI ne saare bankon ko kaha hai, har branch mein sikke lene hain aur badalne bhi hain."
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "vikram_thumbs",
+    "R": "priya_stand",
+    "show": "Toh agli baar koi mana kare, yeh rule yaad dilana. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Toh agli baar koi mana kare, yeh rule yaad dilana. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "locker",
+  "tag": "🔐 RBI RULE · BANK LOCKER",
+  "wav": "insta/tts/locker.dialog-Duo.wav",
+  "sign": "LOCKER ROOM",
+  "prop1": "<div class='big'>🔐💍</div>Locker mein gehne<small>Chori ho gayi toh?</small>",
+  "prop2": "<div class='big'>🧮</div>Kiraya ₹3,000<small>Saalana locker rent</small>",
+  "keys": [
+   "chori",
+   "aag",
+   "galti bank ki",
+   "zimmedar",
+   "sau guna",
+   "100×",
+   "₹3 lakh",
+   "compensation nahi"
+  ],
+  "source": "RBI: Safe Deposit Locker/Safe Custody Article Facility – Revised Instructions (18 Aug 2021, in force 1 Jan 2022)",
+  "boardA": {
+   "title": "🔐 Locker loss: bank zimmedar kab?",
+   "rows": [
+    {
+     "ic": "🔥",
+     "lb": "Aag / chori / dakaiti",
+     "bd": "BANK ✓",
+     "c": "a"
+    },
+    {
+     "ic": "🏚️",
+     "lb": "Building girna / staff fraud",
+     "bd": "BANK ✓",
+     "c": "a"
+    },
+    {
+     "ic": "💰",
+     "lb": "Compensation limit",
+     "bd": "100× RENT",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🧮 Example",
+   "rows": [
+    {
+     "ic": "🧾",
+     "lb": "Saalana kiraya ₹3,000",
+     "bd": "× 100",
+     "c": "a"
+    },
+    {
+     "ic": "💰",
+     "lb": "Maximum compensation",
+     "bd": "₹3 LAKH",
+     "c": "g"
+    },
+    {
+     "ic": "⚠️",
+     "lb": "Bank ki galti nahi?",
+     "bd": "₹0 ✗",
+     "c": "r"
+    }
+   ]
+  },
+  "end1": "Locker loss (bank ki galti): 100× saalana kiraya 🔐",
+  "end2": "Locker agreement dhyaan se padho · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Meera",
+    "nameL": "Meera",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "meera_rush",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Locker mein <em>chori?</em> 😟",
+    "show": "Priya, mere locker mein gehne hain. Bank mein chori ho gayi toh?",
+    "say": "Priya, mere locker mein gehne hain. Bank mein chori ho gayi toh?"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.45
+    },
+    "badge": {
+     "0": 0.35,
+     "1": 0.85
+    },
+    "show": "Agar chori, aag, dakaiti ya building girne se nuksaan hua, aur galti bank ki thi, toh bank zimmedar hai.",
+    "say": "Agar chori, aag, dakaiti ya building girne se nuksaan hua, aur galti bank ki thi, toh bank zimmedar hai."
+   },
+   {
+    "sp": "Meera",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "priya_teach",
+    "rows": 3,
+    "show": "Kitna milega?",
+    "say": "Kitna milega?"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "priya_wave",
+    "rows": 3,
+    "badge": {
+     "2": 0.5
+    },
+    "show": "Locker ke saalana kiraye ka 100 guna (100×) tak.",
+    "say": "Locker ke saalana kiraye ka sau guna, tak."
+   },
+   {
+    "sp": "Meera",
+    "view": "counter",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "note": 2,
+    "card": "Kiraya <em>₹3,000</em> ho toh? 🧮",
+    "show": "Matlab, kiraya ₹3,000 ho toh?",
+    "say": "Matlab, kiraya teen hazaar ho toh?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "R": "priya_teach",
+    "rows": 3,
+    "rowAt": {
+     "1": 0.2,
+     "2": 0.6
+    },
+    "badge": {
+     "0": 0.12,
+     "1": 0.35,
+     "2": 0.9
+    },
+    "react": "😮",
+    "reactAt": 0.85,
+    "reactSide": "L",
+    "show": "Toh ₹3 lakh tak. Par yaad rakho, bank ki galti nahi, toh compensation nahi.",
+    "say": "Toh teen lakh rupaye tak. Par yaad rakho, bank ki galti nahi, toh compensation nahi."
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "show": "Isliye locker agreement dhyaan se padho. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Isliye locker agreement dhyaan se padho. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ],
+  "at": [
+   0,
+   3.8,
+   9.45,
+   10.75,
+   14.4,
+   16.55,
+   21.35
+  ]
+ },
+ {
+  "id": "nominee",
+  "tag": "📝 NEW RULE · 4 NOMINEE",
+  "wav": "insta/tts/nominee.dialog-Duo.wav",
+  "sign": "ACCOUNTS",
+  "prop1": "<div class='big'>📝</div>Nominee form<small>Sirf 1 naam?</small>",
+  "keys": [
+   "chaar nominee",
+   "4 nominee",
+   "1 November 2025",
+   "Simultaneous",
+   "Successive",
+   "100%",
+   "ek ke baad ek",
+   "nominee update"
+  ],
+  "source": "Banking Laws (Amendment) Act, 2025 – nomination provisions in force from 1 Nov 2025",
+  "boardA": {
+   "title": "📝 Nominee kitne?",
+   "rows": [
+    {
+     "ic": "1️⃣",
+     "lb": "Pehle",
+     "bd": "SIRF 1",
+     "c": "a"
+    },
+    {
+     "ic": "4️⃣",
+     "lb": "1 Nov 2025 se",
+     "bd": "4 TAK ✓",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🥧 Paisa kaise batega?",
+   "rows": [
+    {
+     "ic": "🥧",
+     "lb": "Simultaneous: sabka % hissa, total 100%",
+     "bd": "SAATH",
+     "c": "g"
+    },
+    {
+     "ic": "🔢",
+     "lb": "Successive: ek ke baad ek",
+     "bd": "BAARI SE",
+     "c": "a"
+    }
+   ]
+  },
+  "end1": "Ab 4 nominee tak rakh sakte ho 📝",
+  "end2": "Simultaneous ya successive · Aaj hi update karo · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Rohan",
+    "nameL": "Rohan",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "rohan_point",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Nominee <em>sirf ek?</em> 🤔",
+    "show": "Ma'am, account mein nominee sirf ek hi ho sakta hai na?",
+    "say": "Ma'am, account mein nominee sirf ek hi ho sakta hai na?"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.3
+    },
+    "badge": {
+     "0": 0.15,
+     "1": 0.8
+    },
+    "react": "🤩",
+    "reactAt": 0.85,
+    "reactSide": "L",
+    "show": "Ab nahi! 1 November 2025 se, aap 4 nominee tak rakh sakte ho.",
+    "say": "Ab nahi! Ek November do hazaar pachchees se, aap chaar nominee tak rakh sakte ho."
+   },
+   {
+    "sp": "Rohan",
+    "view": "B",
+    "L": "rohan_hold",
+    "R": "priya_teach",
+    "rows": 0,
+    "show": "4? Toh paisa kaise batega?",
+    "say": "Chaar? Toh paisa kaise batega?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "R": "priya_wave",
+    "rows": 1,
+    "badge": {
+     "0": 0.8
+    },
+    "show": "Do tarike hain. Simultaneous mein aap har nominee ka hissa likhte ho, total 100%.",
+    "say": "Do tarike hain. Simultaneous mein aap har nominee ka hissa likhte ho, total sau pratishat."
+   },
+   {
+    "sp": "Rohan",
+    "view": "B",
+    "L": "rohan_hold",
+    "R": "priya_wave",
+    "rows": 1,
+    "show": "Aur doosra tarika?",
+    "say": "Aur doosra tarika?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "R": "priya_teach",
+    "rows": 2,
+    "badge": {
+     "1": 0.6
+    },
+    "show": "Successive mein ek ke baad ek. Pehla nominee na ho, tabhi doosre ko milega.",
+    "say": "Successive mein ek ke baad ek. Pehla nominee na ho, tabhi doosre ko milega."
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "rohan_hold",
+    "R": "priya_stand",
+    "show": "Toh aaj hi apne account ka nominee update karo. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Toh aaj hi apne account ka nominee update karo. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
  }
 ]

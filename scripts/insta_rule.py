@@ -117,6 +117,7 @@ def build(ep, out):
     dur, gl, env = L.gaps(wav)
     lines = ep['lines']
     B = L.timing([{"say": l['say']} for l in lines], dur, gl)
+    if ep.get('at'): B = ep['at']   # hand-checked line starts (seconds) when pause-matching picks wrong
     segs = [dict(l, a=B[i], b=(B[i + 1] if i < len(lines) - 1 else dur + 0.6)) for i, l in enumerate(lines)]
     total = dur + 0.6
     poses = sorted({p for l in lines for p in (l.get('L'), l.get('R')) if p})
