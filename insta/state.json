@@ -555,6 +555,15 @@
    "slot": "manual",
    "id": "18208806346328332",
    "link": "https://www.instagram.com/reel/Dhe-Xc5xuyH/"
+  },
+  {
+   "at": "2026-12-28T13:31+05:30",
+   "slot": "quiz",
+   "id": "18108563222401932",
+   "link": "https://www.instagram.com/reel/DhfBjyVgzrl/",
+   "meta": {
+    "ans": "D"
+   }
   }
  ],
  "rbi_done": [
@@ -572,13 +581,13 @@
   "ai-bf0833f08540",
   "ai-ef247fe0bd0b",
   "ai-fc2d0b78968a",
-  "ai-b02389199dd6"
+  "ai-b02389199dd6",
+  "ai-013d244e95cc"
  ],
  "quiz": {
-  "date": "2026-12-27",
-  "id": "ai-b02389199dd6",
-  "reel": true,
-  "story": true
+  "date": "2026-12-28",
+  "id": "ai-013d244e95cc",
+  "reel": true
  },
  "bold_done": {
   "reel": [
