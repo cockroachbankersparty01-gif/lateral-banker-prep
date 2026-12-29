@@ -1764,5 +1764,563 @@
     "show": "Haan ji... banker ka aur kaam hi kya hai."
    }
   ]
+ },
+ {
+  "id": "prepayment",
+  "tag": "🏠 RBI RULE · LOAN PREPAYMENT",
+  "wav": "insta/tts/prepayment.dialog-Duo.wav",
+  "sign": "LOANS",
+  "prop1": "<div class='big'>🏠</div>Home loan<small>Jaldi band karna hai</small>",
+  "keys": [
+   "₹0",
+   "Floating rate",
+   "prepayment",
+   "part payment",
+   "lock-in",
+   "free",
+   "1 January 2026",
+   "commercial bank",
+   "Pre-payment Charges"
+  ],
+  "source": "RBI (Pre-payment Charges on Loans) Directions, 2025 – loans sanctioned/renewed from 1 Jan 2026",
+  "boardA": {
+   "title": "🏠 Loan jaldi band?",
+   "rows": [
+    {
+     "ic": "📉",
+     "lb": "Floating rate, individual",
+     "bd": "₹0 CHARGE",
+     "c": "g"
+    },
+    {
+     "ic": "🧩",
+     "lb": "Part ya full, koi lock-in nahi",
+     "bd": "FREE ✓",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🏪 Business loan?",
+   "rows": [
+    {
+     "ic": "🏦",
+     "lb": "Individual / MSE, floating · commercial bank",
+     "bd": "₹0 ✓",
+     "c": "g"
+    },
+    {
+     "ic": "📌",
+     "lb": "Fixed rate loan",
+     "bd": "CHARGE HO SAKTA",
+     "c": "a"
+    }
+   ]
+  },
+  "end1": "Floating rate loan jaldi chukao, charge ₹0 🏠",
+  "end2": "RBI Pre-payment Charges Directions, 2025 · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Vikram",
+    "nameL": "Vikram",
+    "nameR": "Tara",
+    "view": "counter",
+    "L": "vikram_worry",
+    "R": "tara_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Foreclosure charge <em>kitna?</em> 😟",
+    "show": "Ma'am, home loan jaldi band karna hai. Foreclosure charge kitna lagega?",
+    "say": "Ma'am, home loan jaldi band karna hai. Foreclosure charge kitna lagega?"
+   },
+   {
+    "sp": "Tara",
+    "view": "A",
+    "R": "tara_present",
+    "rows": 1,
+    "badge": {
+     "0": 0.75
+    },
+    "react": "🤩",
+    "reactAt": 0.8,
+    "reactSide": "L",
+    "show": "Ek bhi rupaya nahi! Floating rate loan pe, individual se koi prepayment charge nahi lagta.",
+    "say": "Ek bhi rupaya nahi! Floating rate loan pe, individual se koi prepayment charge nahi lagta."
+   },
+   {
+    "sp": "Vikram",
+    "view": "A",
+    "L": "vikram_point",
+    "R": "tara_present",
+    "rows": 1,
+    "show": "Aur agar main bas thoda sa part payment karoon?",
+    "say": "Aur agar main bas thoda sa part payment karoon?"
+   },
+   {
+    "sp": "Tara",
+    "view": "A",
+    "L": "vikram_thumbs",
+    "R": "tara_wink",
+    "rows": 2,
+    "badge": {
+     "1": 0.5
+    },
+    "show": "Wo bhi free. Poora ho ya thoda, paisa kahin se bhi laao, koi lock-in nahi.",
+    "say": "Wo bhi free. Poora ho ya thoda, paisa kahin se bhi laao, koi lock-in nahi."
+   },
+   {
+    "sp": "Vikram",
+    "view": "B",
+    "L": "vikram_point",
+    "R": "tara_stand",
+    "rows": 0,
+    "show": "Aur meri dukaan ka business loan?",
+    "say": "Aur meri dukaan ka business loan?"
+   },
+   {
+    "sp": "Tara",
+    "view": "B",
+    "R": "tara_present",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.75
+    },
+    "badge": {
+     "0": 0.6,
+     "1": 0.9
+    },
+    "show": "1 January 2026 se, individual aur small business ke floating rate loan pe bhi, commercial bank charge nahi le sakta.",
+    "say": "Ek January do hazaar chhabbees se, individual aur small business ke floating rate loan pe bhi, commercial bank charge nahi le sakta."
+   },
+   {
+    "sp": "Tara",
+    "view": "end",
+    "L": "vikram_thumbs",
+    "R": "tara_wink",
+    "show": "Yeh RBI ke Pre-payment Charges Directions mein hai. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Yeh RBI ke Pre-payment Charges Directions mein hai. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "cyber-fraud",
+  "tag": "🚨 RBI RULE · CYBER FRAUD",
+  "wav": "insta/tts/cyber-fraud.dialog-Duo.wav",
+  "sign": "HELP DESK",
+  "prop1": "<div class='big'>📱</div>Debit <span class='red'>₹50,000</span><small>Maine kuch nahi kiya!</small>",
+  "keys": [
+   "1930",
+   "cybercrime.gov.in",
+   "abhi",
+   "jaldi",
+   "1 January 2027",
+   "5 din",
+   "zero",
+   "third party",
+   "OTP",
+   "PIN"
+  ],
+  "source": "RBI Responsible Business Conduct Third Amendment Directions, 2026 (24 Jun 2026) – e-banking frauds from 1 Jan 2027",
+  "boardA": {
+   "title": "🚨 Fraud hua? Turant:",
+   "rows": [
+    {
+     "ic": "📞",
+     "lb": "Call 1930",
+     "bd": "HELPLINE",
+     "c": "a"
+    },
+    {
+     "ic": "🌐",
+     "lb": "cybercrime.gov.in + bank ko report",
+     "bd": "ABHI",
+     "c": "a"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🛡️ 1 Jan 2027 se",
+   "rows": [
+    {
+     "ic": "⏱️",
+     "lb": "Third-party fraud, 5 din mein report",
+     "bd": "₹0 NUKSAAN",
+     "c": "g"
+    },
+    {
+     "ic": "🔒",
+     "lb": "OTP / PIN share kiya",
+     "bd": "KABHI NAHI",
+     "c": "r"
+    }
+   ]
+  },
+  "end1": "Fraud? 1930 + bank ko turant batao 🚨",
+  "end2": "5 din mein report = zero liability (third-party fraud) · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Meera",
+    "nameL": "Meera",
+    "nameR": "Sir Doc",
+    "view": "counter",
+    "L": "meera_rush",
+    "R": "doc_pen",
+    "note": 1,
+    "prop": 1,
+    "card": "<em>₹50,000</em> kat gaye! 😱",
+    "show": "Sir, maine kuch nahi kiya, phir bhi account se ₹50,000 kat gaye!",
+    "say": "Sir, maine kuch nahi kiya, phir bhi account se pachaas hazaar kat gaye!"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "A",
+    "R": "doc_check",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.4
+    },
+    "badge": {
+     "0": 0.25,
+     "1": 0.85
+    },
+    "show": "Turant 1930 pe call kijiye, ya cybercrime.gov.in pe complaint. Aur bank ko bhi abhi bataiye.",
+    "say": "Turant ek nau teen zero pe call kijiye, ya cybercrime dot gov dot in pe complaint. Aur bank ko bhi abhi bataiye."
+   },
+   {
+    "sp": "Meera",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "doc_check",
+    "rows": 2,
+    "show": "Itni jaldi kyun?",
+    "say": "Itni jaldi kyun?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "doc_pen",
+    "rows": 2,
+    "show": "Jitni jaldi report, utna paisa rukne ka chance. Aur 1 January 2027 se naya rule bhi hai.",
+    "say": "Jitni jaldi report, utna paisa rukne ka chance. Aur ek January do hazaar sattaais se naya rule bhi hai."
+   },
+   {
+    "sp": "Meera",
+    "view": "B",
+    "L": "meera_rush",
+    "R": "doc_pen",
+    "rows": 0,
+    "show": "Kaunsa naya rule?",
+    "say": "Kaunsa naya rule?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "B",
+    "R": "doc_hold",
+    "rows": 1,
+    "badge": {
+     "0": 0.85
+    },
+    "react": "😮‍💨",
+    "reactAt": 0.9,
+    "reactSide": "L",
+    "show": "Galti aapki nahi, kisi third party ki hai, aur aapne 5 din ke andar bank ko bata diya, toh aapka nuksaan zero.",
+    "say": "Galti aapki nahi, kisi third party ki hai, aur aapne paanch din ke andar bank ko bata diya, toh aapka nuksaan zero."
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "B",
+    "R": "doc_check",
+    "rows": 2,
+    "badge": {
+     "1": 0.3
+    },
+    "show": "Aur OTP ya PIN kabhi kisi ko mat bataiye. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Aur OTP ya PIN kabhi kisi ko mat bataiye. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "re-kyc",
+  "tag": "🪪 RBI RULE · RE-KYC",
+  "wav": "insta/tts/re-kyc.dialog-Duo.wav",
+  "sign": "KYC",
+  "prop1": "<div class='big'>📂</div>Re-KYC<small>Saare documents phir se?</small>",
+  "keys": [
+   "self-declaration",
+   "kuch nahi badla",
+   "address",
+   "kisi bhi branch",
+   "bank mitra",
+   "teen baar",
+   "3 baar",
+   "letter",
+   "teen reminder",
+   "3 reminder"
+  ],
+  "source": "RBI KYC (Amendment) Directions, 2025 & Periodic Updation of KYC circular, 12 Jun 2025",
+  "boardA": {
+   "title": "🪪 Re-KYC kaise?",
+   "rows": [
+    {
+     "ic": "✍️",
+     "lb": "Kuch nahi badla",
+     "bd": "SELF-DECLARATION",
+     "c": "g"
+    },
+    {
+     "ic": "🏠",
+     "lb": "Sirf address badla",
+     "bd": "SELF-DECLARATION",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "📬 Bank ko batana hoga",
+   "rows": [
+    {
+     "ic": "🔔",
+     "lb": "Due date se pehle (1 letter)",
+     "bd": "3 BAAR",
+     "c": "a"
+    },
+    {
+     "ic": "📨",
+     "lb": "Due date ke baad reminder",
+     "bd": "3 BAAR",
+     "c": "a"
+    }
+   ]
+  },
+  "end1": "Kuch nahi badla? Bas self-declaration ✍️",
+  "end2": "Kisi bhi branch ya bank mitra · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Rohan",
+    "nameL": "Rohan",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "rohan_hold",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Saare documents <em>phir se?</em> 😩",
+    "show": "Ma'am, re-KYC ke liye phir se saare documents laane padenge?",
+    "say": "Ma'am, re-KYC ke liye phir se saare documents laane padenge?"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "R": "priya_teach",
+    "rows": 1,
+    "badge": {
+     "0": 0.7
+    },
+    "react": "🤩",
+    "reactAt": 0.8,
+    "reactSide": "L",
+    "show": "Nahi! Agar kuch nahi badla, toh bas ek self-declaration kaafi hai.",
+    "say": "Nahi! Agar kuch nahi badla, toh bas ek self-declaration kaafi hai."
+   },
+   {
+    "sp": "Rohan",
+    "view": "A",
+    "L": "rohan_point",
+    "R": "priya_teach",
+    "rows": 1,
+    "show": "Aur address badal gaya ho toh?",
+    "say": "Aur address badal gaya ho toh?"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "rohan_point",
+    "R": "priya_wave",
+    "rows": 2,
+    "badge": {
+     "1": 0.4
+    },
+    "show": "Tab bhi self-declaration, naye address ke saath. Kisi bhi branch mein, ya bank mitra ke paas bhi de sakte ho.",
+    "say": "Tab bhi self-declaration, naye address ke saath. Kisi bhi branch mein, ya bank mitra ke paas bhi de sakte ho."
+   },
+   {
+    "sp": "Rohan",
+    "view": "B",
+    "L": "rohan_shock",
+    "R": "priya_stand",
+    "rows": 0,
+    "show": "Par bank ne bina bataye account rok diya toh?",
+    "say": "Par bank ne bina bataye account rok diya toh?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.7
+    },
+    "badge": {
+     "0": 0.45,
+     "1": 0.9
+    },
+    "show": "Bank ko due date se pehle kam se kam 3 baar batana hota hai, ek baar letter se. Aur baad mein bhi 3 reminder.",
+    "say": "Bank ko due date se pehle kam se kam teen baar batana hota hai, ek baar letter se. Aur baad mein bhi teen reminder."
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "rohan_point",
+    "R": "priya_stand",
+    "show": "Toh notice aaye toh tension nahi, bas update karo. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Toh notice aaye toh tension nahi, bas update karo. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "min-balance",
+  "tag": "💳 RBI RULE · MINIMUM BALANCE",
+  "wav": "insta/tts/min-balance.dialog-Duo.wav",
+  "sign": "ACCOUNTS",
+  "prop1": "<div class='big'>💸</div>Penalty <span class='red'>₹590</span><small>Bina bataye?</small>",
+  "keys": [
+   "SMS",
+   "email",
+   "letter",
+   "ek mahina",
+   "1 mahina",
+   "jitni kami",
+   "minus",
+   "BSBD",
+   "Zero balance",
+   "free ATM card",
+   "chaar free withdrawal",
+   "4 free withdrawal"
+  ],
+  "source": "RBI circular on penal charges for non-maintenance of minimum balance (20 Nov 2014), now in RBI Commercial Banks – Responsible Business Conduct Directions, 2025; BSBD Amendment Directions (4 Dec 2025)",
+  "boardA": {
+   "title": "💳 Minimum balance kam?",
+   "rows": [
+    {
+     "ic": "📩",
+     "lb": "Pehle SMS / email / letter",
+     "bd": "NOTICE",
+     "c": "a"
+    },
+    {
+     "ic": "🗓️",
+     "lb": "Theek karne ka time",
+     "bd": "1 MAHINA",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "⚖️ Phir bhi charge?",
+   "rows": [
+    {
+     "ic": "📏",
+     "lb": "Sirf kami ke hisaab se",
+     "bd": "PROPORTIONATE",
+     "c": "a"
+    },
+    {
+     "ic": "🚫",
+     "lb": "Charge se balance minus",
+     "bd": "NAHI",
+     "c": "r"
+    }
+   ]
+  },
+  "end1": "Penalty se pehle notice + 1 mahina 🗓️",
+  "end2": "BSBD account: zero balance · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Vikram",
+    "nameL": "Vikram",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "vikram_worry",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Seedha <em>penalty?</em> 😤",
+    "show": "Ma'am, balance thoda kam hua aur seedha penalty kaat li!",
+    "say": "Ma'am, balance thoda kam hua aur seedha penalty kaat li!"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.6
+    },
+    "badge": {
+     "0": 0.3,
+     "1": 0.9
+    },
+    "show": "Pehle bank ko SMS, email ya letter se batana hota hai, aur balance theek karne ke liye 1 mahina dena hota hai.",
+    "say": "Pehle bank ko SMS, email ya letter se batana hota hai, aur balance theek karne ke liye ek mahina dena hota hai."
+   },
+   {
+    "sp": "Vikram",
+    "view": "A",
+    "L": "vikram_point",
+    "R": "priya_teach",
+    "rows": 2,
+    "show": "Aur phir bhi na ho paaye toh?",
+    "say": "Aur phir bhi na ho paaye toh?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "L": "vikram_thumbs",
+    "R": "priya_wave",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.6
+    },
+    "badge": {
+     "0": 0.3,
+     "1": 0.85
+    },
+    "show": "Tab charge lagega, par sirf jitni kami hai, usi hisaab se. Aur charge ki wajah se balance minus mein nahi ja sakta.",
+    "say": "Tab charge lagega, par sirf jitni kami hai, usi hisaab se. Aur charge ki wajah se balance minus mein nahi ja sakta."
+   },
+   {
+    "sp": "Vikram",
+    "view": "counter",
+    "L": "vikram_point",
+    "R": "priya_stand",
+    "note": 2,
+    "card": "<em>Zero balance</em> account? 🤔",
+    "show": "Koi aisa account hai jisme minimum balance hi na ho?",
+    "say": "Koi aisa account hai jisme minimum balance hi na ho?"
+   },
+   {
+    "sp": "Priya",
+    "view": "counter",
+    "L": "vikram_thumbs",
+    "R": "priya_cheer",
+    "note": 2,
+    "card": "<em>BSBD</em> = zero balance ✓",
+    "react": "🤩",
+    "reactAt": 0.5,
+    "reactSide": "L",
+    "show": "Haan! BSBD, yaani basic savings account. Zero balance, free ATM card, aur mahine mein 4 free withdrawal.",
+    "say": "Haan! BSBD, yaani basic savings account. Zero balance, free ATM card, aur mahine mein chaar free withdrawal."
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "vikram_thumbs",
+    "R": "priya_stand",
+    "show": "Yeh RBI ke rules hain. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Yeh RBI ke rules hain. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ],
+  "prop2": "<div class='big'>🏦</div>BSBD account<small>Zero balance · free ATM card · 4 free withdrawal</small>"
  }
 ]
