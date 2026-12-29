@@ -1,7 +1,13 @@
 {
- "run": "2026-12-27",
- "calls": 11,
+ "run": "2026-12-29",
+ "calls": 12,
  "changes": [
+  {
+   "cap": "2026-12",
+   "v": "flag",
+   "h": "RBI Extended Directions on Nasik Jilha Mahila Vikas Sahakari Bank Ltd",
+   "issue": "Routine extension of Section 35A directions on an individual urban co-operative bank is not useful for banking exams."
+  },
   {
    "cap": "2026-11",
    "v": "flag",

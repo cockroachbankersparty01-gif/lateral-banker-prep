@@ -277,7 +277,8 @@
 "desc": "Cash transactions above ₹10 lakh, or a series of integrally connected cash transactions totalling more than ₹10 lakh in a month, are reported by the 15th of the following month.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2005-07-01",
@@ -286,7 +287,8 @@
 "desc": "Any suspicious transaction, attempted or completed and of any amount, is reported within 7 working days of the Principal Officer concluding that it is suspicious. The customer must not be told (no tipping off).",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2005-07-01",
@@ -295,7 +297,8 @@
 "desc": "Counterfeit Currency Reports, Non-Profit Organisation Transaction Reports (receipts above ₹10 lakh) and Cross-Border Wire Transfer Reports (above ₹5 lakh) are filed by the 15th of the following month through FIU-IND's FINGate portal.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2005-07-01",
@@ -304,7 +307,8 @@
 "desc": "Transaction records and identification records are kept for at least 5 years after the transaction or the end of the relationship. Every bank names a Designated Director (overall compliance) and a Principal Officer (reporting to FIU-IND).",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 }
 ]
 },
@@ -318,7 +322,8 @@
 "desc": "Banks may place a debit hold on an account or amount only with a high degree of suspicion of mule activity, fraud proceeds or terror financing, approved at a senior level. The customer is told promptly with reasons and has 7 calendar days to explain; the bank decides within 7 days and reports continued holds to the police. If no authority directs otherwise within 30 days, the hold is removed on day 31 after satisfactory enhanced due diligence. Grievances are resolved within 30 days and records kept for 5 years.",
 "u": "https://taxguru.in/rbi/rbi-small-finance-banks-kyc-amendment-directions-2026-debit-hold-sop.html",
 "src": "RBI (via TaxGuru)",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2024-06-27",
@@ -327,7 +332,8 @@
 "desc": "FATF's mutual evaluation of India, adopted in June 2024, placed India in the 'regular follow-up' category – the best outcome – while asking for better STR quality, beneficial-ownership transparency and supervision of non-financial businesses and professions.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2016-02-25",
@@ -341,5 +347,6 @@
 }
 ]
 }
-]
+],
+"verified": "2026-12-29"
 }
