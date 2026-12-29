@@ -2284,5 +2284,122 @@
 "on": "2026-12-29",
 "by": "gemini-3.5-flash",
 "cap": "topic-kyc"
+},
+"a1575b99cc9b2a2e": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"7888a203e726d803": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"4fe2fb1c1bd3f1d7": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"84b208ab74150d4a": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"e8f07d1d20daa754": {
+"v": "fix",
+"h": "RBI issues Statement on Developmental and Regulatory Policies for December 2026",
+"desc": "RBI proposed expanding the Account Aggregator framework to include joint individual and legal entity deposit accounts. It also announced a Single Access Route for FPI in corporate debt, removing investment limits and minimum maturity rules. Additionally, NRIs and OCIs will be permitted to invest in all FPI-eligible corporate debt securities.",
+"issue": "The AA ecosystem expansion is a proposed measure with draft directions to follow, not an already completed expansion.",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"8c897d6269adb9eb": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"00d8abb3d7bd96ff": {
+"v": "ok",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "2026-12",
+"h": "",
+"desc": "",
+"issue": "corrected"
+},
+"6170c910ff9c24c6": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"70599f1d1f8f597f": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"e25dfdf29c7e5d00": {
+"v": "flag",
+"h": "",
+"desc": "",
+"issue": "Contains fabricated rules (85% compensation up to ₹25,000 once in a lifetime) that contradict official RBI guidelines on customer liability for unauthorised electronic transactions.",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"e383fa7fa67b0f68": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"7f0e7aa049437d0e": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"48b2b81cd5aa604c": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-29",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
 }
 }

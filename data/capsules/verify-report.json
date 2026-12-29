@@ -1,12 +1,13 @@
 {
  "run": "2026-12-29",
- "calls": 12,
+ "calls": 5,
  "changes": [
   {
    "cap": "2026-12",
-   "v": "flag",
-   "h": "RBI Extended Directions on Nasik Jilha Mahila Vikas Sahakari Bank Ltd",
-   "issue": "Routine extension of Section 35A directions on an individual urban co-operative bank is not useful for banking exams."
+   "v": "fix",
+   "h": "RBI issues Statement on Developmental and Regulatory Policies for December 2026",
+   "new": "RBI issues Statement on Developmental and Regulatory Policies for December 2026",
+   "issue": "The AA ecosystem expansion is a proposed measure with draft directions to follow, not an already completed expansion."
   },
   {
    "cap": "2026-11",
@@ -25,6 +26,12 @@
    "v": "flag",
    "h": "Hinduja Leyland Finance Limited: ₹6.20 lakh penalty",
    "issue": "Routine RBI monetary penalty on an individual entity is not useful for banking exams."
+  },
+  {
+   "cap": "topic-digital",
+   "v": "flag",
+   "h": "Revised limits on customer liability for unauthorised electronic transactions – from 1 January 2027",
+   "issue": "Contains fabricated rules (85% compensation up to ₹25,000 once in a lifetime) that contradict official RBI guidelines on customer liability for unauthorised electronic transactions."
   }
  ]
 }

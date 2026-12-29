@@ -87,7 +87,8 @@
 "desc": "The Digital Payments – Customer Protection Directions, 2026, effective 24 December 2026, consolidate turnaround-time rules for failed UPI, IMPS, ATM, card, AePS, NACH and prepaid transactions. If a failed transaction isn't reversed within the prescribed time, the bank or operator must credit ₹100 per day of delay on its own, without a complaint. Payment system operators must run an Online Dispute Resolution system, and third-party UPI apps must accept grievances in the app.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2026-12-24",
@@ -96,7 +97,8 @@
 "desc": "RBI also issued the Payment Systems – Operational Governance Directions, 2026 and the Payment Systems – Miscellaneous Directions, 2026, covering storage of payment data, outsourcing, fraud reporting and wider digital payment facilities such as small-value offline payments.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2026-06-24",
@@ -105,7 +107,8 @@
 "desc": "Customers have zero liability where the fraud is due to the bank's negligence. In specified third-party frauds, the customer must report to the bank and to the 1930 helpline or the National Cyber Crime Reporting Portal within 5 calendar days. For losses up to ₹50,000, compensation is 85% of the net loss or ₹25,000, whichever is lower, claimable once in a lifetime.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 }
 ]
 },
@@ -119,7 +122,8 @@
 "desc": "Developed by the Reserve Bank Innovation Hub, MuleHunter.AI uses machine learning to flag accounts used to receive and move fraud proceeds. It was piloted with two public sector banks from December 2024 and has since been taken up by many banks.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2026-04-09",
@@ -128,7 +132,8 @@
 "desc": "RBI floated a one-hour delay for person-to-person transfers above ₹10,000 (with trusted payees exempt), a 'kill switch' to stop all digital payments in one go, a trusted-person authentication option for senior citizens and persons with disabilities, and a ₹25 lakh annual cap on UPI credits to curb mule accounts.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 },
 {
 "d": "2026-11-27",
@@ -137,7 +142,8 @@
 "desc": "Banks get a standard procedure to place a debit hold on accounts or amounts suspected of mule activity, fraud proceeds or terror financing, with notice to the customer, 7 days to explain, police reporting and release after 30 days if no authority directs otherwise. See the KYC/AML capsule.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-29"
 }
 ]
 },
