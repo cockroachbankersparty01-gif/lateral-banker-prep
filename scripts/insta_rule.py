@@ -216,6 +216,7 @@ window.setT=t=>{{let k=0;while(k<S.length-1&&t>=S[k+1].a)k++;const s=S[k],since=
      else mg.style.display='none';
      const lids=el.querySelector('.lids');if(lids)lids.style.display=(t%3.7)<0.13?'':'none';}});
    const dv=s.view=='desk';document.querySelector('.brand').style.opacity=dv?0:1;document.querySelector('.tag').style.opacity=dv?0:1;$('card').style.top=dv?'26px':'';$('card').style.fontSize=dv?'50px':'';}}
+ {{const sc=document.getElementById('scr');if(sc)sc.style.opacity=s.scr?Math.min(0.92,since/0.15):0;}}
  // counter extras
  $('cn1').style.display=s.note==2?'none':'';$('cn2').style.display=s.note==2?'':'none';
  const cnote=s.note==2?$('cn2'):$('cn1');cnote.style.transform=`translateY(${{-30*sm(inV/0.4)+Math.sin(t*2)*6}}px) rotate(${{-4+Math.sin(t*1.5)*2}}deg)`;cnote.style.opacity=s.view=='counter'?Math.min(1,inV/0.25):0;if(s.view!='counter'){{$('cn1').style.display='none';$('cn2').style.display='none';}}

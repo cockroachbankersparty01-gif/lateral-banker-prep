@@ -1624,5 +1624,180 @@
    16.95,
    21.65
   ]
+ },
+ {
+  "id": "screen-dikhao",
+  "tag": "😂 BANKER LIFE · SCREEN DIKHAO",
+  "wav": "insta/tts/screen-dikhao.dialog-Duo.wav",
+  "sign": "",
+  "desk": {
+   "img": "insta/rule/desk/priya-desk.png",
+   "face": [
+    755,
+    1045,
+    200,
+    612,
+    815,
+    890,
+    812,
+    44
+   ],
+   "logo": [
+    1353,
+    305,
+    78
+   ],
+   "bubble": [
+    752,
+    960,
+    0.42
+   ],
+   "who": "Priya",
+   "overlay": "<div style='position:absolute;left:40px;top:250px;background:#111;border:4px solid #444;border-radius:12px;padding:4px 16px;font:800 34px Inter;color:#ff3b30;letter-spacing:.1em;box-shadow:0 6px 0 #222'>TOKEN 015</div><div id='scr' style='position:absolute;left:848px;top:1000px;width:232px;height:620px;background:#000;opacity:0;border-radius:10px'></div>"
+  },
+  "keys": [
+   "₹15,000",
+   "screen",
+   "ghumao",
+   "Plug",
+   "computer band",
+   "phir se chalu",
+   "likhit complaint",
+   "30 din",
+   "90 din",
+   "RBI Ombudsman",
+   "free",
+   "tag karo",
+   "Lateral Banker Prep"
+  ],
+  "source": "RBI Integrated Ombudsman Scheme, 2026 (in force 1 Jul 2026): written complaint to bank first; no reply in 30 days or unsatisfactory reply → RBI Ombudsman within 90 days, free, cms.rbi.org.in",
+  "boardA": {
+   "title": "🧾 Sach mein paise gaayab?",
+   "rows": [
+    {
+     "ic": "✍️",
+     "lb": "Pehle bank ko likhit complaint",
+     "bd": "STEP 1",
+     "c": "a"
+    },
+    {
+     "ic": "⏳",
+     "lb": "30 din mein jawab nahi / sahi nahi",
+     "bd": "STEP 2",
+     "c": "a"
+    },
+    {
+     "ic": "⚖️",
+     "lb": "90 din mein RBI Ombudsman (cms.rbi.org.in)",
+     "bd": "FREE ✓",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "",
+   "rows": []
+  },
+  "end1": "",
+  "end2": "",
+  "lines": [
+   {
+    "sp": "Meera",
+    "nameL": "Meera",
+    "nameR": "Priya",
+    "view": "desk",
+    "card": "Mere <em>₹15,000</em> kahan gaye?! 😟",
+    "show": "Ma'am, mere ₹15,000 kahan gaye? Account mein dikh hi nahi rahe!",
+    "say": "Ma'am, mere pandrah hazaar rupaye kahan gaye? Account mein dikh hi nahi rahe!"
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "Baithiye, <em>check</em> karti hoon 🖥️",
+    "show": "Baithiye ma'am, abhi check karti hoon.",
+    "say": "Baithiye ma'am, abhi check karti hoon."
+   },
+   {
+    "sp": "Meera",
+    "view": "desk",
+    "card": "Mujhe bhi <em>dikhao</em> screen! 👀",
+    "show": "Mujhe bhi dikhao na screen!",
+    "say": "Mujhe bhi dikhao na screen!"
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "Aap <em>wahin se</em> dekh lijiye 🙂",
+    "show": "Ma'am, aap wahin se dekh lijiye...",
+    "say": "Ma'am, aap wahin se dekh lijiye..."
+   },
+   {
+    "sp": "Meera",
+    "view": "desk",
+    "card": "Thoda idhar <em>ghumao</em>... aur... 🔄",
+    "react": "😬",
+    "reactAt": 0.5,
+    "reactSide": "L",
+    "show": "Thoda idhar ghumao... thoda aur... aur...",
+    "say": "Thoda idhar ghumao... thoda aur... aur..."
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "🔌 Plug nikla. <em>Computer band</em> ⚫",
+    "react": "🔌",
+    "reactAt": 0.05,
+    "reactSide": "R",
+    "scr": 1,
+    "show": "Ma'am! Plug nikal gaya... poora computer band.",
+    "say": "Ma'am! Plug nikal gaya... poora computer band."
+   },
+   {
+    "sp": "Meera",
+    "view": "desk",
+    "card": "Koi baat nahi, <em>phir se chalu</em> karo! 😅",
+    "react": "🤦‍♀️",
+    "reactAt": 0.6,
+    "reactSide": "L",
+    "scr": 1,
+    "show": "Oh... koi baat nahi, phir se chalu kar lo!",
+    "say": "Oh... koi baat nahi, phir se chalu kar lo!"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "meera_stand",
+    "rows": 3,
+    "rowAt": {
+     "1": 0.45,
+     "2": 0.7
+    },
+    "badge": {
+     "0": 0.35,
+     "1": 0.62,
+     "2": 0.95
+    },
+    "show": "Doston, agar sach mein paise gaayab hon, toh pehle bank ko likhit complaint do. 30 din mein jawab na mile, toh 90 din ke andar RBI Ombudsman ke paas jao, bilkul free.",
+    "say": "Doston, agar sach mein paise gaayab hon, toh pehle bank ko likhit complaint do. Tees din mein jawab na mile, toh nabbe din ke andar RBI Ombudsman ke paas jao, bilkul free."
+   },
+   {
+    "sp": "Priya",
+    "view": "desk",
+    "card": "Tag karo us <em>dost</em> ko jo screen maangta hai 😂",
+    "show": "Aur apne us dost ko tag karo, jo hamesha screen dekhna chahta hai! Follow karo, Lateral Banker Prep.",
+    "say": "Aur apne us dost ko tag karo, jo hamesha screen dekhna chahta hai! Follow karo, Lateral Banker Prep."
+   }
+  ],
+  "at": [
+   0,
+   3.8,
+   5.5,
+   7.0,
+   9.7,
+   11.7,
+   13.85,
+   16.65,
+   25.45
+  ]
  }
 ]
