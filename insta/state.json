@@ -672,6 +672,12 @@
    "meta": {
     "ans": "B"
    }
+  },
+  {
+   "at": "2026-12-30T14:00+05:30",
+   "slot": "story",
+   "id": "18122772085825060",
+   "link": ""
   }
  ],
  "rbi_done": [
@@ -697,7 +703,8 @@
  "quiz": {
   "date": "2026-12-30",
   "id": "ai-66dfc5473d3f",
-  "reel": true
+  "reel": true,
+  "story": true
  },
  "bold_done": {
   "reel": [
