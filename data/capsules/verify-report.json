@@ -1,13 +1,12 @@
 {
- "run": "2026-12-29",
- "calls": 5,
+ "run": "2026-12-30",
+ "calls": 25,
  "changes": [
   {
    "cap": "2026-12",
-   "v": "fix",
-   "h": "RBI issues Statement on Developmental and Regulatory Policies for December 2026",
-   "new": "RBI issues Statement on Developmental and Regulatory Policies for December 2026",
-   "issue": "The AA ecosystem expansion is a proposed measure with draft directions to follow, not an already completed expansion."
+   "v": "flag",
+   "h": "MPC raises repo rate to 6.00% in December 2026 meeting",
+   "issue": "Duplicates item [1] covering the same December 2026 MPC rate decision."
   },
   {
    "cap": "2026-11",
@@ -32,6 +31,25 @@
    "v": "flag",
    "h": "Revised limits on customer liability for unauthorised electronic transactions – from 1 January 2027",
    "issue": "Contains fabricated rules (85% compensation up to ₹25,000 once in a lifetime) that contradict official RBI guidelines on customer liability for unauthorised electronic transactions."
+  },
+  {
+   "cap": "topic-digital",
+   "v": "flag",
+   "h": "Programmable e₹ for food subsidy (PMGKAY pilots)",
+   "issue": "Programmable e₹ pilots for targeted subsidies were launched in 2024 following RBI's framework announcement, not February 2026."
+  },
+  {
+   "cap": "topic-digital",
+   "v": "flag",
+   "h": "Annual Report 2025-26: circulation fell, cross-border pilots next",
+   "issue": "The drop to ₹771.66 crore from ₹1,016.50 crore is from the RBI Annual Report 2024-25 (as of March 31, 2025), not 2025-26."
+  },
+  {
+   "cap": "topic-digital",
+   "v": "fix",
+   "h": "e₹ wallets inside banks' mobile banking apps",
+   "new": "e₹ wallets merged into mobile banking apps",
+   "issue": "The integration of e-Rupee wallets into primary mobile banking apps was introduced in 2024, not November 2026."
   }
  ]
 }

@@ -2401,5 +2401,437 @@
 "on": "2026-12-29",
 "by": "gemini-3.5-flash",
 "cap": "topic-digital"
+},
+"9c69d9fc0ed6d4d8": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"7e636a18d8dea45c": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"f9fcc8e884b3b135": {
+"v": "flag",
+"h": "",
+"desc": "",
+"issue": "Duplicates item [1] covering the same December 2026 MPC rate decision.",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"78e096bea177dc92": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"9ce5c315ef2a0c71": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"cb23d251ca486deb": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"b9debb69c6e0c0f2": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"91aac3eaa08a8329": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"7e6be84929f464d8": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"e466b321d5bc775c": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"3d2579074ebc04ac": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"6b1da2bcc3d62dda": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"eb830e4d9e5167d0": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"4d24bb908fd991b0": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"2f30e939ddc4ad35": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"5f934e2c329b8e31": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"acf0f2717cb03e24": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"d29a49282d43ef80": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"74980f489abd6811": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"d67a8725673e6f7b": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"9f283385aeaabed4": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"a4e0492cf0d0712a": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"91e7be21690038ab": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"24817615d02f5bc6": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"daa6e655676c9feb": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-lite-latest",
+"cap": "2026-12"
+},
+"98d0ce6beaf241a9": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-lite-latest",
+"cap": "2026-12"
+},
+"f7fe973d0d1a009f": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-lite-latest",
+"cap": "2026-12"
+},
+"1f34e90329c31bec": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-lite-latest",
+"cap": "2026-12"
+},
+"6dacf308a9f75a51": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-lite-latest",
+"cap": "2026-12"
+},
+"3271440b247beca3": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-lite-latest",
+"cap": "2026-12"
+},
+"737c65b4e382cee2": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"4ebc6f5418710439": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"a5db035d935486a7": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"b21fad9f2b826471": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"15af6f64769116a4": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"c528108a19aa6730": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-flash-latest",
+"cap": "2026-12"
+},
+"188a9416df53ebcd": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"2a1c9e1b621e4018": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"a5c3e1f6feefd721": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"e00757f45fd4aca8": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"79e2dbc48d2f0211": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"173e63665f2bd720": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"504cc866020891e2": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "2026-12"
+},
+"b7af2869763ba5e2": {
+"v": "ok",
+"h": "",
+"desc": "",
+"issue": "",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"75fc90ef636429a8": {
+"v": "flag",
+"h": "Programmable e₹ for targeted food subsidies",
+"desc": "Following RBI's 2024 programmability framework, government agencies and pilot banks initiated CBDC-based targeted transfers, including food subsidies. Beneficiaries receive programmable e₹ tokens that can only be redeemed for purchasing foodgrains at fair price shops.",
+"issue": "Programmable e₹ pilots for targeted subsidies were launched in 2024 following RBI's framework announcement, not February 2026.",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"9f6790871545eee3": {
+"v": "flag",
+"h": "RBI Annual Report 2024-25: CBDC circulation drops",
+"desc": "Total e-Rupee in circulation fell to ₹771.66 crore as of March 31, 2025, down from ₹1,016.50 crore a year earlier, according to the RBI Annual Report 2024-25. RBI plans to expand domestic pilots and explore cross-border CBDC interoperability with international partners.",
+"issue": "The drop to ₹771.66 crore from ₹1,016.50 crore is from the RBI Annual Report 2024-25 (as of March 31, 2025), not 2025-26.",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"319efe3e7bfa2dc3": {
+"v": "fix",
+"h": "e₹ wallets merged into mobile banking apps",
+"desc": "Banks were permitted to integrate e-Rupee wallet services directly into their main mobile banking applications, eliminating the need for a separate wallet app. Multiple pilot banks offer retail e₹ wallets while the Central Bank Digital Currency continues its pilot phase.",
+"issue": "The integration of e-Rupee wallets into primary mobile banking apps was introduced in 2024, not November 2026.",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital"
+},
+"aa05f8f8a7352451": {
+"v": "ok",
+"on": "2026-12-30",
+"by": "gemini-3.5-flash",
+"cap": "topic-digital",
+"h": "",
+"desc": "",
+"issue": "corrected"
 }
 }

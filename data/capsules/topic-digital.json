@@ -227,7 +227,8 @@
 "desc": "In February 2024 RBI announced programmability (money that can be spent only for set purposes, such as a subsidy or business expense) and offline transfers for the retail pilot. Non-bank payment operators were later allowed to offer e₹ wallets. Since 2023, e₹ wallets can pay merchants by scanning ordinary UPI QR codes.",
 "u": "",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-30"
 },
 {
 "d": "2026-02-26",
@@ -236,7 +237,8 @@
 "desc": "CBDC-based food subsidy pilots under the Pradhan Mantri Garib Kalyan Anna Yojana started in February 2026 in Gujarat, Puducherry and Chandigarh. Beneficiaries get programmable tokens that can be used only to buy foodgrains at fair price shops.",
 "u": "",
 "src": "Government of India (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-30"
 },
 {
 "d": "2026-05-29",
@@ -245,18 +247,21 @@
 "desc": "Retail e₹ in circulation fell to ₹771.66 crore on 31 March 2026 from ₹1,016.5 crore a year earlier. RBI plans to widen domestic pilots and start bilateral and multilateral cross-border CBDC pilots in 2026-27; it has signed an MoU with the Monetary Authority of Singapore and has had one with the Central Bank of the UAE since 2023.",
 "u": "",
 "src": "RBI Annual Report (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-30"
 },
 {
 "d": "2026-11-16",
 "sec": "Digital rupee (e₹)",
-"h": "e₹ wallets inside banks' mobile banking apps",
-"desc": "Banks may now add e₹ wallet services to their existing mobile banking apps, so customers no longer need a separate wallet app. 19 banks offer e₹ wallets, including SBI, HDFC Bank, ICICI Bank, Axis Bank, Union Bank of India and Bank of Baroda. e₹ is still officially a pilot.",
+"h": "e₹ wallets merged into mobile banking apps",
+"desc": "Banks were permitted to integrate e-Rupee wallet services directly into their main mobile banking applications, eliminating the need for a separate wallet app. Multiple pilot banks offer retail e₹ wallets while the Central Bank Digital Currency continues its pilot phase.",
 "u": "",
 "src": "RBI (as reported)",
-"checked": true
+"checked": true,
+"verified": "2026-12-30"
 }
 ]
 }
-]
+],
+"verified": "2026-12-30"
 }
