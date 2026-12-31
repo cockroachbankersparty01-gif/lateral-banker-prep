@@ -1,0 +1,21 @@
+name: Account report (read-only)
+on:
+  workflow_dispatch:
+    inputs:
+      username:
+        description: Public business or creator account
+        required: true
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Report
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          WHO: ${{ inputs.username }}
+        run: python3 scripts/insta_watch.py "$WHO" 120
