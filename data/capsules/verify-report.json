@@ -1,13 +1,7 @@
 {
- "run": "2026-12-30",
- "calls": 25,
+ "run": "2026-12-31",
+ "calls": 12,
  "changes": [
-  {
-   "cap": "2026-12",
-   "v": "flag",
-   "h": "MPC raises repo rate to 6.00% in December 2026 meeting",
-   "issue": "Duplicates item [1] covering the same December 2026 MPC rate decision."
-  },
   {
    "cap": "2026-11",
    "v": "flag",
@@ -43,13 +37,6 @@
    "v": "flag",
    "h": "Annual Report 2025-26: circulation fell, cross-border pilots next",
    "issue": "The drop to ₹771.66 crore from ₹1,016.50 crore is from the RBI Annual Report 2024-25 (as of March 31, 2025), not 2025-26."
-  },
-  {
-   "cap": "topic-digital",
-   "v": "fix",
-   "h": "e₹ wallets inside banks' mobile banking apps",
-   "new": "e₹ wallets merged into mobile banking apps",
-   "issue": "The integration of e-Rupee wallets into primary mobile banking apps was introduced in 2024, not November 2026."
   }
  ]
 }
