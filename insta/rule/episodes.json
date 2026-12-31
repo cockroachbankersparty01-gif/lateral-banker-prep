@@ -2322,5 +2322,409 @@
    }
   ],
   "prop2": "<div class='big'>🏦</div>BSBD account<small>Zero balance · free ATM card · 4 free withdrawal</small>"
+ },
+ {
+  "id": "forced-insurance",
+  "tag": "🛡️ NAYA RBI RULE · 1 JAN 2027",
+  "wav": "insta/tts/forced-insurance.dialog-Duo.wav",
+  "sign": "LOANS",
+  "prop1": "<div class='big'>📄</div>Loan <b>approved</b><small>+ insurance bhi lo?</small>",
+  "keys": [
+   "compulsory",
+   "1 January 2027",
+   "zabardasti nahi",
+   "saaf manzoori",
+   "poora paisa wapas",
+   "time pe",
+   "company aap chuno"
+  ],
+  "source": "RBI (Commercial Banks – Responsible Business Conduct) Second Amendment Directions, 2026, paras 85V, 85W, 85Z – from 1 Jan 2027",
+  "boardA": {
+   "title": "🛡️ Loan ke saath insurance?",
+   "rows": [
+    {
+     "ic": "🚫",
+     "lb": "Zabardasti jodna",
+     "bd": "MANA HAI",
+     "c": "r"
+    },
+    {
+     "ic": "✍️",
+     "lb": "Premium loan se",
+     "bd": "AAPKI MANZOORI",
+     "c": "a"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "💰 Galat bech diya?",
+   "rows": [
+    {
+     "ic": "💸",
+     "lb": "Mis-selling saabit",
+     "bd": "POORA REFUND",
+     "c": "g"
+    },
+    {
+     "ic": "📝",
+     "lb": "Shikayat",
+     "bd": "TIME PE KARO",
+     "c": "a"
+    }
+   ]
+  },
+  "end1": "Loan ke saath insurance? Marzi aapki 🛡️",
+  "end2": "RBI rule · 1 Jan 2027 se · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Rohan",
+    "nameL": "Rohan",
+    "nameR": "Tara",
+    "view": "counter",
+    "L": "rohan_hold",
+    "R": "tara_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Insurance <em>compulsory?</em> 😟",
+    "show": "Ma'am, loan toh pass ho gaya. Par saath mein insurance lena compulsory hai kya?",
+    "say": "Ma'am, loan toh pass ho gaya. Par saath mein insurance lena compulsory hai kya?"
+   },
+   {
+    "sp": "Tara",
+    "view": "A",
+    "R": "tara_present",
+    "rows": 1,
+    "badge": {
+     "0": 0.8
+    },
+    "react": "🤩",
+    "reactAt": 0.85,
+    "reactSide": "L",
+    "show": "Bilkul nahi! 1 January 2027 se, bank loan ke saath third party ka product zabardasti nahi jod sakta.",
+    "say": "Bilkul nahi! Ek January do hazaar sattaais se, bank loan ke saath third party ka product zabardasti nahi jod sakta."
+   },
+   {
+    "sp": "Rohan",
+    "view": "A",
+    "L": "rohan_shock",
+    "R": "tara_stand",
+    "rows": 1,
+    "show": "Par premium toh loan ke paise se hi kaat liya!",
+    "say": "Par premium toh loan ke paise se hi kaat liya!"
+   },
+   {
+    "sp": "Tara",
+    "view": "A",
+    "L": "rohan_hold",
+    "R": "tara_present",
+    "rows": 2,
+    "badge": {
+     "1": 0.4
+    },
+    "show": "Aapki alag se saaf manzoori ke bina, loan ke paise se koi product nahi kharida ja sakta.",
+    "say": "Aapki alag se saaf manzoori ke bina, loan ke paise se koi product nahi kharida ja sakta."
+   },
+   {
+    "sp": "Rohan",
+    "view": "B",
+    "L": "rohan_point",
+    "R": "tara_stand",
+    "rows": 0,
+    "show": "Aur agar galat bata ke bech diya ho toh?",
+    "say": "Aur agar galat bata ke bech diya ho toh?"
+   },
+   {
+    "sp": "Tara",
+    "view": "B",
+    "L": "rohan_point",
+    "R": "tara_present",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.6
+    },
+    "badge": {
+     "0": 0.45,
+     "1": 0.85
+    },
+    "show": "Mis-selling saabit hui, toh poora paisa wapas! Bas shikayat time pe karo.",
+    "say": "Mis-selling saabit hui, toh poora paisa wapas! Bas shikayat time pe karo."
+   },
+   {
+    "sp": "Tara",
+    "view": "end",
+    "L": "rohan_point",
+    "R": "tara_wink",
+    "show": "Aur jahan insurance sach mein zaroori ho, wahan bhi company aap chuno. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Aur jahan insurance sach mein zaroori ho, wahan bhi company aap chuno. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "whatsapp-leave",
+  "tag": "📱 BANKER LIFE · WHATSAPP LEAVE",
+  "wav": "insta/tts/whatsapp-leave.dialog-Duo.wav",
+  "sign": "HR DESK",
+  "prop1": "<div class='big'>💬</div>Sir, 2 din leave?<small>Boss: <b>OK</b> ✓✓</small>",
+  "prop2": "<div class='big'>🌙</div>11:00 PM<small>Kal ka target: 10 policy! 🎯</small>",
+  "keys": [
+   "pakki",
+   "WhatsApp ka OK",
+   "saboot nahi",
+   "raat 11 baje",
+   "WhatsApp official",
+   "chhutti ke liye nahi",
+   "portal",
+   "email",
+   "manzoori",
+   "record"
+  ],
+  "source": "CAT Allahabad order, Oct 2026 (railway employee's case) – WhatsApp 'OK' alone is not conclusive proof of leave sanction",
+  "boardA": {
+   "title": "📱 WhatsApp pe 'OK'?",
+   "rows": [
+    {
+     "ic": "💬",
+     "lb": "Sirf 'OK' message",
+     "bd": "PAKKA NAHI",
+     "c": "r"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "✅ Sahi tareeka",
+   "rows": [
+    {
+     "ic": "💻",
+     "lb": "Portal / email pe",
+     "bd": "APPLY",
+     "c": "g"
+    },
+    {
+     "ic": "🖊️",
+     "lb": "Sahi officer se",
+     "bd": "MANZOORI",
+     "c": "g"
+    }
+   ]
+  },
+  "end1": "WhatsApp ka OK = chhutti pakki nahi 📱",
+  "end2": "Portal pe daalo, record rakho · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Vikram",
+    "nameL": "Vikram",
+    "nameR": "Sir Doc",
+    "view": "counter",
+    "L": "vikram_thumbs",
+    "R": "doc_pen",
+    "note": 1,
+    "prop": 1,
+    "card": "Boss ne <em>OK</em> likha! 😎",
+    "show": "Sir, WhatsApp pe chhutti maangi thi. Boss ne OK likh diya. Chhutti pakki na?",
+    "say": "Sir, WhatsApp pe chhutti maangi thi. Boss ne OK likh diya. Chhutti pakki na?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "A",
+    "L": "vikram_worry",
+    "R": "doc_check",
+    "rows": 1,
+    "badge": {
+     "0": 0.7
+    },
+    "show": "Ruko! Allahabad ke CAT ne kaha hai, sirf WhatsApp ka OK, chhutti manzoor hone ka pakka saboot nahi hai.",
+    "say": "Ruko! Allahabad ke CAT ne kaha hai, sirf WhatsApp ka OK, chhutti manzoor hone ka pakka saboot nahi hai."
+   },
+   {
+    "sp": "Vikram",
+    "view": "counter",
+    "L": "vikram_worry",
+    "R": "doc_pen",
+    "note": 2,
+    "card": "Target <em>raat 11 baje?</em> 🌙",
+    "show": "Par sir, target toh raat 11 baje WhatsApp pe hi aata hai!",
+    "say": "Par sir, target toh raat gyaarah baje WhatsApp pe hi aata hai!"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "counter",
+    "L": "vikram_worry",
+    "R": "doc_hold",
+    "note": 2,
+    "card": "Target: <em>official</em> ✅ Chhutti: ❌",
+    "show": "Haan beta! Target ke liye WhatsApp official hai... chhutti ke liye nahi!",
+    "say": "Haan beta! Target ke liye WhatsApp official hai... chhutti ke liye nahi!"
+   },
+   {
+    "sp": "Vikram",
+    "view": "B",
+    "L": "vikram_point",
+    "R": "doc_pen",
+    "rows": 0,
+    "show": "Toh ab karna kya chahiye?",
+    "say": "Toh ab karna kya chahiye?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "B",
+    "L": "vikram_point",
+    "R": "doc_check",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.4
+    },
+    "badge": {
+     "0": 0.3,
+     "1": 0.65
+    },
+    "show": "Chhutti bank ke portal ya email pe daalo. Jiske paas adhikaar hai, usi se manzoori lo, aur uska record rakho.",
+    "say": "Chhutti bank ke portal ya email pe daalo. Jiske paas adhikaar hai, usi se manzoori lo, aur uska record rakho."
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "end",
+    "L": "vikram_thumbs",
+    "R": "doc_hold",
+    "show": "Case railway ka tha, par seekh har banker ke liye hai. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Case railway ka tha, par seekh har banker ke liye hai. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
+ },
+ {
+  "id": "leave-recall",
+  "tag": "🏖️ BANKER RIGHTS · LEAVE RECALL",
+  "wav": "insta/tts/leave-recall.dialog-Duo.wav",
+  "sign": "HR DESK",
+  "prop1": "<div class='big'>📞</div>Leave <span class='red'>cancel!</span><small>Kal subah branch aao</small>",
+  "keys": [
+   "Chhutti cancel",
+   "wapas bula sakta",
+   "Regulation 39",
+   "haq",
+   "asli kharcha",
+   "Parivaar",
+   "duty maana",
+   "apni zaroor dekho"
+  ],
+  "source": "Bank of India (Officers') Service Regulations, 1979 – Regulation 39, Recall for Duty. Other banks: check your own rule book",
+  "boardA": {
+   "title": "🏖️ Chhutti se wapas bulaya?",
+   "rows": [
+    {
+     "ic": "🚆",
+     "lb": "Wapas aane ka kharcha",
+     "bd": "BANK DEGA",
+     "c": "g"
+    },
+    {
+     "ic": "👨‍👩‍👧",
+     "lb": "Saath laute parivaar",
+     "bd": "UNKA BHI",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🗓️ Safar ke din?",
+   "rows": [
+    {
+     "ic": "⏱️",
+     "lb": "Aane-jaane ka time",
+     "bd": "DUTY",
+     "c": "g"
+    },
+    {
+     "ic": "🏖️",
+     "lb": "Chhutti se katega?",
+     "bd": "NAHI",
+     "c": "r"
+    }
+   ]
+  },
+  "end1": "Chhutti cancel? Apna haq jaano 🏖️",
+  "end2": "Bank of India officers · Reg. 39 · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Meera",
+    "nameL": "Meera",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "meera_rush",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Kal subah <em>branch aao!</em> 😭",
+    "show": "Main gaon pahunchi hi thi, aur phone aa gaya. Chhutti cancel, kal subah branch aao!",
+    "say": "Main gaon pahunchi hi thi, aur phone aa gaya. Chhutti cancel, kal subah branch aao!"
+   },
+   {
+    "sp": "Priya",
+    "view": "counter",
+    "L": "meera_rush",
+    "R": "priya_teach",
+    "note": 1,
+    "card": "BOI rule book: <em>Reg. 39</em> 📕",
+    "show": "Bank officer ko chhutti se wapas bula sakta hai. Par Bank of India ki rule book, Regulation 39 mein, aapka haq bhi likha hai.",
+    "say": "Bank officer ko chhutti se wapas bula sakta hai. Par Bank of India ki rule book, Regulation unchaalees mein, aapka haq bhi likha hai."
+   },
+   {
+    "sp": "Meera",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "rows": 0,
+    "show": "Mera haq? Kaunsa?",
+    "say": "Mera haq? Kaunsa?"
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.65
+    },
+    "badge": {
+     "0": 0.55,
+     "1": 0.9
+    },
+    "show": "Agar aap shehar se bahar ho, toh wapas aane ka asli kharcha bank dega. Parivaar saath laute, toh unka bhi.",
+    "say": "Agar aap shehar se bahar ho, toh wapas aane ka asli kharcha bank dega. Parivaar saath laute, toh unka bhi."
+   },
+   {
+    "sp": "Meera",
+    "view": "B",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "rows": 0,
+    "show": "Aur jo din safar mein nikal gaye?",
+    "say": "Aur jo din safar mein nikal gaye?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "L": "meera_stand",
+    "R": "priya_wave",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.7
+    },
+    "badge": {
+     "0": 0.55,
+     "1": 0.85
+    },
+    "show": "Aane aur jaane, dono safar ka time duty maana jayega. Chhutti nahi!",
+    "say": "Aane aur jaane, dono safar ka time duty maana jayega. Chhutti nahi!"
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "show": "Har bank ki apni rule book hoti hai, apni zaroor dekho. Aise rules roz seekho, Lateral Banker Prep ke saath!",
+    "say": "Har bank ki apni rule book hoti hai, apni zaroor dekho. Aise rules roz seekho, Lateral Banker Prep ke saath!"
+   }
+  ]
  }
 ]
