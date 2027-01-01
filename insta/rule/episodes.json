@@ -2726,5 +2726,170 @@
     "say": "Har bank ki apni rule book hoti hai, apni zaroor dekho. Aise rules roz seekho, Lateral Banker Prep ke saath!"
    }
   ]
+ },
+ {
+  "id": "banker-pressure",
+  "tag": "💔 BANKER KI AWAAZ · INSURANCE TARGET",
+  "wav": "insta/tts/banker-pressure.dialog-Duo.wav",
+  "sign": "BRANCH",
+  "prop1": "<div class='big'>📄</div>Insurance policy<small>Customer ko chahiye?</small>",
+  "prop2": "<div class='big'>📱</div>11:00 PM<small>Aaj kitni policy hui? 🎯</small>",
+  "keys": [
+   "zabardasti insurance",
+   "galat",
+   "1 January",
+   "poora paisa wapas",
+   "zabardasti bikwana",
+   "jawab",
+   "target",
+   "WhatsApp",
+   "kitni policy",
+   "banker pe dabaav",
+   "badhaava na de",
+   "sahi salaah",
+   "har banker"
+  ],
+  "source": "RBI (Commercial Banks – Responsible Business Conduct) Second Amendment Directions, 2026, paras 85U, 85Z",
+  "boardA": {
+   "title": "⚖️ Zabardasti galat hai?",
+   "rows": [
+    {
+     "ic": "🧑",
+     "lb": "Customer ko bechna",
+     "bd": "GALAT",
+     "c": "r"
+    },
+    {
+     "ic": "🧑‍💼",
+     "lb": "Banker se bikwana",
+     "bd": "SAHI KAISE?",
+     "c": "a"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "🤔 Toh shuruaat kahan se?",
+   "rows": [
+    {
+     "ic": "📜",
+     "lb": "RBI: galat bikri ko badhaava",
+     "bd": "NA DE",
+     "c": "r"
+    },
+    {
+     "ic": "🎯",
+     "lb": "Humari raay",
+     "bd": "TARGET SE",
+     "c": "a"
+    }
+   ]
+  },
+  "end1": "Banker bhi insaan hai 💔",
+  "end2": "Sehmat ho? Share karo · Follow @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Vikram",
+    "nameL": "Vikram",
+    "nameR": "Sir Doc",
+    "view": "counter",
+    "L": "vikram_point",
+    "R": "doc_pen",
+    "note": 1,
+    "prop": 1,
+    "card": "Zabardasti <em>galat hai na?</em>",
+    "show": "Sir, ek sawaal hai. Customer ko zabardasti insurance bechna galat hai na?",
+    "say": "Sir, ek sawaal hai. Customer ko zabardasti insurance bechna galat hai na?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "A",
+    "L": "vikram_point",
+    "R": "doc_check",
+    "rows": 1,
+    "badge": {
+     "0": 0.15
+    },
+    "show": "Bilkul galat! 1 January se RBI ka naya rule bhi hai. Galat becha, toh poora paisa wapas.",
+    "say": "Bilkul galat! Ek January se RBI ka naya rule bhi hai. Galat becha, toh poora paisa wapas."
+   },
+   {
+    "sp": "Vikram",
+    "view": "A",
+    "L": "vikram_worry",
+    "R": "doc_check",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.15
+    },
+    "badge": {
+     "1": 0.6
+    },
+    "show": "Toh phir humse zabardasti bikwana... sahi kaise ho gaya?",
+    "say": "Toh phir humse zabardasti bikwana... sahi kaise ho gaya?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "A",
+    "L": "vikram_worry",
+    "R": "doc_pen",
+    "rows": 2,
+    "show": "Hmm... iska jawab toh mere paas bhi nahi hai.",
+    "say": "Hmm... iska jawab toh mere paas bhi nahi hai."
+   },
+   {
+    "sp": "Vikram",
+    "view": "counter",
+    "L": "vikram_worry",
+    "R": "doc_pen",
+    "note": 2,
+    "card": "Aaj kitni <em>policy hui?</em> 😰",
+    "show": "Subah target, dopahar mein follow-up, raat ko WhatsApp. Aaj kitni policy hui?",
+    "say": "Subah target, dopahar mein follow-up, raat ko WhatsApp. Aaj kitni policy hui?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "counter",
+    "L": "vikram_worry",
+    "R": "doc_hold",
+    "note": 2,
+    "card": "Yeh dabaav <em>kaun dekhe?</em>",
+    "show": "Sach hai beta. Customer pe dabaav sabko dikhta hai. Counter ke peeche banker pe dabaav, kisi ko nahi dikhta.",
+    "say": "Sach hai beta. Customer pe dabaav sabko dikhta hai. Counter ke peeche banker pe dabaav, kisi ko nahi dikhta."
+   },
+   {
+    "sp": "Vikram",
+    "view": "B",
+    "L": "vikram_point",
+    "R": "doc_pen",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.6
+    },
+    "badge": {
+     "0": 0.45,
+     "1": 0.8
+    },
+    "show": "RBI kehta hai, bank ki policy galat bikri ko badhaava na de. Toh shuruaat target se honi chahiye na?",
+    "say": "RBI kehta hai, bank ki policy galat bikri ko badhaava na de. Toh shuruaat target se honi chahiye na?"
+   },
+   {
+    "sp": "Sir Doc",
+    "view": "end",
+    "L": "vikram_thumbs",
+    "R": "doc_hold",
+    "show": "Banker ka kaam sahi salaah dena hai, zabardasti bechna nahi. Sehmat ho, toh har banker tak pahunchao!",
+    "say": "Banker ka kaam sahi salaah dena hai, zabardasti bechna nahi. Sehmat ho, toh har banker tak pahunchao!"
+   }
+  ],
+  "at": [
+   0,
+   4.62,
+   10.45,
+   13.66,
+   16.43,
+   21.35,
+   27.26,
+   33.21
+  ]
  }
 ]
