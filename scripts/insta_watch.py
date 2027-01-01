@@ -36,6 +36,8 @@ def line(x):
     return f"{x['t']:%a %d %b %H:%M} | {x.get('media_product_type')} | v={x.get('view_count')} l={x.get('like_count')} c={x.get('comments_count')} | {x['permalink']} | {c}"
 key = lambda x: (x.get("view_count") or 0, x.get("like_count") or 0)
 print("== NEWEST 30"); [print(line(x)) for x in items[:30]]
+print("== FULL CAPTIONS")
+for x in items[:22]: print(f"CAP {x['t']:%d %b %H:%M} v={x.get('view_count')} " + re.sub(r"\s+", " ", x.get("caption") or "")[:900])
 print("== TOP 20"); [print(line(x)) for x in sorted(items, key=key, reverse=True)[:20]]
 r = [x for x in items if x.get("media_product_type") == "REELS"]
 print("== REELS", len(r), "median views", st.median([x.get("view_count") or 0 for x in r]) if r else 0, "median likes", st.median([x.get("like_count") or 0 for x in r]) if r else 0)
