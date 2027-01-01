@@ -1,0 +1,56 @@
+[
+ {
+  "id": "m1",
+  "voice": "Vindemiatrix",
+  "style": "Act, don't read. An Indian woman in her late twenties at a bank counter whose father has just died, soft, tired, holding back tears, everyday Hindi, never dramatic: ",
+  "text": "Ma'am... Papa nahi rahe. Unke khaate mein aath lakh hain... aur nominee koi nahi hai."
+ },
+ {
+  "id": "p1",
+  "voice": "Sulafat",
+  "style": "Act, don't read. A kind Indian woman bank officer speaking gently across the counter to a grieving customer, warm, calm, everyday Hindi, like talking to a younger sister, not like an announcer: ",
+  "text": "Bahut afsos hua. Aap pehle baithiye. Nominee nahi hai, tab bhi paisa aapko milega."
+ },
+ {
+  "id": "m2",
+  "voice": "Vindemiatrix",
+  "style": "Act, don't read. An Indian woman in her late twenties at a bank counter whose father has just died, soft, tired, holding back tears, everyday Hindi, never dramatic: worried: ",
+  "text": "Sab keh rahe hain, court jaana padega..."
+ },
+ {
+  "id": "p2",
+  "voice": "Sulafat",
+  "style": "Act, don't read. A kind Indian woman bank officer speaking gently across the counter to a grieving customer, warm, calm, everyday Hindi, like talking to a younger sister, not like an announcer: ",
+  "text": "Nahi nahi. Pandrah lakh tak, agar vaseeyat ya koi jhagda nahi hai, toh court ka kaagaz nahi chahiye."
+ },
+ {
+  "id": "m3",
+  "voice": "Vindemiatrix",
+  "style": "Act, don't read. An Indian woman in her late twenties at a bank counter whose father has just died, soft, tired, holding back tears, everyday Hindi, never dramatic: a little relieved: ",
+  "text": "Achha? Toh... kya kya laana hoga?"
+ },
+ {
+  "id": "p3",
+  "voice": "Sulafat",
+  "style": "Act, don't read. A kind Indian woman bank officer speaking gently across the counter to a grieving customer, warm, calm, everyday Hindi, like talking to a younger sister, not like an announcer: ",
+  "text": "Claim form, death certificate, aapki ID, waaris ka saboot, aur indemnity bond. Bhai behen ho, toh unka no objection bhi."
+ },
+ {
+  "id": "m4",
+  "voice": "Vindemiatrix",
+  "style": "Act, don't read. An Indian woman in her late twenties at a bank counter whose father has just died, soft, tired, holding back tears, everyday Hindi, never dramatic: ",
+  "text": "Aur... kitna time lagega?"
+ },
+ {
+  "id": "p4",
+  "voice": "Sulafat",
+  "style": "Act, don't read. A kind Indian woman bank officer speaking gently across the counter to a grieving customer, warm, calm, everyday Hindi, like talking to a younger sister, not like an announcer: ",
+  "text": "Saare kaagaz milne ke baad, pandrah din. Bank ne der ki, toh byaaj bank dega."
+ },
+ {
+  "id": "p5",
+  "voice": "Sulafat",
+  "style": "Act, don't read. A kind Indian woman bank officer speaking gently across the counter to a grieving customer, warm, calm, everyday Hindi, like talking to a younger sister, not like an announcer: slowly, sincerely: ",
+  "text": "Aur aaj ghar jaake ek kaam zaroor kijiye. Mummy ke khaate mein, nominee check kar lijiye."
+ }
+]
