@@ -2891,5 +2891,207 @@
    27.26,
    33.21
   ]
+ },
+ {
+  "id": "claim-no-nominee",
+  "tag": "🤝 RBI RULE · NOMINEE NAHI HAI?",
+  "wav": "insta/tts/claim-no-nominee.wav",
+  "sign": "HELP DESK",
+  "prop1": "<div class='big'>📒</div>Balance <b>₹8,00,000</b><small>Nominee: —</small>",
+  "keys": [
+   "nominee",
+   "₹8 lakh",
+   "₹15 lakh",
+   "court",
+   "jhagda nahi",
+   "15 din",
+   "byaaj bank dega",
+   "indemnity bond",
+   "death certificate",
+   "check kar lijiye"
+  ],
+  "source": "RBI (Settlement of Claims in respect of Deceased Customers of Banks) Directions, 2025. Co-operative banks: ₹5 lakh",
+  "boardA": {
+   "title": "⚖️ Court jaana padega?",
+   "rows": [
+    {
+     "ic": "🏦",
+     "lb": "Commercial bank, tak",
+     "bd": "₹15 LAKH",
+     "c": "g"
+    },
+    {
+     "ic": "📜",
+     "lb": "Vaseeyat / jhagda nahi",
+     "bd": "COURT NAHI",
+     "c": "g"
+    }
+   ]
+  },
+  "boardB": {
+   "title": "📂 Kya laana hai?",
+   "rows": [
+    {
+     "ic": "📝",
+     "lb": "Claim form + death cert.",
+     "bd": "1",
+     "c": "a"
+    },
+    {
+     "ic": "🪪",
+     "lb": "ID + waaris ka saboot",
+     "bd": "2",
+     "c": "a"
+    },
+    {
+     "ic": "✍️",
+     "lb": "Indemnity + no objection",
+     "bd": "3",
+     "c": "a"
+    }
+   ]
+  },
+  "boardC": {
+   "title": "⏱️ Kitna time?",
+   "rows": [
+    {
+     "ic": "🗓️",
+     "lb": "Saare kaagaz ke baad",
+     "bd": "15 DIN",
+     "c": "g"
+    },
+    {
+     "ic": "💰",
+     "lb": "Bank der kare",
+     "bd": "BYAAJ DEGA",
+     "c": "a"
+    }
+   ]
+  },
+  "end1": "Aaj hi nominee check karo 🤝",
+  "end2": "Mummy-Papa ke khaate mein bhi · @lateral_banker_prep",
+  "lines": [
+   {
+    "sp": "Meera",
+    "nameL": "Meera",
+    "nameR": "Priya",
+    "view": "counter",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "note": 1,
+    "prop": 1,
+    "card": "Nominee <em>koi nahi</em>",
+    "show": "Ma'am... Papa nahi rahe. Unke khaate mein ₹8 lakh hain... aur nominee koi nahi hai.",
+    "say": "Ma'am... Papa nahi rahe. Unke khaate mein aath lakh hain... aur nominee koi nahi hai."
+   },
+   {
+    "sp": "Priya",
+    "view": "counter",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "note": 1,
+    "card": "Paisa <em>aapko milega</em>",
+    "show": "Bahut afsos hua. Aap pehle baithiye. Nominee nahi hai, tab bhi paisa aapko milega.",
+    "say": "Bahut afsos hua. Aap pehle baithiye. Nominee nahi hai, tab bhi paisa aapko milega."
+   },
+   {
+    "sp": "Meera",
+    "view": "counter",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "note": 1,
+    "card": "Court <em>jaana padega?</em>",
+    "show": "Sab keh rahe hain, court jaana padega...",
+    "say": "Sab keh rahe hain, court jaana padega..."
+   },
+   {
+    "sp": "Priya",
+    "view": "A",
+    "L": "meera_stand",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.45
+    },
+    "badge": {
+     "0": 0.35,
+     "1": 0.8
+    },
+    "show": "Nahi nahi. ₹15 lakh tak, agar vaseeyat ya koi jhagda nahi hai, toh court ka kaagaz nahi chahiye.",
+    "say": "Nahi nahi. Pandrah lakh tak, agar vaseeyat ya koi jhagda nahi hai, toh court ka kaagaz nahi chahiye."
+   },
+   {
+    "sp": "Meera",
+    "view": "B",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "rows": 0,
+    "show": "Achha? Toh... kya kya laana hoga?",
+    "say": "Achha? Toh... kya kya laana hoga?"
+   },
+   {
+    "sp": "Priya",
+    "view": "B",
+    "L": "meera_stand",
+    "R": "priya_teach",
+    "rows": 3,
+    "rowAt": {
+     "0": 0.02,
+     "1": 0.3,
+     "2": 0.6
+    },
+    "badge": {
+     "0": 0.15,
+     "1": 0.5,
+     "2": 0.8
+    },
+    "show": "Claim form, death certificate, aapki ID, waaris ka saboot, aur indemnity bond. Bhai behen ho, toh unka no objection bhi.",
+    "say": "Claim form, death certificate, aapki ID, waaris ka saboot, aur indemnity bond. Bhai behen ho, toh unka no objection bhi."
+   },
+   {
+    "sp": "Meera",
+    "view": "C",
+    "L": "meera_stand",
+    "R": "priya_stand",
+    "rows": 0,
+    "show": "Aur... kitna time lagega?",
+    "say": "Aur... kitna time lagega?"
+   },
+   {
+    "sp": "Priya",
+    "view": "C",
+    "L": "meera_stand",
+    "R": "priya_teach",
+    "rows": 2,
+    "rowAt": {
+     "1": 0.55
+    },
+    "badge": {
+     "0": 0.4,
+     "1": 0.85
+    },
+    "show": "Saare kaagaz milne ke baad, 15 din. Bank ne der ki, toh byaaj bank dega.",
+    "say": "Saare kaagaz milne ke baad, pandrah din. Bank ne der ki, toh byaaj bank dega."
+   },
+   {
+    "sp": "Priya",
+    "view": "end",
+    "L": "meera_stand",
+    "R": "priya_wave",
+    "show": "Aaj hi Mummy-Papa ke khaate mein nominee check kar lijiye.",
+    "say": "Aaj hi Mummy-Papa ke khaate mein nominee check kar lijiye."
+   }
+  ],
+  "at": [
+   0,
+   6.32,
+   12.0,
+   14.73,
+   20.66,
+   23.25,
+   32.72,
+   34.53,
+   40.17
+  ]
  }
 ]
