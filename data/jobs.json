@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:53:43Z",
+ "updated": "2027-01-01T18:19:24Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -386,6 +386,20 @@
    "src": "https://www.freejobalert.com/articles/rbi-liaison-officer-recruitment-2027-3095753",
    "note": "Official notification linked above. Apply / details: https://ibpsreg.ibps.in/rbiclodec26/",
    "vacancies": "2"
+  },
+  {
+   "id": "rbi-3095917",
+   "addedAt": "2027-01-01T18:19:04Z",
+   "bank": "Reserve Bank of India",
+   "post": "Chief Technology Officer, Chief Artificial Intelligence Officer and More",
+   "scale": "Officer",
+   "notified": "2027-01-01",
+   "lastDate": "2027-02-06",
+   "dateFrom": "notice",
+   "link": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF",
+   "src": "https://www.freejobalert.com/articles/rbi-recruitment-2027-chief-technology-officer-3095917",
+   "note": "Official notification linked above. Apply / details: https://www.rbi.org.in/",
+   "vacancies": "4"
   },
   {
    "id": "rbi-grade-b-py2026",
