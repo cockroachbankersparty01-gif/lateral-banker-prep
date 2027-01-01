@@ -1,10 +1,10 @@
 {
 "m": "2026-12",
 "title": "December 2026",
-"final": false,
+"final": true,
 "upto": "2026-12-30",
-"updated": "2026-12-31T22:20:50Z",
-"count": 41,
+"updated": "2027-01-01T22:32:37Z",
+"count": 39,
 "sections": [
 {
 "h": "Monetary policy",
@@ -12,8 +12,8 @@
 {
 "d": "2026-12-04",
 "sec": "Monetary policy",
-"h": "MPC hikes policy repo rate by 50 basis points to 6.00 per cent",
-"desc": "The Monetary Policy Committee voted to raise the policy repo rate under the liquidity adjustment facility by 50 basis points to 6.00%. Consequently, the standing deposit facility rate stands adjusted to 5.75% while the marginal standing facility rate and Bank Rate rose to 6.25%. The MPC also decided to retain its monetary policy stance of calibrated tightening.",
+"h": "Monetary Policy Committee hikes repo rate by 50 bps to 6.00% under calibrated tightening",
+"desc": "The RBI Monetary Policy Committee voted to raise the policy repo rate under the liquidity adjustment facility by 50 basis points to 6.00%. The standing deposit facility rate was adjusted to 5.75%, while the marginal standing facility rate and Bank Rate rose to 6.25%. The committee also decided to maintain its stance of calibrated tightening.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
 "src": "RBI",
 "checked": true
@@ -26,44 +26,26 @@
 {
 "d": "2026-12-02",
 "sec": "RBI regulation",
-"h": "RBI Proposes Raising Wilful Defaulter Threshold to ₹50 Lakh",
-"desc": "The RBI issued draft directions proposing to raise the threshold for classifying and reporting wilful defaulters from ₹25 lakh to ₹50 lakh prospectively from April 1, 2027. It also proposes replacing the two-stage identification process with a streamlined one-stage process involving a Competent Authority.",
+"h": "RBI proposes raising wilful defaulter reporting threshold to ₹50 lakh from April 2027",
+"desc": "RBI issued draft directions proposing to raise the threshold for classifying wilful defaulters from ₹25 lakh to ₹50 lakh prospectively from April 1, 2027. It also proposes streamlining identification into a single-stage process led by a board-designated Competent Authority rather than two separate committees. Material cases of wilful default will be reviewed by a Special Committee of the Board.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64107",
 "src": "RBI",
 "checked": true
 },
 {
-"d": "2026-12-02",
-"sec": "RBI regulation",
-"h": "RBI Seeks Comments on Draft Deposit Norms for NBFCs and HFCs",
-"desc": "The RBI released draft amendment directions to review and harmonise deposit acceptance norms for deposit-taking NBFCs and HFCs. The guidelines aim to streamline maturity intimation and premature repayment interest provisions to avoid customer grievances.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64105",
-"src": "RBI",
-"checked": true
-},
-{
 "d": "2026-12-03",
 "sec": "RBI regulation",
-"h": "RBI Issues Guidance on Regulatory Principles for Model Risk Management",
-"desc": "The RBI issued the final Guidance on Regulatory Principles for Model Risk Management, 2026, for regulated entities. The framework sets broad regulatory expectations for managing model risks, including third-party models and those using Artificial Intelligence.",
+"h": "RBI issues final Guidance on Regulatory Principles for Model Risk Management, 2026",
+"desc": "The Reserve Bank issued final guidance laying down regulatory expectations for managing model risks across regulated entities. The framework applies to all models deployed by institutions, including third-party models and those leveraging Artificial Intelligence. The final directions were released after examining stakeholder feedback received on the draft guidance issued in June 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64113",
-"src": "RBI",
-"checked": true
-},
-{
-"d": "2026-12-03",
-"sec": "RBI regulation",
-"h": "RBI Issues Amendment Guidelines on Voluntary Transition of SFBs to Universal Banks",
-"desc": "The RBI issued the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026, to provide further clarity on the voluntary transition of Small Finance Banks to Universal Banks. These guidelines come into immediate effect.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64112",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-12-04",
 "sec": "RBI regulation",
-"h": "RBI issues draft framework allowing banks to issue general purpose bonds",
-"desc": "Commercial banks and Small Finance Banks can issue Rupee general purpose bonds with original maturity over one year up to 25% of Tier 1 capital. The bonds will be exempt from SLR requirements and eligible for a 3% lower CRR rate compared to net demand and time liabilities. Only Qualified Institutional Buyers can participate, and call options are permitted after a minimum of three years.",
+"h": "RBI drafts framework permitting commercial and small finance banks to issue general purpose bonds",
+"desc": "The proposed framework permits commercial banks and SFBs to issue rupee-denominated general purpose bonds with an original maturity exceeding one year, capped at 25% of Tier 1 capital. Such bonds will be exempt from SLR requirements, receive a 3% CRR concession below NDTL CRR, and be restricted to Qualified Institutional Buyers. Infrastructure and affordable housing long-term bonds will remain outside this overall ceiling.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64132",
 "src": "RBI",
 "checked": true
@@ -71,8 +53,8 @@
 {
 "d": "2026-12-04",
 "sec": "RBI regulation",
-"h": "RBI announces developmental policies on bank bonds, Account Aggregators, and FPI debt",
-"desc": "RBI proposed permitting banks to issue general-purpose bonds and decided to expand the Account Aggregator framework to joint accounts and legal entities. It also announced a Single Access Route for FPI in corporate debt securities, eliminating ceilings and maturity constraints. Additionally, NRIs and OCIs will be enabled to invest in all corporate debt securities eligible for FPIs.",
+"h": "RBI introduces Single Access Route for FPI debt and expands Account Aggregator coverage",
+"desc": "The Reserve Bank announced a Single Access Route for foreign portfolio investment in corporate debt securities, eliminating investment ceilings and residual maturity requirements. It also decided to expand the Account Aggregator ecosystem to cover deposit accounts held jointly by individuals and those held by legal entities. Additionally, NRIs and OCIs will be permitted to access all corporate debt securities eligible for FPIs.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118",
 "src": "RBI",
 "checked": true
@@ -80,8 +62,8 @@
 {
 "d": "2026-12-08",
 "sec": "RBI regulation",
-"h": "RBI drafts harmonised directions on loan interest rate disclosures across regulated entities",
-"desc": "RBI issued draft amendment directions to establish a unified regulatory framework on the disclosure of loan interest rates. The proposed norms will amend Responsible Business Conduct directions across commercial banks, SFBs, RRBs, cooperative banks, NBFCs, AIFIs, and HFCs. Regulated entities and the public can submit feedback on the draft directions until December 29, 2026.",
+"h": "RBI releases draft directions to harmonise interest rate disclosure on loans by regulated entities",
+"desc": "The Reserve Bank published draft Amendment Directions on Responsible Business Conduct covering commercial banks, SFBs, RRBs, UCBs, NBFCs, and HFCs. The proposed norms review existing instructions to establish a harmonised regulatory framework for interest rate disclosures on loans. Stakeholders and the public have been invited to submit feedback on the proposals until December 29, 2026.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64150",
 "src": "RBI",
 "checked": true
@@ -90,7 +72,7 @@
 "d": "2026-12-10",
 "sec": "RBI regulation",
 "h": "RBI issues final directions on concentration risk management for Rural Co-operative Banks",
-"desc": "The directions establish prudential exposure limits for single and group counterparties, unsecured advances ceilings, and inter-bank deposit limits for RCBs. RCBs with deposits exceeding ₹1,000 crore receive flexibility in deciding tenors and moratoriums for housing loans. Sectoral exposure limits have been withdrawn, except for the real estate sector.",
+"desc": "The RBI notified final directions on concentration risk management and credit facilities for Rural Co-operative Banks. The framework prescribes prudential exposure limits for single and group borrowers, ceilings on unsecured advances, and limits on inter-bank deposits. Additionally, larger RCBs with deposits exceeding ₹1,000 crore have been granted flexibility in setting housing loan tenors and moratoriums.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173",
 "src": "RBI",
 "checked": true
@@ -99,7 +81,7 @@
 "d": "2026-12-10",
 "sec": "RBI regulation",
 "h": "RBI issues guidance on responsible adoption of artificial intelligence in financial sector",
-"desc": "The guidance sets out a principle-based framework developed from the recommendations of the FREE-AI Committee. It covers institutional AI strategy, lifecycle management, customer protection, third-party dependencies, and independent monitoring. The norms apply to all entities across the AI value chain supporting financial products and services in India.",
+"desc": "The RBI released the RAAI Guidance 2026 to govern entities adopting artificial intelligence across the financial sector value chain. Formulated from the FREE-AI Committee report, the framework outlines best practices covering institutional strategy, lifecycle management, customer protection, and oversight. The guidance aims to facilitate safe innovation while mitigating emerging operational and technological risks.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64170",
 "src": "RBI",
 "checked": true
@@ -107,8 +89,8 @@
 {
 "d": "2026-12-11",
 "sec": "RBI regulation",
-"h": "RBI issues draft directions to enhance internal grievance redress across regulated entities",
-"desc": "The Reserve Bank issued draft Amendment Directions on Responsible Business Conduct covering commercial, cooperative, and regional rural banks as well as NBFCs. The framework standardises and strengthens rules across the entire complaint lifecycle, focusing on governance, timely resolution, and ease of lodging. It also introduces measures for preventive grievance redress and specialised assistance for vulnerable customers.",
+"h": "RBI issues draft amendment directions on internal grievance redress mechanism",
+"desc": "The Reserve Bank issued draft directions to strengthen the internal complaint redress framework across banks and NBFCs throughout the complaint lifecycle. The framework emphasises governance, complaint tracking ease, timely resolution, transparency, and assistance to vulnerable customers. Feedback has been sought from regulated entities and the public on the draft amendments.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187",
 "src": "RBI",
 "checked": true
@@ -116,8 +98,8 @@
 {
 "d": "2026-12-15",
 "sec": "RBI regulation",
-"h": "RBI issues amended Branch Authorisation Directions for banks effective April 1, 2027",
-"desc": "The Reserve Bank issued final Amendment Directions on Branch Authorisation covering commercial, small finance, payments, local area, regional rural, and cooperative banks. The amendments follow a review of the Business Correspondent framework and incorporate stakeholder feedback on the earlier draft directions. The updated directions will come into effect from April 1, 2027.",
+"h": "RBI issues final Amendment Directions on Branch Authorisation effective April 2027",
+"desc": "The Reserve Bank issued final amendment directions on Branch Authorisation after reviewing the Business Correspondent framework for banks. The amended directions apply to commercial banks, SFBs, payments banks, LABs, RRBs, and co-operative banks. The new regulations will take effect from April 1, 2027.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201",
 "src": "RBI",
 "checked": true
@@ -130,8 +112,8 @@
 {
 "d": "2026-12-03",
 "sec": "Forex and markets",
-"h": "RBI Mandates Standardised Disclosures for Cross-border and FX Transactions by ADs",
-"desc": "The RBI has directed all Authorised Dealer Category-I banks to publish standardised tabular disclosures regarding cross-border and foreign exchange services on their homepages. This includes details on required documents, charges, timelines, approval authorities, and appeal mechanisms to enhance transparency.",
+"h": "RBI mandates standardised FX and cross-border disclosures on AD Category-I bank websites",
+"desc": "RBI directed all Authorised Dealer Category-I banks to prominently display cross-border and FX service requirements on their website homepages in a standardised tabular format. Disclosures must include documentation, service charges, turnaround times, approving authorities, and appeal processes for rejections or delays. Links to all bank disclosure pages are also compiled centrally on the FEDAI website.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64111",
 "src": "RBI",
 "checked": true
@@ -142,10 +124,19 @@
 "h": "Payments and digital",
 "items": [
 {
+"d": "2026-12-01",
+"sec": "Payments and digital",
+"h": "RBI Digital Payments Index rises to 536.85 for March 2026",
+"desc": "The composite RBI-Digital Payments Index increased to 536.85 in March 2026 from 516.76 in September 2025. The index tracks the extent of digitisation across India using March 2018 as the base period with a score of 100. Growth during the period was driven by demand-side payment infrastructure, payment performance, and payment enablers.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+"src": "RBI",
+"checked": true
+},
+{
 "d": "2026-12-29",
 "sec": "Payments and digital",
 "h": "RBI updates Digital Banking Channels Authorisation Directions across regulated banking entities",
-"desc": "The RBI has updated Chapter III, Para 8 of the Digital Banking Channels Authorisation Directions across multiple banking categories. The amendment aligns instructions with consolidated technological guidelines issued by the Department of Supervision. The updated directions apply to commercial banks, small finance banks, payments banks, local area banks, RRBs, and cooperative banks.",
+"desc": "The Reserve Bank updated Chapter III, Para 8 of the Digital Banking Channels Authorisation Directions, 2025 in view of consolidated technological guidelines. The amendment directions apply across commercial banks, SFBs, Payments Banks, LABs, RRBs, UCBs, and rural cooperative banks. The update streamlines instructions on digital channels across the banking sector.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64276",
 "src": "RBI",
 "checked": true
@@ -156,28 +147,19 @@
 "h": "Committees and reports",
 "items": [
 {
-"d": "2026-12-02",
+"d": "2026-12-09",
 "sec": "Committees and reports",
-"h": "RBI Releases Annual Report of Ombudsman Scheme for 2025-26",
-"desc": "The Reserve Bank of India released the Annual Report of the Ombudsman Scheme for the period covering April 1, 2025, to March 31, 2026. The report includes activities under the RB-IOS 2021 and a supplement detailing consumer complaint typologies.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64104",
+"h": "RBI releases Q-SAFE Committee report on quantum readiness with SETU framework",
+"desc": "The RBI released the report of the Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) Committee on quantum readiness. It introduces the SETU framework structured around four guiding principles, eight pillars, and twenty-one recommendations. The roadmap prepares the financial sector for quantum technology while maintaining trust, security, and resilience.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64154",
 "src": "RBI",
 "checked": true
 },
 {
-"d": "2026-12-09",
-"sec": "Committees and reports",
-"h": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
-"desc": "",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64154",
-"src": "RBI",
-"checked": false
-},
-{
 "d": "2026-12-28",
 "sec": "Committees and reports",
-"h": "RBI releases Report on Trend and Progress of Banking in India 2025-26",
-"desc": "The RBI published its statutory annual report reviewing the performance of commercial banks, co-operative banks, and NBFCs. Scheduled commercial banks recorded a capital adequacy ratio of 17.7% at end-March 2026 and 17.6% at end-September 2026. Gross NPA ratio of commercial banks dropped to a multi-decadal low of 1.7% in March 2026 and further to 1.5% in September 2026.",
+"h": "RBI Releases Report on Trend and Progress of Banking in India 2025-26",
+"desc": "The report highlights that scheduled commercial banks' gross NPA ratio fell to a multi-decadal low of 1.7% at end-March 2026 and 1.5% at end-September 2026. The capital to risk-weighted assets ratio stood strong at 17.7% as of March 31, 2026, and 17.6% as of September 30, 2026. Commercial banks also maintained robust profitability, recording a return on assets of 1.4% and return on equity of 13.2% in 2025-26.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64263",
 "src": "RBI",
 "checked": true
@@ -185,8 +167,8 @@
 {
 "d": "2026-12-30",
 "sec": "Committees and reports",
-"h": "RBI releases Financial Stability Report December 2026 assessing resilience and emerging risks",
-"desc": "The Reserve Bank released the December 2026 Financial Stability Report, presenting the assessment of the FSDC Sub-Committee on the financial system. Macro stress tests confirmed that the banking system remains resilient with aggregate capital ratios well above regulatory minima under adverse scenarios. It highlighted that while bank and NBFC balance sheets are sound, domestic institutions must stay vigilant against geopolitical, AI-related, and cyber risks.",
+"h": "RBI releases December 2026 Financial Stability Report reflecting domestic financial sector resilience",
+"desc": "The Reserve Bank published the December 2026 edition of the Financial Stability Report based on assessments by the FSDC Sub-Committee. Macro stress tests confirmed banking system resilience, with aggregate capital ratios remaining well above regulatory minima under adverse scenarios. Non-bank financial intermediaries, including NBFCs and insurance companies, also maintained adequate capital and solvency buffers.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64288",
 "src": "RBI",
 "checked": true
@@ -199,8 +181,8 @@
 {
 "d": "2026-12-29",
 "sec": "Government and schemes",
-"h": "RBI issues consolidated circular on implementation of key Government Sponsored Schemes",
-"desc": "The Reserve Bank of India has consolidated implementation instructions for four major government schemes into a single circular for ease of reference. It covers DAY-NRLM, the Modified Interest Subvention Scheme for KCC loans, the DRI Scheme, and the PM Vishwakarma Scheme. The circular incorporates revised operational guidelines for FY 2026-27 in respect of DAY-NRLM and the interest subvention scheme.",
+"h": "RBI consolidates implementation guidelines for four major Government Sponsored Schemes",
+"desc": "The RBI consolidated instructions across multiple circulars into a single circular titled 'Government Sponsored Schemes – Implementation'. The circular covers DAY-NRLM, Modified Interest Subvention Scheme (MISS) for short-term crop loans via KCC, the DRI Scheme, and PM Vishwakarma Scheme. It incorporates revised FY 2026-27 operational guidelines for DAY-NRLM and MISS received from respective ministries.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64275",
 "src": "RBI",
 "checked": true
@@ -211,19 +193,19 @@
 "h": "Banks and NBFCs",
 "items": [
 {
-"d": "2026-12-02",
+"d": "2026-12-03",
 "sec": "Banks and NBFCs",
-"h": "RBI Extends Supervisory Directions on Nasik Jilha Mahila Vikas Sahakari Bank",
-"desc": "The RBI has extended the directions issued to Nasik Jilha Mahila Vikas Sahakari Bank Ltd. for a further three-month period from December 9, 2026, to March 9, 2027. The extension is subject to review in the public interest and does not imply financial recovery.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64101",
+"h": "RBI amends guidelines on voluntary transition of Small Finance Banks to Universal Banks",
+"desc": "RBI has issued the Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 with immediate effect. The amendments revise the existing norms under Chapter II of the 2025 guidelines to offer better clarity to eligible Small Finance Banks. The revised framework facilitates a smoother voluntary transition pathway for SFBs aspiring to operate as full-fledged Universal Banks.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64112",
 "src": "RBI",
 "checked": true
 },
 {
 "d": "2026-12-04",
 "sec": "Banks and NBFCs",
-"h": "RBI places Nagar Sahakari Bank, Maharajganj under Section 35A directions",
-"desc": "RBI has restricted Nagar Sahakari Bank Ltd., Maharajganj from issuing fresh loans, making investments, accepting new deposits, or permitting depositor withdrawals. The restrictions were triggered by supervisory concerns and liquidity challenges. Eligible depositors remain entitled to deposit insurance claims up to ₹5 lakh from DICGC.",
+"h": "RBI imposes Section 35A directions on Nagar Sahakari Bank Ltd., Maharajganj with withdrawal restrictions",
+"desc": "The RBI has barred Nagar Sahakari Bank Ltd., Maharajganj, Uttar Pradesh from granting loans, accepting fresh deposits, or disbursing payments without prior written approval. In view of the bank's liquidity position, withdrawals from all depositor accounts have been prohibited. Eligible depositors can claim deposit insurance coverage of up to ₹5,00,000 from DICGC.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64130",
 "src": "RBI",
 "checked": true
@@ -231,18 +213,27 @@
 {
 "d": "2026-12-04",
 "sec": "Banks and NBFCs",
-"h": "RBI imposes Section 35A restrictions on Nirmal Urban Cooperative Bank, Nagpur",
-"desc": "RBI has prohibited Nirmal Urban Cooperative Bank Ltd., Nagpur from granting fresh advances, incurring liabilities, or permitting withdrawals from depositor accounts due to deteriorating liquidity. The bank is allowed only essential operational expenses including salaries and utility bills. Depositors can claim insurance payouts up to ₹5 lakh from DICGC.",
+"h": "RBI places Nirmal Urban Cooperative Bank Ltd., Nagpur under Section 35A regulatory directions",
+"desc": "The Reserve Bank has restrained Nirmal Urban Cooperative Bank Ltd., Nagpur from issuing loans, making fresh investments, or accepting deposits without prior written approval. Account holders are barred from withdrawing funds from their accounts due to the bank's deteriorating liquidity position. Covered depositors remain entitled to receive deposit insurance from DICGC up to ₹5 lakh.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64126",
 "src": "RBI",
 "checked": true
 },
 {
-"d": "2026-12-10",
+"d": "2026-12-11",
 "sec": "Banks and NBFCs",
-"h": "RBI alters name of JSC VTB Bank in Second Schedule to RBI Act",
-"desc": "The Reserve Bank of India altered the name of 'JSC VTB Bank' to 'VTB Bank (Public Joint-Stock Company)' in the Second Schedule to the RBI Act, 1934. The modification was executed under a notification dated October 19, 2026. The official change was published in the Gazette of India on November 19, 2026.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64169",
+"h": "RBI cancels Certificate of Registration of 36 NBFCs",
+"desc": "The Reserve Bank cancelled the Certificate of Registration of 36 non-banking financial companies under Section 45-IA (6) of the RBI Act, 1934. Consequently, these companies are barred from transacting non-banking financial institution activities. The affected entities include firms based across West Bengal, Maharashtra, Bihar, and other states.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+"src": "RBI",
+"checked": true
+},
+{
+"d": "2026-12-11",
+"sec": "Banks and NBFCs",
+"h": "Twenty-seven NBFCs surrender Certificate of Registration to RBI",
+"desc": "A total of 27 non-banking financial companies surrendered their Certificate of Registration to the Reserve Bank of India. The RBI subsequently cancelled their registrations under Section 45-IA (6) of the RBI Act, 1934. The cancellations arose from entities exiting the NBFI business or meeting criteria for unregistered Core Investment Companies.",
+"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64185",
 "src": "RBI",
 "checked": true
 }
@@ -255,7 +246,7 @@
 "d": "2026-12-07",
 "sec": "Penalties",
 "h": "Himachal Pradesh Grameen Bank, Mandi: ₹58 lakh penalty",
-"desc": "The penalty was imposed for failing to transfer eligible unclaimed amounts to the Depositor Education and Awareness Fund on time and failing to provide information sought during NABARD inspection.",
+"desc": "For failing to transfer eligible unclaimed amounts to the Depositor Education and Awareness Fund within the prescribed timeframe and failing to provide information sought by the inspecting officer of NABARD.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64143",
 "src": "RBI",
 "checked": true
@@ -263,8 +254,8 @@
 {
 "d": "2026-12-07",
 "sec": "Penalties",
-"h": "The Karnatak Central Co-operative Bank Ltd., Dharwad: ₹10 lakh penalty",
-"desc": "The penalty was imposed for holding shares in a co-operative society in contravention of Banking Regulation Act provisions.",
+"h": "The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka: ₹10 lakh penalty",
+"desc": "For holding shares in a co-operative society in contravention of the provisions of the Banking Regulation Act, 1949.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64142",
 "src": "RBI",
 "checked": true
@@ -272,8 +263,8 @@
 {
 "d": "2026-12-07",
 "sec": "Penalties",
-"h": "Hardoi District Co-operative Bank Ltd., Hardoi: ₹5000 penalty",
-"desc": "The penalty was imposed for failing to report credit information of its borrowers to all Credit Information Companies.",
+"h": "Hardoi District Co-operative Bank Ltd., Hardoi, Uttar Pradesh: ₹5000 penalty",
+"desc": "For failing to report credit information of its borrowers to all Credit Information Companies in violation of regulatory directions.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64140",
 "src": "RBI",
 "checked": true
@@ -282,7 +273,7 @@
 "d": "2026-12-11",
 "sec": "Penalties",
 "h": "Globe Fincap Limited: ₹4.50 lakh penalty",
-"desc": "The penalty was imposed for failing to classify four loan accounts as non-performing assets despite interest remaining overdue for more than 90 days.",
+"desc": "The penalty was imposed for failure to classify four loan accounts as non-performing assets despite interest remaining overdue for more than 90 days.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64184",
 "src": "RBI",
 "checked": true
@@ -291,7 +282,7 @@
 "d": "2026-12-11",
 "sec": "Penalties",
 "h": "SRG Housing Finance Limited: ₹4.50 lakh penalty",
-"desc": "The penalty was imposed for non-compliance with asset classification directions after the company failed to classify certain loan accounts overdue for 90 days or more as non-performing assets.",
+"desc": "The penalty was imposed for non-compliance with asset classification norms after failing to classify certain loan accounts overdue for 90 days or more as non-performing assets.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64183",
 "src": "RBI",
 "checked": true
@@ -300,7 +291,7 @@
 "d": "2026-12-11",
 "sec": "Penalties",
 "h": "Consolidated Finvest and Holdings Limited: ₹6.00 lakh penalty",
-"desc": "The penalty was imposed because the company failed to obtain prior written permission from the RBI before effecting a management change that altered more than 30 per cent of its non-independent directors.",
+"desc": "The penalty was imposed for failing to obtain prior written approval from the RBI before effecting a management change that altered more than 30 per cent of its directors excluding independent directors.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64181",
 "src": "RBI",
 "checked": true
@@ -309,7 +300,7 @@
 "d": "2026-12-17",
 "sec": "Penalties",
 "h": "Sai Sanjivani Co-operative Bank Ltd.: ₹6.00 lakh penalty",
-"desc": "The bank was penalised for sanctioning a loan to a director, failing to transfer eligible unclaimed amounts to the DEA Fund in time, and failing to conduct periodic risk categorisation reviews at least once every six months.",
+"desc": "The penalty was imposed for sanctioning a loan to a director, failing to transfer eligible unclaimed amounts to the DEAF within prescribed timelines, and failing to conduct semiannual reviews of account risk categorisation.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64213",
 "src": "RBI",
 "checked": true
@@ -318,7 +309,7 @@
 "d": "2026-12-28",
 "sec": "Penalties",
 "h": "Allahabad District Co-operative Bank Ltd., Uttar Pradesh: ₹5.05 lakh penalty",
-"desc": "The penalty was imposed for failing to transfer eligible unclaimed amounts to the Depositor Education and Awareness Fund within the prescribed time and failing to report borrower credit information to all Credit Information Companies.",
+"desc": "The penalty was imposed for failing to transfer eligible unclaimed amounts to the DEA Fund within prescribed timelines and failing to report borrower credit information to all Credit Information Companies.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64269",
 "src": "RBI",
 "checked": true
@@ -327,7 +318,7 @@
 "d": "2026-12-28",
 "sec": "Penalties",
 "h": "Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand: ₹15 lakh penalty",
-"desc": "The penalty was imposed for failing to put in place a system for periodic review of risk categorisation of customer accounts at least once in six months.",
+"desc": "The penalty was imposed for failing to put in place a system for periodic review of risk categorisation of accounts at least once in six months.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64268",
 "src": "RBI",
 "checked": true
@@ -346,7 +337,7 @@
 "d": "2026-12-28",
 "sec": "Penalties",
 "h": "UP Money Limited: ₹2.05 lakh penalty",
-"desc": "The penalty was imposed for non-submission of requested inspection documents, delayed submission of its balance sheet, and failure to file supervisory returns within prescribed timelines.",
+"desc": "The penalty was imposed for failing to furnish inspection documents, failing to submit its balance sheet within the stipulated period, and failing to timely submit supervisory returns.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64266",
 "src": "RBI",
 "checked": true
@@ -355,7 +346,7 @@
 "d": "2026-12-28",
 "sec": "Penalties",
 "h": "Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited, Hubli, Karnataka: ₹10 lakh penalty",
-"desc": "The penalty was imposed for failing to submit copies of its financial accounts, balance sheet, and auditor's report for FY 2025-26 within the stipulated timeline.",
+"desc": "The penalty was imposed for failing to submit copies of its accounts, balance sheet, and auditor's report for FY 2025-26 to RBI within the prescribed timeline.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64265",
 "src": "RBI",
 "checked": true
@@ -364,7 +355,7 @@
 "d": "2026-12-29",
 "sec": "Penalties",
 "h": "Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka: ₹15 lakh penalty",
-"desc": "The penalty was imposed for failing to submit copies of its accounts, balance sheet, and auditor's report for FY 2025-26 to the RBI within the prescribed timeline.",
+"desc": "The penalty was imposed for failing to submit copies of its accounts, balance sheet, and auditor's report for FY 2025-26 to RBI within the prescribed timeline.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64282",
 "src": "RBI",
 "checked": true
@@ -373,7 +364,7 @@
 "d": "2026-12-29",
 "sec": "Penalties",
 "h": "Sree Harihareshwara Urban Co-operative Bank Limited, Harihar, Karnataka: ₹10 lakh penalty",
-"desc": "The penalty was imposed for failing to submit copies of its accounts, balance sheet, and auditor's report for FY 2025-26 to the RBI within the prescribed timeline.",
+"desc": "The penalty was imposed for failing to submit copies of its accounts, balance sheet, and auditor's report for FY 2025-26 to RBI within the prescribed timeline.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64281",
 "src": "RBI",
 "checked": true
@@ -382,7 +373,7 @@
 "d": "2026-12-29",
 "sec": "Penalties",
 "h": "Aroodh Jyoti Pattana Sahakara Bank Niyamitha, Athani, Karnataka: ₹5 lakh penalty",
-"desc": "The penalty was imposed for failing to submit copies of its accounts, balance-sheet, and auditor’s report for FY 2025-26 to RBI within the prescribed timeline.",
+"desc": "The penalty was imposed for failing to submit copies of its accounts, balance sheet, and auditor's report for FY 2025-26 to RBI within the prescribed timeline.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64280",
 "src": "RBI",
 "checked": true
@@ -391,10 +382,11 @@
 "d": "2026-12-29",
 "sec": "Penalties",
 "h": "The Belagavi District Central Co-operative Bank Ltd., Karnataka: ₹35 lakh penalty",
-"desc": "The penalty was imposed for sanctioning director-related loans and granting a loan to a non-residential commercial real estate project.",
+"desc": "The penalty was imposed for sanctioning director-related loans and sanctioning a loan to a non-residential commercial real estate project.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64279",
 "src": "RBI",
-"checked": true
+"checked": true,
+"verified": "2026-12-30"
 }
 ]
 },
@@ -404,18 +396,9 @@
 {
 "d": "2026-12-01",
 "sec": "Data and surveys",
-"h": "India's Q2 2026-27 Current Account Deficit at US$ 19.2 Billion",
-"desc": "India's current account deficit stood at US$ 19.2 billion or 2.0 per cent of GDP in the second quarter of 2026-27. Net services receipts increased to US$ 53.9 billion while personal transfer receipts rose to US$ 39.3 billion during the quarter.",
+"h": "India’s Q2 CAD stands at $19.2 billion or 2% of GDP",
+"desc": "India's current account deficit stood at US$ 19.2 billion (2.0% of GDP) in Q2:2026-27 compared to US$ 18.8 billion in Q2:2025-26. Foreign exchange reserves increased by US$ 74.9 billion on a BoP basis during the quarter, compared to a depletion of US$ 10.9 billion a year ago. For H1:2026-27, the current account deficit stood at US$ 25.4 billion or 1.4% of GDP.",
 "u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095",
-"src": "RBI",
-"checked": true
-},
-{
-"d": "2026-12-01",
-"sec": "Data and surveys",
-"h": "RBI Digital Payments Index Reaches 536.85 in March 2026",
-"desc": "The Reserve Bank of India's composite Digital Payments Index (RBI-DPI) stood at 536.85 for March 2026 compared to 516.76 for September 2025. This rise reflects continued digitisation across payment infrastructure and performance parameters nationwide.",
-"u": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64090",
 "src": "RBI",
 "checked": true
 }
