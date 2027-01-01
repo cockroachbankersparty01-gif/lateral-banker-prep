@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:58:25Z",
+ "updated": "2027-01-01T09:53:43Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -127,6 +127,20 @@
    "link": "https://www.eximbankindia.in/sites/default/files/2026-11/Advertisement%20for%20upload.pdf",
    "src": "https://www.freejobalert.com/articles/exim-bank-recruitment-2026-data-protection-officer-3080961",
    "note": "Official notification linked above. Apply / details: https://www.eximbankindia.in",
+   "vacancies": "2"
+  },
+  {
+   "id": "ibps-3095737",
+   "addedAt": "2027-01-01T09:53:22Z",
+   "bank": "IBPS",
+   "post": "Executive Secretary to Director, Chief Hindi Officer",
+   "scale": "Officer",
+   "notified": "2027-01-01",
+   "lastDate": "2027-01-14",
+   "dateFrom": "notice",
+   "link": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+   "src": "https://www.freejobalert.com/articles/ibps-recruitment-2027-executive-secretary-to-director-3095737",
+   "note": "Official notification linked above. Apply / details: https://www.ibps.in",
    "vacancies": "2"
   },
   {
@@ -360,6 +374,20 @@
    "official": "https://www.rbi.org.in/"
   },
   {
+   "id": "rbi-3095753",
+   "addedAt": "2027-01-01T09:53:22Z",
+   "bank": "Reserve Bank of India",
+   "post": "Liaison Officer",
+   "scale": "Officer",
+   "notified": "2027-01-01",
+   "lastDate": "2027-01-15",
+   "dateFrom": "notice",
+   "link": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/LIAISON010120274454DC1994DD4B359E80E2A1F6B08FA1.PDF",
+   "src": "https://www.freejobalert.com/articles/rbi-liaison-officer-recruitment-2027-3095753",
+   "note": "Official notification linked above. Apply / details: https://ibpsreg.ibps.in/rbiclodec26/",
+   "vacancies": "2"
+  },
+  {
    "id": "rbi-grade-b-py2026",
    "addedAt": "2026-11-23T00:30:00Z",
    "bank": "Reserve Bank of India",
@@ -491,6 +519,20 @@
    "lead": "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/",
    "note": "Verified against the official notice. Official site: https://sbi.bank.in/web/careers/current-openings",
    "vacancies": "21"
+  },
+  {
+   "id": "sidbi-3095801",
+   "addedAt": "2027-01-01T09:53:22Z",
+   "bank": "SIDBI",
+   "post": "Assistant Communication Officer, Market Risk Manager and More",
+   "scale": "Officer",
+   "notified": "2027-01-01",
+   "lastDate": "2027-01-21",
+   "dateFrom": "notice",
+   "link": "https://www.sidbi.in/head/uploads/career_document/WEBAD-01-01-2027.pdf",
+   "src": "https://www.freejobalert.com/articles/sidbi-recruitment-2027-assistant-communication-officer-3095801",
+   "note": "Official notification linked above. Apply / details: https://www.sidbi.in",
+   "vacancies": "3"
   },
   {
    "id": "sidbi-grade-ab-2026-27-08",

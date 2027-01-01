@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T09:45:06Z",
+"updated": "2027-01-01T10:09:44Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -1170,6 +1170,122 @@
 "hash": "bb2838cb62d2",
 "at": "2026-12-25",
 "src": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Advertisement-Dy-CFO-Dy-CRO-24-25.pdf"
+},
+"ibps-3095737": {
+"dates": {
+"notified": "2027-01-01",
+"start": "2027-01-01",
+"last": "2027-01-14",
+"fee_last": "2027-01-14"
+},
+"posts": [
+{
+"name": "Executive Secretary to Director",
+"scale": "",
+"n": null
+},
+{
+"name": "Chief Hindi Officer",
+"scale": "",
+"n": null
+}
+],
+"advt": "IBPS/2026-27/08",
+"summary": "Executive Secretary to Director & Chief Hindi Officer posts on contract · Consolidated Rs. 90,000/month · Apply online by 14 Jan 2027",
+"education": "Executive Secretary: Graduate/Post Graduate in any discipline with computer experience. Chief Hindi Officer: Master's degree in Hindi/English (or other subjects with Hindi/English combination at degree level).",
+"experience": "Executive Secretary: Min. 3 years as Executive Secretary to Top Management in a PSB holding rank of Chief Manager/AGM/DGM. Chief Hindi Officer: Retired PSB officer (Chief Manager & above) with min. 5 years in Hindi translation.",
+"age": "Executive Secretary: 45–61 years; Chief Hindi Officer: 56–61 years (as on 01.01.2027)",
+"posting": "IBPS, Mumbai",
+"fee": "No application fee",
+"pay": "Rs. 90,000/- per month (Annual CTC Rs. 20.21 lakhs)",
+"selection": "Shortlisting and Personal Interview",
+"type": "contract (3 years)",
+"apply": "Apply online at www.ibps.in from 01.01.2027 to 14.01.2027. Upload scanned photograph, live captured photo, signature, left thumb impression, hand-written declaration, brief resume, and required eligibility certificates.",
+"checks": {
+"dates": true,
+"total": false,
+"dropped": []
+},
+"hash": "ba5a4f817b5a",
+"at": "2027-01-01",
+"src": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf"
+},
+"rbi-3095753": {
+"dates": {
+"start": "2027-01-01",
+"last": "2027-01-15",
+"fee_last": "2027-01-15"
+},
+"posts": [
+{
+"name": "Liaison Officer",
+"scale": "",
+"n": 2
+}
+],
+"dept": "Secretary's Department",
+"advt": "RBISB/DA/04/2026-27",
+"summary": "02 Liaison Officer posts · Graduation + min 3 yrs liaison/protocol experience · Contract · Apply by 15 Jan 2027",
+"education": "Graduation in any discipline or equivalent from recognized university.",
+"experience": "Direct work experience in handling liaison/protocol duties of at least 3 years in the 5 years immediately preceding application date, in a Public Sector Bank or RBI in Mumbai; must have retired from PSBs or RBI in Mumbai.",
+"age": "57-67 years as on 2027-01-01",
+"posting": "Mumbai",
+"fee": "₹100 + GST for SC/ST/PwBD; ₹600 + GST for GEN/OBC/EWS",
+"pay": "Consolidated ₹1,90,000/- (negotiable between ₹1,90,000/- to ₹3,40,000/-) + housing allowance",
+"selection": "Preliminary screening / shortlisting, document verification, and interview.",
+"type": "contract (3 years, extendable up to 2 more years, max age 70)",
+"apply": "Apply online only at www.rbi.org.in from January 01, 2027 to January 15, 2027 (till 06:00 PM). Candidates must upload scanned photograph, signature, live photo, thumb impression, handwritten declaration, and eligibility proof PDFs.",
+"checks": {
+"dates": true,
+"total": true,
+"dropped": []
+},
+"hash": "7ba9b32a67c2",
+"at": "2027-01-01",
+"src": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/LIAISON010120274454DC1994DD4B359E80E2A1F6B08FA1.PDF"
+},
+"sidbi-3095801": {
+"dates": {
+"notified": "2027-01-01",
+"last": "2027-01-21"
+},
+"posts": [
+{
+"name": "Assistant Communication Officer (ACO) – Brand, Content & Marketing",
+"scale": "",
+"n": 1
+},
+{
+"name": "Assistant Communication Officer (ACO) – Website & Martech",
+"scale": "",
+"n": 1
+},
+{
+"name": "Market Risk Manager",
+"scale": "",
+"n": 1
+}
+],
+"advt": "09/ 2026-27",
+"summary": "3 posts · Specialists on Contract · Graduate / PG / MBA + 3 years exp · Apply by 21 Jan 2027",
+"education": "ACO (Brand): PG Degree in Mass Comm/Media/PR/Advertising/Corporate Comm or MBA/PGDM in Marketing/Comm. ACO (Website): Graduate in Engg/CS or MBA (Marketing Analytics/Digital Marketing). Market Risk Manager: Graduate in Economics, Stats, Maths, Engg, Finance, or Data Science.",
+"age": "Not more than 35 years as on December 31, 2026",
+"relaxation": "Reservations / relaxations applicable to SC/ST/OBC/EWS/PwBD as per GoI guidelines",
+"posting": "Mumbai (transferable to any SIDBI office/associates/subsidiaries)",
+"pay": "CTC / remuneration around ₹20 lakh per annum plus other facilities",
+"selection": "Preliminary shortlisting followed by Personal Interview (online)",
+"type": "contract (3 years, extendable up to 2 years)",
+"apply": "Email duly filled application format along with CV and self-attested copies of relevant certificates/documents to recruitment@sidbi.in on or before January 21, 2027. The subject line must strictly follow the format: Application for the post of <<Post Code>>, <<Name of the Post>> <<Candidate Name>>.",
+"checks": {
+"dates": true,
+"total": true,
+"dropped": [
+"experience"
+]
+},
+"hash": "2880099b9dc5",
+"at": "2027-01-01",
+"src": "https://www.sidbi.in/head/uploads/career_document/WEBAD-01-01-2027.pdf"
 }
 }
 }
