@@ -427,10 +427,17 @@ def wait_ready(cid, tries=30):
     raise SystemExit("Instagram took too long to process the image")
 
 
+def five_tags(c):
+    """Instagram allows five hashtags per caption: keep the first five."""
+    n = iter(range(10 ** 6))
+    return re.sub(r"[ \t]*(?<!\w)#\w+", lambda m: m.group(0) if next(n) < 5 else "", c).rstrip()
+
+
 def publish(sha, dry=False):
     plan = load(PLAN, None)
     if not plan:
         sys.exit("No plan to publish")
+    plan["caption"] = five_tags(plan.get("caption") or "")
     ig = __import__("ig_id").resolve()
     me = call("GET", ig, fields="username")
     print("Posting as @" + me.get("username", "?"))
