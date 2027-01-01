@@ -18,4 +18,6 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           WHO: ${{ inputs.username }}
-        run: python3 scripts/insta_watch.py "$WHO" 120
+        run: |
+          python3 scripts/insta_check.py
+          python3 scripts/insta_watch.py "$WHO" 120
