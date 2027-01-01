@@ -21,6 +21,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FILE: ${{ inputs.file }}
         run: |
+          case "$FILE" in
+            *.wav) python scripts/insta_hear.py "$FILE"; exit 0;;
+          esac
           python scripts/insta_clips.py "$FILE"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
