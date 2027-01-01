@@ -753,6 +753,12 @@
    "slot": "manual",
    "id": "17886168639544980",
    "link": "https://www.instagram.com/reel/DhqJofyhMfv/"
+  },
+  {
+   "at": "2027-01-01T21:50+05:30",
+   "slot": "countdown",
+   "id": "18359306503265464",
+   "link": "https://www.instagram.com/reel/DhqN1yXt8ap/"
   }
  ],
  "rbi_done": [
@@ -812,7 +818,7 @@
   "psb-3086094": "2026-12-19",
   "psb-3086094@today": "2026-12-19"
  },
- "countdown_done": "2026-12-31",
+ "countdown_done": "2027-01-01",
  "lesson_next": 12,
  "lesson_done": "2026-12-31",
  "fact_done": [
