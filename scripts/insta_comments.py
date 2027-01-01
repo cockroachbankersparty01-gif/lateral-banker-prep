@@ -35,7 +35,7 @@ QUESTION = ["Good question, {u}! 👍 We'll cover it in an upcoming post. Follow
 
 def main():
     st = ip.load(STATE, {})
-    me = ip.os.environ["IG_USER_ID"].strip()
+    me = __import__("ig_id").resolve()
     try:
         uname = get(me, fields="username")["username"]
         media = get(f"{me}/media", fields="id,timestamp,media_product_type", limit=15)["data"]

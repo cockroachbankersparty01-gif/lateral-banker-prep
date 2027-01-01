@@ -431,7 +431,7 @@ def publish(sha, dry=False):
     plan = load(PLAN, None)
     if not plan:
         sys.exit("No plan to publish")
-    ig = os.environ["IG_USER_ID"].strip()
+    ig = __import__("ig_id").resolve()
     me = call("GET", ig, fields="username")
     print("Posting as @" + me.get("username", "?"))
     urls = [f"https://raw.githubusercontent.com/{REPO}/{sha}/{f}" for f in plan["files"]]

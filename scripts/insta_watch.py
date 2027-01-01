@@ -6,7 +6,8 @@ API = "https://graph.facebook.com/v23.0"
 IST = timezone(timedelta(hours=5, minutes=30))
 user = sys.argv[1]; cap = int(sys.argv[2]) if len(sys.argv) > 2 else 100
 if not re.fullmatch(r"[A-Za-z0-9._]{1,30}", user): sys.exit("bad username")
-ig, tok = os.environ["IG_USER_ID"].strip(), os.environ["IG_TOKEN"].strip()
+import ig_id
+tok = os.environ["IG_TOKEN"].strip(); ig = ig_id.resolve()
 F = ["caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count,view_count",
      "caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count"]
 
