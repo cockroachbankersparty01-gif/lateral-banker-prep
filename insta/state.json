@@ -801,6 +801,12 @@
    "slot": "story",
    "id": "18137957698688371",
    "link": ""
+  },
+  {
+   "at": "2027-01-02T15:39+05:30",
+   "slot": "detail",
+   "id": "18116689523242719",
+   "link": "https://www.instagram.com/p/DhsINChIXlZ/"
   }
  ],
  "rbi_done": [
@@ -854,7 +860,8 @@
    "nhb-3092077",
    "nabard-3092379",
    "canara-3093566",
-   "bob-3094200"
+   "bob-3094200",
+   "rbi-3095917"
   ]
  },
  "last_done": {
