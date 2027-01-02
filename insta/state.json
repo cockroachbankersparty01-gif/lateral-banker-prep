@@ -838,14 +838,9 @@
  "engage_done": "2026-12-31",
  "sheet_next": 5,
  "auto": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "tries": {
-   "jobs": 2,
-   "quiz": 2,
-   "detail": 2,
-   "lastdate": 2,
-   "engage": 2,
-   "answer": 1
+   "jobs": 1
   }
  }
 }
