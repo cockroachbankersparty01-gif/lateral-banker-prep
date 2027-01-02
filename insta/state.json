@@ -13,7 +13,10 @@
   "nabard-3092379": 4,
   "sbi-crpd-sco-2026-27-26-2026-11": 3,
   "canara-3093566": 3,
-  "bob-3094200": 3
+  "bob-3094200": 3,
+  "ibps-3095737": 1,
+  "rbi-3095753": 1,
+  "sidbi-3095801": 1
  },
  "log": [
   {
@@ -765,6 +768,12 @@
    "slot": "manual",
    "id": "18165490804511431",
    "link": "https://www.instagram.com/reel/DhqPbe-A2LC/"
+  },
+  {
+   "at": "2027-01-02T07:15+05:30",
+   "slot": "jobs",
+   "id": "17998405401086627",
+   "link": "https://www.instagram.com/p/DhrOnlPGoDP/"
   }
  ],
  "rbi_done": [
