@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:17:03Z",
+ "updated": "2027-01-02T16:58:34Z",
  "jobs": [
   {
    "id": "bob-3078340",
@@ -357,6 +357,20 @@
    "note": "Last date extended. Official notification linked above. Apply / details: https://ibpsreg.ibps.in/psbltoct26/",
    "vacancies": "171",
    "official": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026121610175142730.pdf"
+  },
+  {
+   "id": "psb-3096116",
+   "addedAt": "2027-01-02T16:58:14Z",
+   "bank": "Punjab & Sind Bank",
+   "post": "Chief Technology Officer",
+   "scale": "Officer",
+   "notified": "2027-01-02",
+   "lastDate": "2027-01-18",
+   "dateFrom": "notice",
+   "link": "https://punjabandsind.bank.in/system/uploads/recruitment/2150_2027010219454156191.pdf",
+   "src": "https://www.freejobalert.com/articles/psb-chief-technology-officer-cto-recruitment-2027-3096116",
+   "note": "Official notification linked above. Apply / details: https://punjabandsind.bank.in/",
+   "vacancies": "1"
   },
   {
    "id": "rbi-3086126",
