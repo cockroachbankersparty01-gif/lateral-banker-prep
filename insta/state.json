@@ -795,6 +795,12 @@
    "meta": {
     "ans": "B"
    }
+  },
+  {
+   "at": "2027-01-02T13:51+05:30",
+   "slot": "story",
+   "id": "18137957698688371",
+   "link": ""
   }
  ],
  "rbi_done": [
@@ -822,7 +828,8 @@
  "quiz": {
   "date": "2027-01-02",
   "id": "ai-090c22632865",
-  "reel": true
+  "reel": true,
+  "story": true
  },
  "bold_done": {
   "reel": [
