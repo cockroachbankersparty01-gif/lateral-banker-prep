@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:09:44Z",
+"updated": "2027-01-02T09:31:20Z",
 "cards": {
 "bom-3090465": {
 "dates": {
@@ -1286,6 +1286,59 @@
 "hash": "2880099b9dc5",
 "at": "2027-01-01",
 "src": "https://www.sidbi.in/head/uploads/career_document/WEBAD-01-01-2027.pdf"
+},
+"rbi-3095917": {
+"dates": {
+"notified": "2027-01-01",
+"start": "2027-01-04",
+"last": "2027-02-06",
+"fee_last": "2027-02-06"
+},
+"posts": [
+{
+"name": "Chief Technology Officer (CTO)",
+"scale": "Executive Director",
+"n": 1
+},
+{
+"name": "Chief Artificial Intelligence Officer (CAIO)",
+"scale": "Grade F (Chief Gener",
+"n": 1
+},
+{
+"name": "Chief FinTech Officer (CFTO)",
+"scale": "Grade F (Chief Gener",
+"n": 1
+},
+{
+"name": "Chief Information Security Officer (CISO)",
+"scale": "Grade F (Chief Gener",
+"n": 1
+}
+],
+"cats": {
+"UR": 4
+},
+"advt": "RBISB/DA/05/2026-27",
+"summary": "4 posts · Executive Director & Grade F · Tech/Quant/Finance Degree + 10–15 yrs exp · Apply by 06 Feb 2027",
+"education": "CTO: Bachelor's/Master's in Engg/Tech (CS/IT/related) or MCA. CAIO: Bachelor's/Master's in CS, IT, AI/ML, Data Science, Engg/Tech, Stats, Math, OR, or Economics. CFTO: Bachelor's/Master's in Engg/Tech, CS, IT, Economics, Finance, Commerce, Management, or Law. CISO: Bachelor's/Master's in Engg/Tech (CS/IT/ECE/Cyber Security) or MCA, plus certifications (CISSP, CISM, CISA, CRISC, or CCISO).",
+"experience": "CTO: Min 15 years relevant experience with at least 10 years in executive/strategic technology leadership. CAIO/CFTO/CISO: Min 10 years relevant experience with at least 7 years in respective functional leadership roles.",
+"age": "Not more than 55 years as on 2027-01-01",
+"relaxation": "PwBD: Maximum age up to 56 years as on 2027-01-01",
+"posting": "Mumbai, India",
+"fee": "₹600 + GST for GEN/OBC/EWS; ₹100 + GST for SC/ST/PwBD",
+"pay": "Market-linked and commensurate with qualifications and experience",
+"selection": "Screening, shortlisting, and personal interview (with case study/presentation)",
+"type": "contract (3 years, extendable up to 5 years)",
+"apply": "Apply online through the Bank's website (www.rbi.org.in) attaching a curriculum vitae. A separate application must be submitted if applying for more than one position.",
+"checks": {
+"dates": true,
+"total": true,
+"dropped": []
+},
+"hash": "6367fa06d047",
+"at": "2027-01-02",
+"src": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/CISO01012027_ENF88694A7BF184575892F06B01C8165C1.PDF"
 }
 }
 }
