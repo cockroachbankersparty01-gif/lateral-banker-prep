@@ -11,16 +11,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import insta_post as ip  # noqa: E402
 
+# Stopped on 2 Jan 2027 (few views): quiz, its story, the quick lesson and the countdown. Main Reels now come from
+# insta/manual/queue.json: a banker joke at 7:30 AM and a presenter Reel at 7:30 PM.
 #            slot        Mon-Sat start/end      Sunday start/end     log names that count as "posted"
 SLOTS = [("jobs",      "07:15", "11:30",      None, None,          {"jobs"}),
          ("weekly",    None, None,            "10:30", "14:00",    {"weekly"}),
-         ("quiz",      "13:15", "17:30",      "13:30", "17:30",    {"quiz"}),
-         ("story",     "13:35", "18:30",      "13:50", "18:30",    {"story"}),
          ("detail",    "15:30", "18:00",      "15:30", "18:00",    {"detail"}),
-         ("lastdate",  "18:30", "21:00",      "17:30", "21:00",    {"lesson"}),
          ("cast",      "20:00", "22:30",      None, None,          {"cast"}),
-         ("engage",    "20:00", "22:30",      "20:00", "22:30",    {"engage"}),
-         ("answer",    "21:30", "23:59",      "21:00", "23:59",    {"countdown", "answer", "fact"})]
+         ("engage",    "20:00", "22:30",      "20:00", "22:30",    {"engage"})]
 
 
 def cast_left(st):
