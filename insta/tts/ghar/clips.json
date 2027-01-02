@@ -1,0 +1,32 @@
+[
+ {
+  "id": "p",
+  "voice": "Achird",
+  "style": "Act, don't read. A funny Indian bank manager in his thirties. First line smug and delighted, second line shocked, third line a loud comic crying wail stretched out, last line exhausted but pretending to be cheerful on the phone. Clear pauses of a second between lines, natural everyday Hindi, sitcom acting, never like an announcer: ",
+  "text": "Paanch baj gaye! Aaj toh, time pe ghar jaunga! ... Das rupaye?! ... Mujhe ghar jaana hai! ... Bas... paanch minute mein nikal raha hoon!"
+ },
+ {
+  "id": "auntie",
+  "voice": "Gacrux",
+  "style": "Act, don't read. A sweet elderly Indian auntie at a bank counter who never leaves quickly, first line sweet and innocent, second line suddenly calling out loudly from behind, natural everyday Hindi, sitcom acting, never like an announcer: ",
+  "text": "Beta, bas locker khol do! ... Beta! Ek kaam aur!"
+ },
+ {
+  "id": "uncle",
+  "voice": "Algenib",
+  "style": "Act, don't read. A loud impatient Indian uncle rushing into a bank at closing time, out of breath, natural everyday Hindi, sitcom acting, never like an announcer: ",
+  "text": "Arre sir! Ek D D bana do, bahut arjent hai!"
+ },
+ {
+  "id": "cash",
+  "voice": "Sulafat",
+  "style": "Act, don't read. A scared young Indian cashier giving terrible news to her manager in a nervous half whisper, natural everyday Hindi, sitcom acting, never like an announcer: ",
+  "text": "Sir... cash mein, das rupaye kam hain."
+ },
+ {
+  "id": "wife",
+  "voice": "Vindemiatrix",
+  "style": "Act, don't read. An Indian wife on a phone call, calm but suspicious, one eyebrow up, natural everyday Hindi, sitcom acting, never like an announcer: ",
+  "text": "Kahan ho aap?"
+ }
+]
